@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/eval/combat_checks.py", line 47, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/eval/combat_checks.py", line 32, in main
+    metrics=env.metrics()
+            ^^^^^^^^^^^^^
+  File "/workspace/doom/combat.py", line 73, in metrics
+    if self.orphan_hits:raise RuntimeError(f'Unmatched pistol hits: {self.orphan_hits}; refusing false miss score')
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Unmatched pistol hits: 10; refusing false miss score

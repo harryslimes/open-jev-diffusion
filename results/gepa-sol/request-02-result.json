@@ -1,0 +1,21 @@
+{
+  "model": "gpt-5.6-sol",
+  "sdk": "0.154.0",
+  "thread": "01a0af23-0526-7542-9cb9-37d1fc0959f9",
+  "request": "request-02.json",
+  "elapsed_ms": 31335,
+  "usage": {
+    "input_tokens": 20068,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 1104,
+    "reasoning_output_tokens": 863
+  },
+  "proposal": {
+    "rationale": "The traces show a spatial-control problem more than insufficient aggression: seed 401 shoots with the enemy at the far right in frame 24, seed 400 shoots with it at the far left in frame 32, and seed 402 turns left while the visible enemy is right of centre in frame 12. Four-tick turns should permit finer corrections than the parent’s roughly 28-degree turns, while the crosshair gives the pixel-only model a stable centre reference. A slight positive SHOOT bias preserves the aggressive firing that produced 1–2 kills per episode without imposing the previously harmful strict centred-only rule.",
+    "prompt": "Hunt visible enemies aggressively. Use the centre crosshair as an aiming reference: if an enemy is clearly left of it, TURN_LEFT; if clearly right, TURN_RIGHT. Make short corrections and reverse direction if the enemy crosses the centre. When an enemy is near the crosshair, SHOOT repeatedly while making any needed corrections. If no enemy is visible, turn to search. Prioritise kills over saving ammunition.",
+    "ticks": 4,
+    "crosshair": true,
+    "shoot_bias": 0.1
+  }
+}

@@ -1,0 +1,422 @@
+[
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0055-27042fa1beca-504",
+    "policy": "diffusiongemma",
+    "decisions": 49,
+    "replay_sha256": "c7f5d70719e57fcd0c54a837d3f3e5a86c75e41d9dae2f44cb2cef48d2c37a42"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0011-c26c4e03414c-405",
+    "policy": "diffusiongemma",
+    "decisions": 80,
+    "replay_sha256": "c3a630c12dc403b432f0f4536b9963f8c66b749ae875548de4d98b2fdf0e9902"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0061-b3da27d6f5e1-500",
+    "policy": "diffusiongemma",
+    "decisions": 98,
+    "replay_sha256": "929bb25f854c254343844aaf4049c1012c3f18fe3366f5cb91fd5c835837eb5b"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0042-27042fa1beca-402",
+    "policy": "diffusiongemma",
+    "decisions": 37,
+    "replay_sha256": "401396cdc5d51a24afea45115f3ab3e4be77a880db72fc908d486d4644e28bc9"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0017-27042fa1beca-401",
+    "policy": "diffusiongemma",
+    "decisions": 41,
+    "replay_sha256": "9a7fce8b737fea26d1314df163358c6814089dbc4f3678b7a8c6d6d564a61b1b"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0062-b3da27d6f5e1-501",
+    "policy": "diffusiongemma",
+    "decisions": 113,
+    "replay_sha256": "01bece64869bfa09ce0358bbe85327d0d807f0b699274db8a59acf952713b75e"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0027-26df8c566832-402",
+    "policy": "diffusiongemma",
+    "decisions": 63,
+    "replay_sha256": "71f7b6e9997af7121631af86304365bde4070846d64ad47afe15da659e6e79e2"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0039-dcd889467c37-400",
+    "policy": "diffusiongemma",
+    "decisions": 91,
+    "replay_sha256": "584908f2ee6415833ba73ecad7871885b635c7e91ffe628701d1d8ce1c911e01"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0063-b3da27d6f5e1-502",
+    "policy": "diffusiongemma",
+    "decisions": 83,
+    "replay_sha256": "15ddb59d132dc8b14541e7950fe52cdf070690dcc767825f29081c2bfb682d96"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0033-26df8c566832-454",
+    "policy": "diffusiongemma",
+    "decisions": 61,
+    "replay_sha256": "3468800e688b70c4750f52e9f219a08b5c246db42b3c34ab04494e530f98e5bd"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0001-27042fa1beca-450",
+    "policy": "diffusiongemma",
+    "decisions": 52,
+    "replay_sha256": "c6f0e74dffb8708a8f661a469e447097e7d312998ffae5a7dd12e1d333fa9bab"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0058-27042fa1beca-507",
+    "policy": "diffusiongemma",
+    "decisions": 59,
+    "replay_sha256": "2e8df9fa8c988efab56c9befdcb5da81454464b7d8e0c3b7f7548252504df8d4"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0038-dcd889467c37-404",
+    "policy": "diffusiongemma",
+    "decisions": 87,
+    "replay_sha256": "b09358dbfec7d2e6d9e74bacf318ee0ea9725434e6d6be27e72c465c2aee1760"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0028-26df8c566832-405",
+    "policy": "diffusiongemma",
+    "decisions": 81,
+    "replay_sha256": "6bf838dc69ba0d7acd349db22595b15c2b3b626dc5481fdbdf5a02c710c3bdec"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0024-c26c4e03414c-402",
+    "policy": "diffusiongemma",
+    "decisions": 76,
+    "replay_sha256": "8ca006b720268d1d523da1d21b149b45668bdf61394062d32b024e7d1d70b0f9"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0056-27042fa1beca-505",
+    "policy": "diffusiongemma",
+    "decisions": 49,
+    "replay_sha256": "2f34ca8d068a759421dabeb5dcccdbbeb88e78461308368b5235d2ad339d69bc"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0065-b3da27d6f5e1-504",
+    "policy": "diffusiongemma",
+    "decisions": 83,
+    "replay_sha256": "9fbfb5132a3e9fc970d515cf1af3dd3df6579dec1d70cffabbb8892144e5d969"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0019-27042fa1beca-400",
+    "policy": "diffusiongemma",
+    "decisions": 50,
+    "replay_sha256": "386d04d8d9da62522932d7ceafbc24e45240f4d6c8750f22149bd8b3f9fabd54"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0064-b3da27d6f5e1-503",
+    "policy": "diffusiongemma",
+    "decisions": 84,
+    "replay_sha256": "182c35d3a16a1f350c79f7bcaa142f6b54062e1583cd0f27c056ddc4df074c18"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0069-b3da27d6f5e1-508",
+    "policy": "diffusiongemma",
+    "decisions": 97,
+    "replay_sha256": "b6200760483d9bcbe87e6e9a875e1f3efd924135f7686c4f79e815f222aad3c6"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0044-b3da27d6f5e1-403",
+    "policy": "diffusiongemma",
+    "decisions": 129,
+    "replay_sha256": "3a2faed60ff120e8ea4fccbd589b6fc35afadbcb94171fa4603c170655f2e6c0"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0050-b3da27d6f5e1-454",
+    "policy": "diffusiongemma",
+    "decisions": 63,
+    "replay_sha256": "d8b7732e3b55ba4f403400974e81bfc7b93d0d55e717993a55d5f5800d15b0ca"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0047-b3da27d6f5e1-451",
+    "policy": "diffusiongemma",
+    "decisions": 114,
+    "replay_sha256": "6c09a5d039630ba260d8f33ca0af96e842f22eb1073d40f90db1bd511175637b"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0029-26df8c566832-450",
+    "policy": "diffusiongemma",
+    "decisions": 90,
+    "replay_sha256": "9750f561324dff141a6f53ae2bcc85188731d07c64ccd014c2e5110fe3b5e766"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0009-c26c4e03414c-403",
+    "policy": "diffusiongemma",
+    "decisions": 89,
+    "replay_sha256": "7a528c94d3c615f9eb62bc81114f3c27150091b097cb906e2bfd5a83944c9059"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0016-c26c4e03414c-454",
+    "policy": "diffusiongemma",
+    "decisions": 84,
+    "replay_sha256": "b9691cd4d2fc0423a9c38891dbbb575978c9bd7426f0f81c86977804b3b8c2db"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0021-773d84f683e5-402",
+    "policy": "diffusiongemma",
+    "decisions": 85,
+    "replay_sha256": "3258dc7598db7c5a652a4f9cf23410029a2d4dc6b25ecc0474a5ea33807f45dd"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0060-27042fa1beca-509",
+    "policy": "diffusiongemma",
+    "decisions": 35,
+    "replay_sha256": "ce08819071434a41f5c1c1abd0372f61b0bdbae1b5e70abec8240ed60710ac15"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0054-27042fa1beca-503",
+    "policy": "diffusiongemma",
+    "decisions": 54,
+    "replay_sha256": "aae89587a695317c153d3582a0cda2b106ee312259cddf370421c9d044457512"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0003-27042fa1beca-452",
+    "policy": "diffusiongemma",
+    "decisions": 52,
+    "replay_sha256": "afc0e991be715183f519dab2489e2c5cd7e4ee3fe19d754d9c403252196cf259"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0045-b3da27d6f5e1-402",
+    "policy": "diffusiongemma",
+    "decisions": 74,
+    "replay_sha256": "eb44b1d0190ec5077ff53b1c9cb22c3454bcf6028fea81d3d50e636a354eb8bd"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0026-26df8c566832-401",
+    "policy": "diffusiongemma",
+    "decisions": 121,
+    "replay_sha256": "b1087acc33372ce50e0e73b96938caea248517712f7919ff5717ecfa50cb316c"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0012-c26c4e03414c-450",
+    "policy": "diffusiongemma",
+    "decisions": 71,
+    "replay_sha256": "0a8389f057a1ca26d9161ef54f1527385834531033c4da0bbace3f0f814712da"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0066-b3da27d6f5e1-505",
+    "policy": "diffusiongemma",
+    "decisions": 110,
+    "replay_sha256": "ef3dc0877db0169e4e7da81c748e1aaaf12e5abdcf1ed9803da9936a6abcbff8"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0031-26df8c566832-452",
+    "policy": "diffusiongemma",
+    "decisions": 83,
+    "replay_sha256": "3c6745f941e2253d83a3fc8f4aaf53d3eec7c30d25267edbb16d32ac812d97ba"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0006-27042fa1beca-403",
+    "policy": "diffusiongemma",
+    "decisions": 49,
+    "replay_sha256": "f3298b064710283dd820c0f860583907cf698942b4caeb39756daf399b182f27"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0036-27042fa1beca-400",
+    "policy": "diffusiongemma",
+    "decisions": 54,
+    "replay_sha256": "22157dda10f6812571647910d28daa5798b1618c5710a2d10b491c041441f402"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0002-27042fa1beca-451",
+    "policy": "diffusiongemma",
+    "decisions": 42,
+    "replay_sha256": "c433cfc5c10207caa8e10e1a1a9103a58fac13db9ff6c0f7309e6a4f10854b13"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0048-b3da27d6f5e1-452",
+    "policy": "diffusiongemma",
+    "decisions": 86,
+    "replay_sha256": "061f4b9ae0428490787973bb68361df7d8f8b4b535be91ffba8a00451338396e"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0010-c26c4e03414c-404",
+    "policy": "diffusiongemma",
+    "decisions": 95,
+    "replay_sha256": "dffb18b7dbd82eb78474c4a02a355e3e144b1fa0792bab7466dfe460c8806fa0"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0068-b3da27d6f5e1-507",
+    "policy": "diffusiongemma",
+    "decisions": 112,
+    "replay_sha256": "d30b2ad571e8b1fa9c4d68598c1c3535b6bf4ebb96de68549726044a0603029f"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0032-26df8c566832-453",
+    "policy": "diffusiongemma",
+    "decisions": 105,
+    "replay_sha256": "0758e9de877e83e1277baaf4c8e786ea0e85472c4d380c257e4b1df855b4120c"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0018-27042fa1beca-402",
+    "policy": "diffusiongemma",
+    "decisions": 37,
+    "replay_sha256": "36d6b078cb996541957c4ab2cbfafe24bb4beb925a8dadf697f86c0b5f0e6bc6"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0004-27042fa1beca-453",
+    "policy": "diffusiongemma",
+    "decisions": 62,
+    "replay_sha256": "c6dedb66af197a93a52e2f680ca17e653d9d2d87bef60e8487f9d588aaf42983"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0035-27042fa1beca-404",
+    "policy": "diffusiongemma",
+    "decisions": 41,
+    "replay_sha256": "7163c5725f76a3a36b79959829778cc1d6a3ad22a4d899b5885b5c8e35acb2b9"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0070-b3da27d6f5e1-509",
+    "policy": "diffusiongemma",
+    "decisions": 84,
+    "replay_sha256": "c116839bd6bba3d84f4c353e6105ea6fd855f6f73ab7f3d2cfc676ff48ce7ce2"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0005-27042fa1beca-454",
+    "policy": "diffusiongemma",
+    "decisions": 32,
+    "replay_sha256": "876076176c2d36f477aeadeb3ee6c2c55bff1477fdfbead663529eba00a02429"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0053-27042fa1beca-502",
+    "policy": "diffusiongemma",
+    "decisions": 57,
+    "replay_sha256": "12ade1c0060d47c14f50200a50393743f6ba11f416cff61620a7b9d9c092ae02"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0025-c26c4e03414c-405",
+    "policy": "diffusiongemma",
+    "decisions": 67,
+    "replay_sha256": "fd7c67afcbd8e8bc1e9a15ccf171b5112dee1629e2d18573ccd6ebb15f3f8dd4"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0051-27042fa1beca-500",
+    "policy": "diffusiongemma",
+    "decisions": 39,
+    "replay_sha256": "72783b5530670360ec0a2a73400c31f6c00161971d585745fc0f70f6e961e3f5"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0049-b3da27d6f5e1-453",
+    "policy": "diffusiongemma",
+    "decisions": 104,
+    "replay_sha256": "efe8f57abce54b83977b7bb89935733f1c33de0bf91df52ea7c97b2cfd25d2b5"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0020-773d84f683e5-401",
+    "policy": "diffusiongemma",
+    "decisions": 73,
+    "replay_sha256": "150f449d1abd133309637dcf324b8dfd7dcb3023eb9ccf26620daa85bc37cb5e"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0043-b3da27d6f5e1-405",
+    "policy": "diffusiongemma",
+    "decisions": 67,
+    "replay_sha256": "7a9814076de0cda0290f1a0bee05da8e1458052b7274b72baf3f0f6deee42d7c"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0041-27042fa1beca-403",
+    "policy": "diffusiongemma",
+    "decisions": 39,
+    "replay_sha256": "759612c3afe807d4889a2083a288e6cd1e69d24262d35621ac6e5fce005deeb2"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0040-27042fa1beca-405",
+    "policy": "diffusiongemma",
+    "decisions": 34,
+    "replay_sha256": "f77211caeed21502ef2864e3f072a141bfb8a6cfe163c52598e0e1a13117477b"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0008-27042fa1beca-405",
+    "policy": "diffusiongemma",
+    "decisions": 34,
+    "replay_sha256": "ae53aeb2090ca7e7aedf60495af003657ba74a2e474c66d37de2c44a700ff437"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0052-27042fa1beca-501",
+    "policy": "diffusiongemma",
+    "decisions": 66,
+    "replay_sha256": "2829154d310efff92104ee35eb38ed745b303fb6a8dd98ede54e398e086592c1"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0030-26df8c566832-451",
+    "policy": "diffusiongemma",
+    "decisions": 94,
+    "replay_sha256": "5a7b4cf630ea771274710a9d57d40794e456731ec8417a9e1115061f4eebfb52"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0046-b3da27d6f5e1-450",
+    "policy": "diffusiongemma",
+    "decisions": 91,
+    "replay_sha256": "4461ae80b683bfa4218d70ec64162c444ddcba0ae1861328735d4e4760b6ac4b"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0015-c26c4e03414c-453",
+    "policy": "diffusiongemma",
+    "decisions": 75,
+    "replay_sha256": "5683fc0eb6e086e8e122d810a478f2ebe4444c8e88b3f178dcd64a0699bd27e2"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0034-27042fa1beca-403",
+    "policy": "diffusiongemma",
+    "decisions": 39,
+    "replay_sha256": "9662557f6dfaca89918c90570e50557563f5c6fc62e8cf41ee22a64ec7608782"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0014-c26c4e03414c-452",
+    "policy": "diffusiongemma",
+    "decisions": 83,
+    "replay_sha256": "53d12c46270682b02a8bbd234f92b660c092539fc069be5c348e1eb43d9fa4a2"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0023-c26c4e03414c-401",
+    "policy": "diffusiongemma",
+    "decisions": 70,
+    "replay_sha256": "e9f67f92dc114d4b7b6b993ad59106f0c3fe26c4d0743fa5f4ebbbe1c987eaff"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0037-dcd889467c37-403",
+    "policy": "diffusiongemma",
+    "decisions": 109,
+    "replay_sha256": "49575e5371921eb1b276b323f27136528308844b9758fd46bdbce55ba2aae6cb"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0013-c26c4e03414c-451",
+    "policy": "diffusiongemma",
+    "decisions": 65,
+    "replay_sha256": "bdf5d4353e633ee1334475062b43914dae5b5b52b4848dc93bcf3f2889502b47"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0059-27042fa1beca-508",
+    "policy": "diffusiongemma",
+    "decisions": 42,
+    "replay_sha256": "b13acd55eafe69a368a80af152c0dd4c422fdf3a3800334f28af8cd0eb8b2aae"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0067-b3da27d6f5e1-506",
+    "policy": "diffusiongemma",
+    "decisions": 86,
+    "replay_sha256": "bca7a702361ec2b4e7aebb7aa950af6b0878e2d4e5855947a84042dd6f3c58b4"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0022-773d84f683e5-400",
+    "policy": "diffusiongemma",
+    "decisions": 93,
+    "replay_sha256": "9037d06cdcca16e42851d2d0eaefeba852b693459a9dc058deb51ae6517595a9"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0057-27042fa1beca-506",
+    "policy": "diffusiongemma",
+    "decisions": 43,
+    "replay_sha256": "d8e3314eb67e98513fe79cc5508d79101d844454d0e541bdd778e0f8e8945d76"
+  },
+  {
+    "path": "results/raw/gepa-gemma-sol-v2/episodes/0007-27042fa1beca-404",
+    "policy": "diffusiongemma",
+    "decisions": 51,
+    "replay_sha256": "83bf7719e64803cbae38651cd1037918e30bfe472d78dd87a3bc7015e6fe8480"
+  }
+]

@@ -1,0 +1,210 @@
+{
+  "frames": {
+    "explicit-negatives-zoom": {
+      "n": 48,
+      "negative_count": 24,
+      "positive_count": 24,
+      "false_target": 5,
+      "true_target": 24,
+      "false_fire": 3,
+      "median_ms": 309.22305200147093,
+      "by_category": {
+        "hard_negative": {
+          "n": 16,
+          "target_predictions": 5
+        },
+        "clean_negative": {
+          "n": 8,
+          "target_predictions": 0
+        },
+        "positive": {
+          "n": 24,
+          "target_predictions": 24
+        }
+      }
+    },
+    "full-frame": {
+      "n": 48,
+      "negative_count": 24,
+      "positive_count": 24,
+      "false_target": 11,
+      "true_target": 24,
+      "false_fire": 2,
+      "median_ms": 325.9277600009227,
+      "by_category": {
+        "hard_negative": {
+          "n": 16,
+          "target_predictions": 9
+        },
+        "clean_negative": {
+          "n": 8,
+          "target_predictions": 2
+        },
+        "positive": {
+          "n": 24,
+          "target_predictions": 24
+        }
+      }
+    },
+    "presence-full": {
+      "n": 48,
+      "negative_count": 24,
+      "positive_count": 24,
+      "false_target": 2,
+      "true_target": 24,
+      "false_fire": null,
+      "median_ms": 309.2393005026679,
+      "by_category": {
+        "hard_negative": {
+          "n": 16,
+          "target_predictions": 2
+        },
+        "clean_negative": {
+          "n": 8,
+          "target_predictions": 0
+        },
+        "positive": {
+          "n": 24,
+          "target_predictions": 24
+        }
+      }
+    },
+    "zoom-baseline": {
+      "n": 48,
+      "negative_count": 24,
+      "positive_count": 24,
+      "false_target": 16,
+      "true_target": 24,
+      "false_fire": 3,
+      "median_ms": 326.2936305000039,
+      "by_category": {
+        "hard_negative": {
+          "n": 16,
+          "target_predictions": 16
+        },
+        "clean_negative": {
+          "n": 8,
+          "target_predictions": 0
+        },
+        "positive": {
+          "n": 24,
+          "target_predictions": 24
+        }
+      }
+    }
+  },
+  "live": {
+    "02-live-development": [
+      {
+        "seed": 3401,
+        "controller": "explicit-negatives",
+        "kills": 0,
+        "misses": 41,
+        "decisions": 50,
+        "model_calls": 50,
+        "false_target_decisions": 0,
+        "absent_observations": 5,
+        "turn_reversals": 0,
+        "game_seconds": 29.0,
+        "wall_seconds": 16.953555087995483,
+        "latency_ms": {
+          "50": 176.79978200249025,
+          "90": 331.25192649749806,
+          "95": 337.09461695070786
+        }
+      },
+      {
+        "seed": 3401,
+        "controller": "presence-gated",
+        "kills": 6,
+        "misses": 0,
+        "decisions": 57,
+        "model_calls": 86,
+        "false_target_decisions": 0,
+        "absent_observations": 29,
+        "turn_reversals": 0,
+        "game_seconds": 9.4,
+        "wall_seconds": 31.531885290998616,
+        "latency_ms": {
+          "50": 622.1146499956376,
+          "90": 657.5331847983762,
+          "95": 660.2034750001621
+        }
+      }
+    ],
+    "03-live-validation": [
+      {
+        "seed": 3500,
+        "controller": "presence-gated",
+        "kills": 6,
+        "misses": 2,
+        "decisions": 59,
+        "model_calls": 89,
+        "false_target_decisions": 0,
+        "absent_observations": 29,
+        "turn_reversals": 0,
+        "game_seconds": 10.771428571428572,
+        "wall_seconds": 32.650462636003795,
+        "latency_ms": {
+          "50": 634.4925059966045,
+          "90": 645.9605138006737,
+          "95": 646.7173898992769
+        }
+      },
+      {
+        "seed": 3500,
+        "controller": "zoom-baseline",
+        "kills": 6,
+        "misses": 2,
+        "decisions": 59,
+        "model_calls": 59,
+        "false_target_decisions": 0,
+        "absent_observations": 29,
+        "turn_reversals": 0,
+        "game_seconds": 10.771428571428572,
+        "wall_seconds": 23.625477995999972,
+        "latency_ms": {
+          "50": 330.08317200437887,
+          "90": 338.6479898006655,
+          "95": 349.05548019814887
+        }
+      },
+      {
+        "seed": 3501,
+        "controller": "presence-gated",
+        "kills": 6,
+        "misses": 0,
+        "decisions": 54,
+        "model_calls": 79,
+        "false_target_decisions": 0,
+        "absent_observations": 29,
+        "turn_reversals": 0,
+        "game_seconds": 9.057142857142857,
+        "wall_seconds": 29.445392326997535,
+        "latency_ms": {
+          "50": 336.14531450075447,
+          "90": 662.4140570012969,
+          "95": 664.6378970021033
+        }
+      },
+      {
+        "seed": 3501,
+        "controller": "zoom-baseline",
+        "kills": 6,
+        "misses": 2,
+        "decisions": 77,
+        "model_calls": 77,
+        "false_target_decisions": 21,
+        "absent_observations": 51,
+        "turn_reversals": 18,
+        "game_seconds": 12.82857142857143,
+        "wall_seconds": 29.87843359800172,
+        "latency_ms": {
+          "50": 330.45769200543873,
+          "90": 336.6833255975507,
+          "95": 341.20656739833066
+        }
+      }
+    ]
+  }
+}

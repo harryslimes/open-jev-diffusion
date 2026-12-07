@@ -1,0 +1,227 @@
+[
+  {
+    "policy": "diffusiongemma",
+    "scenario": "defend_the_center",
+    "observation": "pixels",
+    "mode": "direct",
+    "ticks": 8,
+    "chunk": 1,
+    "execute": 1,
+    "steps": 1,
+    "vision": "default",
+    "parser": "not_applicable",
+    "experiment": "results/raw/gemma-aim-v1",
+    "prompt_condition": "aiming",
+    "crosshair": false,
+    "n": 5,
+    "seeds": [
+      300,
+      304,
+      301,
+      302,
+      303
+    ],
+    "reward_mean": -0.4,
+    "reward_std": 0.5477225575051662,
+    "reward_bootstrap95": [
+      -0.8,
+      0.0
+    ],
+    "kills_mean": 0.6,
+    "kills_std": 0.5477225575051662,
+    "survival_seconds_mean": 9.108571428571427,
+    "latency_ms": {
+      "50": 199.82859249921603,
+      "90": 205.7606898004451,
+      "95": 207.2076571999787
+    },
+    "peak_cuda_bytes": 0,
+    "peak_device_used_bytes": 25152974848,
+    "device_memory_attributable_to_policy": true,
+    "peak_process_tree_rss_bytes": 8731222016,
+    "effective_wall_policy_hz": 4.2545618572690405,
+    "decision_count": 202,
+    "invalid_generated_outputs": 0,
+    "invalid_generated_output_rate": 0.0,
+    "raw": [
+      "results/raw/gemma-aim-v1/aiming-300/summary.json",
+      "results/raw/gemma-aim-v1/aiming-304/summary.json",
+      "results/raw/gemma-aim-v1/aiming-301/summary.json",
+      "results/raw/gemma-aim-v1/aiming-302/summary.json",
+      "results/raw/gemma-aim-v1/aiming-303/summary.json"
+    ],
+    "mean_action_score_entropy": 0.771505380104955,
+    "early_slot_argmax_agreement": null,
+    "mean_generated_tokens": 1.0,
+    "prompt_tokenizer": "standard",
+    "mean_denoising_steps_used": 1.0,
+    "chosen_execution_prefix_counts": {
+      "TURN_LEFT": 85,
+      "TURN_RIGHT": 108,
+      "SHOOT": 9
+    },
+    "most_common_prefix_fraction": 0.5346534653465347,
+    "model_preprocessing_ms": {
+      "50": 0.3639589995145798,
+      "90": 0.43642379951052135,
+      "95": 0.5065207504230783
+    },
+    "invalid_action_rate": 0.0,
+    "distance_travelled_mean": 87.63853489112655,
+    "ammo_spent_lower_bound_mean": 1.6,
+    "damage_dealt_mean": 7.0,
+    "damage_taken_mean": 117.6,
+    "damage_per_net_ammo_drop": 4.375,
+    "goal_success_rate": null
+  },
+  {
+    "policy": "diffusiongemma",
+    "scenario": "defend_the_center",
+    "observation": "pixels",
+    "mode": "direct",
+    "ticks": 8,
+    "chunk": 1,
+    "execute": 1,
+    "steps": 1,
+    "vision": "default",
+    "parser": "not_applicable",
+    "experiment": "results/raw/gemma-aim-v1",
+    "prompt_condition": "crosshair",
+    "crosshair": true,
+    "n": 5,
+    "seeds": [
+      304,
+      300,
+      303,
+      302,
+      301
+    ],
+    "reward_mean": 0.0,
+    "reward_std": 0.7071067811865476,
+    "reward_bootstrap95": [
+      -0.6,
+      0.6
+    ],
+    "kills_mean": 1.0,
+    "kills_std": 0.7071067811865476,
+    "survival_seconds_mean": 9.69142857142857,
+    "latency_ms": {
+      "50": 198.66067900056805,
+      "90": 203.01128839964804,
+      "95": 204.52778480057532
+    },
+    "peak_cuda_bytes": 0,
+    "peak_device_used_bytes": 25154154496,
+    "device_memory_attributable_to_policy": true,
+    "peak_process_tree_rss_bytes": 9486262272,
+    "effective_wall_policy_hz": 4.294600573228694,
+    "decision_count": 214,
+    "invalid_generated_outputs": 0,
+    "invalid_generated_output_rate": 0.0,
+    "raw": [
+      "results/raw/gemma-aim-v1/crosshair-304/summary.json",
+      "results/raw/gemma-aim-v1/crosshair-300/summary.json",
+      "results/raw/gemma-aim-v1/crosshair-303/summary.json",
+      "results/raw/gemma-aim-v1/crosshair-302/summary.json",
+      "results/raw/gemma-aim-v1/crosshair-301/summary.json"
+    ],
+    "mean_action_score_entropy": 0.7768034760553513,
+    "early_slot_argmax_agreement": null,
+    "mean_generated_tokens": 1.0,
+    "prompt_tokenizer": "standard",
+    "mean_denoising_steps_used": 1.0,
+    "chosen_execution_prefix_counts": {
+      "TURN_LEFT": 67,
+      "TURN_RIGHT": 126,
+      "SHOOT": 21
+    },
+    "most_common_prefix_fraction": 0.5887850467289719,
+    "model_preprocessing_ms": {
+      "50": 0.3475365001577302,
+      "90": 0.40975150022859463,
+      "95": 0.4879759992945759
+    },
+    "invalid_action_rate": 0.0,
+    "distance_travelled_mean": 96.29811974216406,
+    "ammo_spent_lower_bound_mean": 4.2,
+    "damage_dealt_mean": 10.0,
+    "damage_taken_mean": 111.6,
+    "damage_per_net_ammo_drop": 2.380952380952381,
+    "goal_success_rate": null
+  },
+  {
+    "policy": "diffusiongemma",
+    "scenario": "defend_the_center",
+    "observation": "pixels",
+    "mode": "direct",
+    "ticks": 8,
+    "chunk": 1,
+    "execute": 1,
+    "steps": 1,
+    "vision": "default",
+    "parser": "not_applicable",
+    "experiment": "results/raw/gemma-aim-v1",
+    "prompt_condition": "original",
+    "crosshair": false,
+    "n": 5,
+    "seeds": [
+      300,
+      303,
+      302,
+      301,
+      304
+    ],
+    "reward_mean": 1.2,
+    "reward_std": 1.0954451150103324,
+    "reward_bootstrap95": [
+      0.4,
+      2.0
+    ],
+    "kills_mean": 2.2,
+    "kills_std": 1.0954451150103321,
+    "survival_seconds_mean": 11.04,
+    "latency_ms": {
+      "50": 201.1837280006148,
+      "90": 205.8938954003679,
+      "95": 208.96793600004455
+    },
+    "peak_cuda_bytes": 0,
+    "peak_device_used_bytes": 25085800448,
+    "device_memory_attributable_to_policy": true,
+    "peak_process_tree_rss_bytes": 9530986496,
+    "effective_wall_policy_hz": 4.0800763486931855,
+    "decision_count": 243,
+    "invalid_generated_outputs": 0,
+    "invalid_generated_output_rate": 0.0,
+    "raw": [
+      "results/raw/gemma-aim-v1/original-300/summary.json",
+      "results/raw/gemma-aim-v1/original-303/summary.json",
+      "results/raw/gemma-aim-v1/original-302/summary.json",
+      "results/raw/gemma-aim-v1/original-301/summary.json",
+      "results/raw/gemma-aim-v1/original-304/summary.json"
+    ],
+    "mean_action_score_entropy": 0.7920465750704512,
+    "early_slot_argmax_agreement": null,
+    "mean_generated_tokens": 1.0,
+    "prompt_tokenizer": "standard",
+    "mean_denoising_steps_used": 1.0,
+    "chosen_execution_prefix_counts": {
+      "TURN_LEFT": 57,
+      "TURN_RIGHT": 30,
+      "SHOOT": 156
+    },
+    "most_common_prefix_fraction": 0.6419753086419753,
+    "model_preprocessing_ms": {
+      "50": 0.3632570005720481,
+      "90": 0.4192541997326771,
+      "95": 0.47013150033308176
+    },
+    "invalid_action_rate": 0.0,
+    "distance_travelled_mean": 100.9594247767969,
+    "ammo_spent_lower_bound_mean": 21.4,
+    "damage_dealt_mean": 21.0,
+    "damage_taken_mean": 106.4,
+    "damage_per_net_ammo_drop": 0.9813084112149533,
+    "goal_success_rate": null
+  }
+]

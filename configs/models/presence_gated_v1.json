@@ -1,0 +1,10 @@
+{
+ "name":"presence-gated", "presence_gate":true,
+ "gate":"full-frame binary argmax; no calibrated threshold applied",
+ "aim":"unchanged precision prompt on fixed central 2x crop",
+ "aim_turn":6,"fine_turn":2,"pulse":true,
+ "image_tokens":560,"canvas":32,"denoising_steps":1,"noise_seed":11,
+ "frozen_before_new_validation":true,
+ "development":"Known problematic seed 3401: 6 kills, 0 misses, 0 false-target decisions, 57 control decisions, 86 model calls. Original had 6 kills, 2 misses, 49 false-target decisions, 106 model calls.",
+ "limitations":"Two calls when presence is predicted; still two false positives on the mined frame corpus. No guarantee against new visual artifacts."
+}

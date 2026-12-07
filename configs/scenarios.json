@@ -1,0 +1,5 @@
+{
+  "defend_the_center": {"task": "Aim at approaching enemies and shoot to survive.", "timeout": 2100, "actions": ["TURN_LEFT", "TURN_RIGHT", "SHOOT"]},
+  "my_way_home": {"task": "Navigate the maze and reach the green armour goal.", "timeout": 2100, "actions": ["FORWARD", "BACKWARD", "STRAFE_LEFT", "STRAFE_RIGHT", "TURN_LEFT", "TURN_RIGHT"]},
+  "deadly_corridor": {"task": "Advance through the corridor, kill enemies, survive, and reach the green armour.", "timeout": 2100, "actions": ["WAIT", "FORWARD", "BACKWARD", "STRAFE_LEFT", "STRAFE_RIGHT", "TURN_LEFT", "TURN_RIGHT", "SHOOT", "FORWARD_SHOOT", "STRAFE_LEFT_SHOOT", "STRAFE_RIGHT_SHOOT", "TURN_LEFT_SHOOT", "TURN_RIGHT_SHOOT", "USE"]}
+}

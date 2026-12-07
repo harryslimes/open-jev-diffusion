@@ -1,0 +1,74 @@
+[
+  {
+    "path": "results/raw/gemma-batch-v1/batch4-801",
+    "policy": "diffusiongemma",
+    "decisions": 36,
+    "replay_sha256": "27179d44596c93f5eba24663d62635aaaba12257ea02e33833dc2033aef61485"
+  },
+  {
+    "path": "results/raw/gemma-batch-v1/batch1-800",
+    "policy": "diffusiongemma",
+    "decisions": 53,
+    "replay_sha256": "a63889fa88f4a4f6f6f51b9a325428289fc7b68733bc456c58f4bc91b9ee2de5"
+  },
+  {
+    "path": "results/raw/gemma-batch-v1/batch1-803",
+    "policy": "diffusiongemma",
+    "decisions": 45,
+    "replay_sha256": "7a494a9e7463cfa1698fa3c1eb02084112fb6b14aa528e42b4da13dd4c10ee14"
+  },
+  {
+    "path": "results/raw/gemma-batch-v1/batch4-800",
+    "policy": "diffusiongemma",
+    "decisions": 31,
+    "replay_sha256": "f753888f8b02948e02c5cfa7883983880cf9b736379e82019a9d008786ec18c6"
+  },
+  {
+    "path": "results/raw/gemma-batch-v1/batch2-803",
+    "policy": "diffusiongemma",
+    "decisions": 34,
+    "replay_sha256": "7a811013c09f6bdf452b63639c41b9f2dbf5e86ca9b12c72898c3762934bd353"
+  },
+  {
+    "path": "results/raw/gemma-batch-v1/batch2-802",
+    "policy": "diffusiongemma",
+    "decisions": 56,
+    "replay_sha256": "6dabaee21c8224c8817d6bdf775b3997de3c0de72cd2e959ced61fb897cdb2d7"
+  },
+  {
+    "path": "results/raw/gemma-batch-v1/batch4-803",
+    "policy": "diffusiongemma",
+    "decisions": 34,
+    "replay_sha256": "6f3e81600190fa79caff05a64bacbc8b580829054c236f3985fa7c74cafbcf67"
+  },
+  {
+    "path": "results/raw/gemma-batch-v1/batch2-800",
+    "policy": "diffusiongemma",
+    "decisions": 31,
+    "replay_sha256": "258c9673f066d300e8414dae3a0893e28a15072b8fd9b5ef0e5bae1e0e0b7cd8"
+  },
+  {
+    "path": "results/raw/gemma-batch-v1/batch1-802",
+    "policy": "diffusiongemma",
+    "decisions": 58,
+    "replay_sha256": "e1235316bab16b1371be7fc59ac98e5e28d8f00016ffd0e464996e6187bb1006"
+  },
+  {
+    "path": "results/raw/gemma-batch-v1/batch4-802",
+    "policy": "diffusiongemma",
+    "decisions": 46,
+    "replay_sha256": "7b020abd0ddf6d510fc7785f18062135b6bcd2a15457153a9533b95fbb2751fb"
+  },
+  {
+    "path": "results/raw/gemma-batch-v1/batch1-801",
+    "policy": "diffusiongemma",
+    "decisions": 44,
+    "replay_sha256": "2af411ae323c28a5fafbec63267356d5f012f58eed491ef68cc745917690916e"
+  },
+  {
+    "path": "results/raw/gemma-batch-v1/batch2-801",
+    "policy": "diffusiongemma",
+    "decisions": 33,
+    "replay_sha256": "c24de46dccbdb122c0a14c0fdf21a1891c5fc03a809d30c6d7f99adbf6e81e83"
+  }
+]

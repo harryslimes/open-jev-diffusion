@@ -1,0 +1,22 @@
+{
+  "scenario": "defend_the_center",
+  "kind": "sweep",
+  "seed": 901,
+  "kills": 1.0,
+  "damage_dealt": 15.0,
+  "damage_taken": 116.0,
+  "rounds_fired": 15,
+  "hit_rounds": 1,
+  "missed_rounds": 14,
+  "unmatched_hits": 0,
+  "survival_seconds": 6.857142857142857,
+  "score": -0.8300000000000001,
+  "score_terms": {
+    "kills": 2.0,
+    "damage_dealt": 0.15,
+    "missed_rounds": -2.1,
+    "rounds_fired": -0.3,
+    "damage_taken": -0.58,
+    "no_combat_contribution": 0.0
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "scenario": "basic",
+  "kind": "shoot",
+  "seed": 901,
+  "kills": 1.0,
+  "damage_dealt": 10.0,
+  "damage_taken": 0.0,
+  "rounds_fired": 16,
+  "hit_rounds": 1,
+  "missed_rounds": 15,
+  "unmatched_hits": 0,
+  "ammo_gained": 0,
+  "ambiguous_pickup_ticks": 0,
+  "survival_seconds": 6.171428571428572,
+  "score": -0.56,
+  "score_terms": {
+    "kills": 2.0,
+    "damage_dealt": 0.01,
+    "missed_rounds": -2.25,
+    "rounds_fired": -0.32,
+    "damage_taken": -0.0,
+    "no_combat_contribution": 0.0
+  }
+}

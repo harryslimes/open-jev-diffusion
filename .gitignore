@@ -1,0 +1,27 @@
+# Python / tooling
+.venv*/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.cache/
+node_modules/
+
+# Local agent / editor configuration (machine-specific)
+.mcp.json
+.claude/
+.mc-paste/
+
+# Fetched upstream sources, weights and engine scratch files
+external/
+checkpoints/
+_vizdoom/
+_vizdoom.ini
+
+# Raw episode directories (~5.6 GB of frames, logs and videos) stay local;
+# aggregate results and evidence manifests under results/ are tracked.
+results/raw/
+
+# Largest side-by-side clips are kept out of history; the rest of videos/ is tracked.
+videos/aiming-v2-3400-paired.mp4
+videos/presence-gated-3500-paired.mp4

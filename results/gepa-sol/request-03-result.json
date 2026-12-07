@@ -1,0 +1,21 @@
+{
+  "model": "gpt-5.6-sol",
+  "sdk": "0.154.0",
+  "thread": "01a0af25-3578-7c33-a622-a7efe4cfb1b5",
+  "request": "request-03.json",
+  "elapsed_ms": 40245,
+  "usage": {
+    "input_tokens": 20460,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 1282,
+    "reasoning_output_tokens": 1034
+  },
+  "proposal": {
+    "rationale": "All three opening frames show a tiny enemy essentially under the crosshair, yet the parent turns away on seeds 401 and 402; those choices are borderline, whereas seed 405 already shoots. Raising SHOOT bias moderately from -0.2 to 0.15 should convert such useful close decisions while preserving strong turn choices such as seed 405 decision 20. The prompt explicitly treats tiny distant enemies as valid targets and permits firing during small corrections, avoiding the previously harmful centred-only restriction. Four-tick turns retain useful aiming precision, and remaining ammunition at death shows no need to conserve shots.",
+    "prompt": "Attack visible enemies aggressively, including tiny distant ones. If an enemy is on or near the centre crosshair, SHOOT repeatedly; do not turn away from a centred target. If it is clearly left, TURN_LEFT; if clearly right, TURN_RIGHT, until it approaches the crosshair. Keep shooting during small aiming corrections rather than waiting for perfect alignment. After a kill or when no enemy is visible, turn to search. Prioritise fast kills over ammunition conservation.",
+    "ticks": 4,
+    "crosshair": true,
+    "shoot_bias": 0.15
+  }
+}

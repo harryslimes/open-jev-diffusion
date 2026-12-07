@@ -1,0 +1,313 @@
+{
+  "episodes": [
+    {
+      "backend": "original",
+      "seed": 3600,
+      "metrics": {
+        "kills": 15.0,
+        "damage_dealt": 130.0,
+        "damage_taken": 108.0,
+        "rounds_fired": 19,
+        "hit_rounds": 15,
+        "missed_rounds": 4,
+        "unmatched_hits": 0,
+        "ammo_gained": 0,
+        "ambiguous_pickup_ticks": 0,
+        "survival_seconds": 24.914285714285715,
+        "score": 28.63,
+        "score_terms": {
+          "kills": 30.0,
+          "damage_dealt": 0.15,
+          "missed_rounds": -0.6,
+          "rounds_fired": -0.38,
+          "damage_taken": -0.54,
+          "no_combat_contribution": 0.0
+        }
+      },
+      "latency_ms": {
+        "50": 648.1185694974556,
+        "90": 658.408058196801,
+        "95": 661.5785998950741
+      },
+      "by_model_calls": {
+        "1": {
+          "n": 22,
+          "median_ms": 323.8307774954592,
+          "p95_ms": 328.50810905292747
+        },
+        "2": {
+          "n": 96,
+          "median_ms": 649.8047049972229,
+          "p95_ms": 662.3207979955623
+        }
+      },
+      "decisions": 118,
+      "peak_device_bytes": 24923062272,
+      "same_control_trace_as_original": true
+    },
+    {
+      "backend": "original",
+      "seed": 3601,
+      "metrics": {
+        "kills": 19.0,
+        "damage_dealt": 195.0,
+        "damage_taken": 60.0,
+        "rounds_fired": 21,
+        "hit_rounds": 19,
+        "missed_rounds": 2,
+        "unmatched_hits": 0,
+        "ammo_gained": 0,
+        "ambiguous_pickup_ticks": 0,
+        "survival_seconds": 30.0,
+        "score": 37.17,
+        "score_terms": {
+          "kills": 38.0,
+          "damage_dealt": 0.19,
+          "missed_rounds": -0.3,
+          "rounds_fired": -0.42,
+          "damage_taken": -0.3,
+          "no_combat_contribution": 0.0
+        }
+      },
+      "latency_ms": {
+        "50": 651.3410199986538,
+        "90": 665.2471612018417,
+        "95": 670.9447935994831
+      },
+      "by_model_calls": {
+        "1": {
+          "n": 21,
+          "median_ms": 323.90883500193013,
+          "p95_ms": 329.8407500042231
+        },
+        "2": {
+          "n": 132,
+          "median_ms": 652.4843254992447,
+          "p95_ms": 674.2825461984467
+        }
+      },
+      "decisions": 153,
+      "peak_device_bytes": 24918409216,
+      "same_control_trace_as_original": true
+    },
+    {
+      "backend": "default",
+      "seed": 3600,
+      "metrics": {
+        "kills": 15.0,
+        "damage_dealt": 130.0,
+        "damage_taken": 108.0,
+        "rounds_fired": 19,
+        "hit_rounds": 15,
+        "missed_rounds": 4,
+        "unmatched_hits": 0,
+        "ammo_gained": 0,
+        "ambiguous_pickup_ticks": 0,
+        "survival_seconds": 24.914285714285715,
+        "score": 28.63,
+        "score_terms": {
+          "kills": 30.0,
+          "damage_dealt": 0.15,
+          "missed_rounds": -0.6,
+          "rounds_fired": -0.38,
+          "damage_taken": -0.54,
+          "no_combat_contribution": 0.0
+        }
+      },
+      "latency_ms": {
+        "50": 461.76598199963337,
+        "90": 464.83613009695546,
+        "95": 466.05474520183634
+      },
+      "by_model_calls": {
+        "1": {
+          "n": 22,
+          "median_ms": 228.56460449838778,
+          "p95_ms": 230.04900330342934
+        },
+        "2": {
+          "n": 96,
+          "median_ms": 462.3230329998478,
+          "p95_ms": 466.4869832467957
+        }
+      },
+      "decisions": 118,
+      "peak_device_bytes": 25283964928,
+      "same_control_trace_as_original": true
+    },
+    {
+      "backend": "default",
+      "seed": 3601,
+      "metrics": {
+        "kills": 19.0,
+        "damage_dealt": 195.0,
+        "damage_taken": 60.0,
+        "rounds_fired": 21,
+        "hit_rounds": 19,
+        "missed_rounds": 2,
+        "unmatched_hits": 0,
+        "ammo_gained": 0,
+        "ambiguous_pickup_ticks": 0,
+        "survival_seconds": 30.0,
+        "score": 37.17,
+        "score_terms": {
+          "kills": 38.0,
+          "damage_dealt": 0.19,
+          "missed_rounds": -0.3,
+          "rounds_fired": -0.42,
+          "damage_taken": -0.3,
+          "no_combat_contribution": 0.0
+        }
+      },
+      "latency_ms": {
+        "50": 460.5201769954874,
+        "90": 464.8267996002687,
+        "95": 465.520086401375
+      },
+      "by_model_calls": {
+        "1": {
+          "n": 21,
+          "median_ms": 227.9725030020927,
+          "p95_ms": 230.93241100286832
+        },
+        "2": {
+          "n": 132,
+          "median_ms": 461.2360669998452,
+          "p95_ms": 465.80425375032064
+        }
+      },
+      "decisions": 153,
+      "peak_device_bytes": 25284161536,
+      "same_control_trace_as_original": true
+    },
+    {
+      "backend": "cudnn",
+      "seed": 3600,
+      "metrics": {
+        "kills": 1.0,
+        "damage_dealt": 5.0,
+        "damage_taken": 108.0,
+        "rounds_fired": 6,
+        "hit_rounds": 1,
+        "missed_rounds": 5,
+        "unmatched_hits": 0,
+        "ammo_gained": 0,
+        "ambiguous_pickup_ticks": 0,
+        "survival_seconds": 7.0285714285714285,
+        "score": 0.6,
+        "score_terms": {
+          "kills": 2.0,
+          "damage_dealt": 0.01,
+          "missed_rounds": -0.75,
+          "rounds_fired": -0.12,
+          "damage_taken": -0.54,
+          "no_combat_contribution": 0.0
+        }
+      },
+      "latency_ms": {
+        "50": 372.6906880037859,
+        "90": 380.5511761951493,
+        "95": 386.36467719916254
+      },
+      "by_model_calls": {
+        "1": {
+          "n": 2,
+          "median_ms": 186.74672300039674,
+          "p95_ms": 188.00530550033727
+        },
+        "2": {
+          "n": 25,
+          "median_ms": 372.9503259964986,
+          "p95_ms": 386.7978737995145
+        }
+      },
+      "decisions": 27,
+      "peak_device_bytes": 24808501248,
+      "same_control_trace_as_original": false
+    },
+    {
+      "backend": "cudnn",
+      "seed": 3601,
+      "metrics": {
+        "kills": 3.0,
+        "damage_dealt": 30.0,
+        "damage_taken": 132.0,
+        "rounds_fired": 9,
+        "hit_rounds": 3,
+        "missed_rounds": 6,
+        "unmatched_hits": 0,
+        "ammo_gained": 0,
+        "ambiguous_pickup_ticks": 0,
+        "survival_seconds": 9.657142857142857,
+        "score": 4.29,
+        "score_terms": {
+          "kills": 6.0,
+          "damage_dealt": 0.03,
+          "missed_rounds": -0.8999999999999999,
+          "rounds_fired": -0.18,
+          "damage_taken": -0.66,
+          "no_combat_contribution": 0.0
+        }
+      },
+      "latency_ms": {
+        "50": 372.14725199737586,
+        "90": 375.0586900001508,
+        "95": 376.05965620241477
+      },
+      "by_model_calls": {
+        "1": {
+          "n": 2,
+          "median_ms": 183.43815849948442,
+          "p95_ms": 183.5150414473901
+        },
+        "2": {
+          "n": 33,
+          "median_ms": 372.3663810014841,
+          "p95_ms": 376.1449816011009
+        }
+      },
+      "decisions": 35,
+      "peak_device_bytes": 24809353216,
+      "same_control_trace_as_original": false
+    }
+  ],
+  "frame_checks": {
+    "default": {
+      "presence-full": {
+        "median_ms": 216.14597650113865,
+        "p95_ms": 229.72468425359693,
+        "repeat_agreement": 1.0,
+        "reference_agreement": 1.0,
+        "false_target": 4,
+        "missed_target": 0
+      },
+      "zoom-baseline": {
+        "median_ms": 220.02418000192847,
+        "p95_ms": 239.1760645004979,
+        "repeat_agreement": 1.0,
+        "reference_agreement": 1.0,
+        "false_target": 32,
+        "missed_target": 0
+      }
+    },
+    "cudnn": {
+      "presence-full": {
+        "median_ms": 172.02408350203768,
+        "p95_ms": 196.29733074907563,
+        "repeat_agreement": 1.0,
+        "reference_agreement": 1.0,
+        "false_target": 4,
+        "missed_target": 0
+      },
+      "zoom-baseline": {
+        "median_ms": 175.43893399852095,
+        "p95_ms": 188.95772499672603,
+        "repeat_agreement": 1.0,
+        "reference_agreement": 0.7083333333333334,
+        "false_target": 32,
+        "missed_target": 0
+      }
+    }
+  },
+  "selection_note": "Exact-shape graph default preserves reference decisions; evaluate cuDNN numerical changes separately."
+}

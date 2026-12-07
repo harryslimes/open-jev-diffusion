@@ -1,0 +1,22 @@
+{
+ "corpus":"results/aim-probes-v1",
+ "development_frames":{"split":"development","limit":100,"configs":[
+  {"name":"original","kind":"perception","crosshair":true,"image_tokens":560},
+  {"name":"precision","kind":"precision","crosshair":true,"image_tokens":560},
+  {"name":"precision-zoom","kind":"precision","crosshair":true,"image_tokens":560,"zoom":true}
+ ]},
+ "development_live":{"type":"aim_live","seeds":[3100],"timeout":1050,"capture":true,"configs":[
+  {"name":"baseline","kind":"perception","aim_turn":6},
+  {"name":"fine-pulse","kind":"perception","aim_turn":2,"pulse":true},
+  {"name":"precision-zoom-pulse","kind":"precision","zoom":true,"aim_turn":6,"fine_turn":2,"pulse":true},
+  {"name":"precision-zoom-held","kind":"precision","zoom":true,"aim_turn":6,"fine_turn":2}
+ ]},
+ "validation_frames":{"split":"heldout","limit":100,"configs":[
+  {"name":"original","kind":"perception","crosshair":true,"image_tokens":560},
+  {"name":"precision-zoom","kind":"precision","crosshair":true,"image_tokens":560,"zoom":true}
+ ]},
+ "validation_live":{"type":"aim_live","seeds":[3400,3401],"timeout":1050,"capture":true,"configs":[
+  {"name":"baseline","kind":"perception","aim_turn":6,"maps":"configs/ring-aim-validation"},
+  {"name":"precision-zoom-pulse","kind":"precision","zoom":true,"aim_turn":6,"fine_turn":2,"pulse":true,"maps":"configs/ring-aim-validation"}
+ ]}
+}

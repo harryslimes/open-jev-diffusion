@@ -1,0 +1,986 @@
+[
+  {
+    "path": "results/raw/fixed-cycle-confirmation/episode-200",
+    "policy": "cycle",
+    "decisions": 51,
+    "replay_sha256": "488abb3a9ddb910318705e20e31de0d721d9e4873fd689a26fd09aeae013401c"
+  },
+  {
+    "path": "results/raw/fixed-cycle-confirmation/episode-201",
+    "policy": "cycle",
+    "decisions": 51,
+    "replay_sha256": "d9fd7ee13133f57acf400e7d4ee96db7e3c2675830deef6517c64d1a128edadc"
+  },
+  {
+    "path": "results/raw/fixed-cycle-confirmation/episode-202",
+    "policy": "cycle",
+    "decisions": 46,
+    "replay_sha256": "b7b618b517d7064d2c9f51afee592130ef38463ff054782c8e2a5c2b6822779c"
+  },
+  {
+    "path": "results/raw/checked-diffusiongemma-budgets/native4-101",
+    "policy": "diffusiongemma",
+    "decisions": 43,
+    "replay_sha256": "a3a2f1a0dffc3d2219fa6f3ec1f83e70f53a3ccb057e40930b90fcc1691886b8"
+  },
+  {
+    "path": "results/raw/checked-diffusiongemma-budgets/native1-100",
+    "policy": "diffusiongemma",
+    "decisions": 56,
+    "replay_sha256": "4cb2bdc9c9eff045512d06add0db216e6c3e6f08b98c6f1fbc951dfe30c9a5c8"
+  },
+  {
+    "path": "results/raw/checked-diffusiongemma-budgets/native1-101",
+    "policy": "diffusiongemma",
+    "decisions": 36,
+    "replay_sha256": "b769ab6ae87a7063991f1bc23f9f61092547eae668a2aabd8b6e810e5720d2b9"
+  },
+  {
+    "path": "results/raw/checked-diffusiongemma-budgets/native4-100",
+    "policy": "diffusiongemma",
+    "decisions": 54,
+    "replay_sha256": "1e095d2dad35af2bc8c7fb69ce6be2912a19f72a57ee9c64b1a817912198eeeb"
+  },
+  {
+    "path": "results/raw/checked-diffusiongemma-budgets/state-100",
+    "policy": "diffusiongemma",
+    "decisions": 39,
+    "replay_sha256": "bfa6e0dce974703f4d815fbfdf42df060318c6ba39fee4225ec8348316e2d107"
+  },
+  {
+    "path": "results/raw/checked-diffusiongemma-budgets/slow-102",
+    "policy": "diffusiongemma",
+    "decisions": 27,
+    "replay_sha256": "dffe8370d63a57fec8234557a520254c46a66c4b4d3fe9cc8116be7b2b4ac354"
+  },
+  {
+    "path": "results/raw/checked-diffusiongemma-budgets/native48-101",
+    "policy": "diffusiongemma",
+    "decisions": 52,
+    "replay_sha256": "6fc6955d32bdaa114d92d63d96a90e7ef6304f7846000feada99a4aeabdc589f"
+  },
+  {
+    "path": "results/raw/checked-diffusiongemma-budgets/slow-101",
+    "policy": "diffusiongemma",
+    "decisions": 25,
+    "replay_sha256": "bb615276bcc1c48f693ad0b3b67551087083271292f807278b1b987131ff2f3e"
+  },
+  {
+    "path": "results/raw/checked-diffusiongemma-budgets/native4-102",
+    "policy": "diffusiongemma",
+    "decisions": 46,
+    "replay_sha256": "529dd33cc64e01c2a120c47d904a6678bf95e493bb8d788b6b6a8613248889bd"
+  },
+  {
+    "path": "results/raw/checked-diffusiongemma-budgets/slow-100",
+    "policy": "diffusiongemma",
+    "decisions": 29,
+    "replay_sha256": "647ae9e675435e5daff5dcfe904bb13d6eb501200387b1d009f3a83a16fc4065"
+  },
+  {
+    "path": "results/raw/checked-diffusiongemma-budgets/native48-102",
+    "policy": "diffusiongemma",
+    "decisions": 45,
+    "replay_sha256": "674b17c555430213335e0f24e98961192c8f0ba29d3c633bed1bad33fe729d51"
+  },
+  {
+    "path": "results/raw/checked-diffusiongemma-budgets/state-101",
+    "policy": "diffusiongemma",
+    "decisions": 50,
+    "replay_sha256": "2c4f6e9a504870b7c8c0e23348d85a4c6183195d8fcc6f1fd4ab719ec39822bb"
+  },
+  {
+    "path": "results/raw/checked-diffusiongemma-budgets/native48-100",
+    "policy": "diffusiongemma",
+    "decisions": 50,
+    "replay_sha256": "85cb9758bde7b84b98cdfa76c77279f9da715b3d36ea8fd666a136add3130dc6"
+  },
+  {
+    "path": "results/raw/checked-diffusiongemma-budgets/state-102",
+    "policy": "diffusiongemma",
+    "decisions": 38,
+    "replay_sha256": "d9420b1f66c7b5e0203b49a88a6311f3f739872208322b5f524ad4eedd57f360"
+  },
+  {
+    "path": "results/raw/checked-diffusiongemma-budgets/native1-102",
+    "policy": "diffusiongemma",
+    "decisions": 40,
+    "replay_sha256": "7a3e89005f11d780825412fdf169db8328aede59980a499f74e6c9b942932bfd"
+  },
+  {
+    "path": "results/raw/checked-diffusiongemma-generated/defend_the_center-101",
+    "policy": "diffusiongemma",
+    "decisions": 28,
+    "replay_sha256": "9b695e472b9b2001284b9ab6fdae832ccbca978e9632f61dcc29e4587a4bdbdb"
+  },
+  {
+    "path": "results/raw/checked-diffusiongemma-generated/defend_the_center-102",
+    "policy": "diffusiongemma",
+    "decisions": 37,
+    "replay_sha256": "f707ed7162e55d93d7d5298087cb911f09c9307c8e049b71b94b259f9200f6e8"
+  },
+  {
+    "path": "results/raw/checked-diffusiongemma-generated/defend_the_center-100",
+    "policy": "diffusiongemma",
+    "decisions": 46,
+    "replay_sha256": "52f05c584cecbe0589abcb33a5582de329b3eb340733fad12458f7e02e1d0826"
+  },
+  {
+    "path": "results/raw/dream-direct-combat/episode-100",
+    "policy": "dream_vla",
+    "decisions": 107,
+    "replay_sha256": "763ab9da26edee85fef0383312d14ac5e2bd57cc8c6a16ef4f17154a8174ec6f"
+  },
+  {
+    "path": "results/raw/dream-direct-combat/episode-102",
+    "policy": "dream_vla",
+    "decisions": 72,
+    "replay_sha256": "c2140d2239b1d62885c59421801ef1c5f1204e0d696ee9326ba88dc0bdf65b0e"
+  },
+  {
+    "path": "results/raw/dream-direct-combat/episode-101",
+    "policy": "dream_vla",
+    "decisions": 72,
+    "replay_sha256": "250d794960df5c4d34ffd8288af7b83e8da9812516e227d209000a6b5522bbe7"
+  },
+  {
+    "path": "results/raw/confirmed-llada_v-hidden-head/frozen-200",
+    "policy": "llada_v",
+    "decisions": 84,
+    "replay_sha256": "9d66b129ed32c8c069a09499d9c065377367c83a322ca8cd10762c1812e2bf70"
+  },
+  {
+    "path": "results/raw/confirmed-llada_v-hidden-head/evaluation-202",
+    "policy": "llada_v",
+    "decisions": 73,
+    "replay_sha256": "9861d43a7989ad955d8a9ade2c36ab0372a279e26ffb2477c309f89848c42dc6"
+  },
+  {
+    "path": "results/raw/confirmed-llada_v-hidden-head/generated-leading-101",
+    "policy": "llada_v",
+    "decisions": 56,
+    "replay_sha256": "9b695e472b9b2001284b9ab6fdae832ccbca978e9632f61dcc29e4587a4bdbdb"
+  },
+  {
+    "path": "results/raw/confirmed-llada_v-hidden-head/optimized-my_way_home-101",
+    "policy": "llada_v",
+    "decisions": 263,
+    "replay_sha256": "6f72ba568d8fc482982c2f9047f442dce001f463162bf4acd2bf0f539e878cf9"
+  },
+  {
+    "path": "results/raw/confirmed-llada_v-hidden-head/generated-leading-102",
+    "policy": "llada_v",
+    "decisions": 74,
+    "replay_sha256": "5a0dbb50eb35d93033314eb4cf2cfcea9414668b94874264035487b5e1b30337"
+  },
+  {
+    "path": "results/raw/confirmed-llada_v-hidden-head/optimized-my_way_home-102",
+    "policy": "llada_v",
+    "decisions": 263,
+    "replay_sha256": "783bea64af6ae3f76d72115c949573e096c969e713ff00e664c74772256bedb3"
+  },
+  {
+    "path": "results/raw/confirmed-llada_v-hidden-head/frozen-201",
+    "policy": "llada_v",
+    "decisions": 58,
+    "replay_sha256": "45ba6e6dd3cd4688834fe936f6ab6796ecd0f1fc75ab7ff4795a12d5df82d992"
+  },
+  {
+    "path": "results/raw/confirmed-llada_v-hidden-head/evaluation-201",
+    "policy": "llada_v",
+    "decisions": 67,
+    "replay_sha256": "fee6b16fe0ccd42cca8d3512943524a9cfe3112227bf311a451dcb52f5a201a2"
+  },
+  {
+    "path": "results/raw/confirmed-llada_v-hidden-head/optimized-deadly_corridor-101",
+    "policy": "llada_v",
+    "decisions": 10,
+    "replay_sha256": "7b23ff8abf3e990aadefcfdad9b602cb3d23aaf5412fe3596fb27c1fa5a2ed3b"
+  },
+  {
+    "path": "results/raw/confirmed-llada_v-hidden-head/frozen-202",
+    "policy": "llada_v",
+    "decisions": 60,
+    "replay_sha256": "3839902f2e5293d49bb062dbb4804f66a7e71460705632f4471fdfd793573c8a"
+  },
+  {
+    "path": "results/raw/confirmed-llada_v-hidden-head/optimized-my_way_home-100",
+    "policy": "llada_v",
+    "decisions": 263,
+    "replay_sha256": "1a78a8591d9dc915110be025726a40563d97f3943468d3876048d523543828ab"
+  },
+  {
+    "path": "results/raw/confirmed-llada_v-hidden-head/optimized-deadly_corridor-100",
+    "policy": "llada_v",
+    "decisions": 7,
+    "replay_sha256": "8ba95dfe3006b93dee8b97828967aefc77197d4b1f74beb5ebe27a952ab64281"
+  },
+  {
+    "path": "results/raw/confirmed-llada_v-hidden-head/evaluation-200",
+    "policy": "llada_v",
+    "decisions": 80,
+    "replay_sha256": "16f597eba8847be8ecf5832116a9968d71c2274c895567a45abf9c5ffdc43a93"
+  },
+  {
+    "path": "results/raw/confirmed-llada_v-hidden-head/optimized-deadly_corridor-102",
+    "policy": "llada_v",
+    "decisions": 15,
+    "replay_sha256": "9f3444d3b07fe0ea471274732ab669275caf84bc9a95f70ae6b80af4c16353b1"
+  },
+  {
+    "path": "results/raw/confirmed-llada_v-hidden-head/generated-leading-100",
+    "policy": "llada_v",
+    "decisions": 69,
+    "replay_sha256": "1187d064bb91f0d51cb3e2e82c7464b0273a5308e18d8453c2ab0dd8fc429fc3"
+  },
+  {
+    "path": "results/raw/oracle-combat/episode-100",
+    "policy": "oracle",
+    "decisions": 303,
+    "replay_sha256": "62b8e7a433c97aaa35472037c241adb1e4ba570d3ae7365e6cf0335f182e33f1"
+  },
+  {
+    "path": "results/raw/oracle-combat/episode-102",
+    "policy": "oracle",
+    "decisions": 241,
+    "replay_sha256": "3ab9cfd94397a954b9148fa968f4472ad3383985e5233612f8d7ac5dacb89ae7"
+  },
+  {
+    "path": "results/raw/oracle-combat/episode-101",
+    "policy": "oracle",
+    "decisions": 254,
+    "replay_sha256": "b884a0f3721f3186eef98dd2c88d1497dfa49373b1cdf8f5d40821514dc8e9d9"
+  },
+  {
+    "path": "results/raw/confirmed-dream_vla-hidden-head/frozen-200",
+    "policy": "dream_vla",
+    "decisions": 80,
+    "replay_sha256": "c2f823e17ebf5f7ce856b7a94d910d0817981d8a6529791826a1574c8ab2e0e1"
+  },
+  {
+    "path": "results/raw/confirmed-dream_vla-hidden-head/evaluation-202",
+    "policy": "dream_vla",
+    "decisions": 92,
+    "replay_sha256": "4b846503900cf653568ac8c186b271c7f5cd563e6331ad03b9652854a468dfe2"
+  },
+  {
+    "path": "results/raw/confirmed-dream_vla-hidden-head/frozen-201",
+    "policy": "dream_vla",
+    "decisions": 67,
+    "replay_sha256": "8aab8148bda1b051e73ce2e37a3e9f2df51e193d12c837aac239ed973ce494de"
+  },
+  {
+    "path": "results/raw/confirmed-dream_vla-hidden-head/evaluation-201",
+    "policy": "dream_vla",
+    "decisions": 139,
+    "replay_sha256": "d270eb2addb1fc26b32fac8c68d12e1d26df113a5deaa4ea3dc1b7576381fe85"
+  },
+  {
+    "path": "results/raw/confirmed-dream_vla-hidden-head/frozen-202",
+    "policy": "dream_vla",
+    "decisions": 64,
+    "replay_sha256": "7c5a2380d4ed018ed9749c28377d948d19b322277f19d514fbcf06e69b3f4ae6"
+  },
+  {
+    "path": "results/raw/confirmed-dream_vla-hidden-head/evaluation-200",
+    "policy": "dream_vla",
+    "decisions": 138,
+    "replay_sha256": "320c6571c77b7f00fd1c25d5ec4a5017cf85f0b4b973396ac4dcd2991b5dc45e"
+  },
+  {
+    "path": "results/raw/gemma-direct-three-scenarios-sampling/deadly_corridor-102",
+    "policy": "diffusiongemma",
+    "decisions": 13,
+    "replay_sha256": "980dca2dc269b576da0900899f40b16bc5dd062b2876933ff3e64e94ffed00a9"
+  },
+  {
+    "path": "results/raw/gemma-direct-three-scenarios-sampling/my_way_home-100",
+    "policy": "diffusiongemma",
+    "decisions": 263,
+    "replay_sha256": "4a978514857e9548c2051723ba8dd6b72890bbc50da06fd78505bc0b95aa19dc"
+  },
+  {
+    "path": "results/raw/gemma-direct-three-scenarios-sampling/my_way_home-102",
+    "policy": "diffusiongemma",
+    "decisions": 263,
+    "replay_sha256": "596fbb522c5d51fa9baf4c3f413e69ac16815b0cd56bef2af0117eb6032ad942"
+  },
+  {
+    "path": "results/raw/gemma-direct-three-scenarios-sampling/defend_the_center-101",
+    "policy": "diffusiongemma",
+    "decisions": 36,
+    "replay_sha256": "36c4ed71d9a4d6c5ffa5243059777b79b4ffbf4bc4f4819957a3e5a6e693ed32"
+  },
+  {
+    "path": "results/raw/gemma-direct-three-scenarios-sampling/my_way_home-101",
+    "policy": "diffusiongemma",
+    "decisions": 263,
+    "replay_sha256": "f8add638e9fe54131a11ba66f8564eb682485fb181f15e26ae35c6275adda18b"
+  },
+  {
+    "path": "results/raw/gemma-direct-three-scenarios-sampling/defend_the_center-102",
+    "policy": "diffusiongemma",
+    "decisions": 55,
+    "replay_sha256": "b5a28d6df82a33f7f166c56d3aa9bf2ccd44891088a3cabb66011031347d40c5"
+  },
+  {
+    "path": "results/raw/gemma-direct-three-scenarios-sampling/deadly_corridor-100",
+    "policy": "diffusiongemma",
+    "decisions": 6,
+    "replay_sha256": "07f80a5411ba85b81a0e716bd03b7cc18d7f4be1f97dfc200826583e9686bed3"
+  },
+  {
+    "path": "results/raw/gemma-direct-three-scenarios-sampling/defend_the_center-100",
+    "policy": "diffusiongemma",
+    "decisions": 47,
+    "replay_sha256": "73a60f7aec57af123c6796de73cb1d575ca4883b271d851d124bb439ba5debb0"
+  },
+  {
+    "path": "results/raw/gemma-direct-three-scenarios-sampling/deadly_corridor-101",
+    "policy": "diffusiongemma",
+    "decisions": 6,
+    "replay_sha256": "1d81d181d3128581dead6f76e58a42395c4109d07e34d074e31b814b31cac33c"
+  },
+  {
+    "path": "results/raw/evaluated-diffusiongemma-budgets/native1-100",
+    "policy": "diffusiongemma",
+    "decisions": 47,
+    "replay_sha256": "378ea8083a98753aecee4d7d41522ee7681bc20a4ea978cfde36f780a0f7779e"
+  },
+  {
+    "path": "results/raw/evaluated-diffusiongemma-budgets/native1-101",
+    "policy": "diffusiongemma",
+    "decisions": 43,
+    "replay_sha256": "c37782ad5e06fd47d99994c3127b35c6edcc0fc1b5f1c54da3afc525a061b42d"
+  },
+  {
+    "path": "results/raw/evaluated-diffusiongemma-budgets/native1-102",
+    "policy": "diffusiongemma",
+    "decisions": 55,
+    "replay_sha256": "7925fecb3268bf94f8ebaca5fcc23f80d4b48e9bcf6c6cd893cb205872f70ac3"
+  },
+  {
+    "path": "results/raw/evaluated-dream_vla-ablations/deadly_corridor-102",
+    "policy": "dream_vla",
+    "decisions": 11,
+    "replay_sha256": "2d87438f26cffa480e78c017a14b18bc9d7ef2f36ee20d3bec0c00c0029a89c4"
+  },
+  {
+    "path": "results/raw/evaluated-dream_vla-ablations/chunk4-step1-100",
+    "policy": "dream_vla",
+    "decisions": 38,
+    "replay_sha256": "f32e96a7f523e7c381ed430510dd7e4a02518142c4b07b598b5a57034036e713"
+  },
+  {
+    "path": "results/raw/evaluated-dream_vla-ablations/my_way_home-100",
+    "policy": "dream_vla",
+    "decisions": 263,
+    "replay_sha256": "59dfca1f285db2cf3d2a2f2f1f939ac977c8cd6f2b1639b998db9ecbe04ff743"
+  },
+  {
+    "path": "results/raw/evaluated-dream_vla-ablations/my_way_home-102",
+    "policy": "dream_vla",
+    "decisions": 263,
+    "replay_sha256": "10e4fd8917e395fef344f8103382decb6f1d62ffa0f4c07d0545c406573dec2e"
+  },
+  {
+    "path": "results/raw/evaluated-dream_vla-ablations/native-16ticks-100",
+    "policy": "dream_vla",
+    "decisions": 19,
+    "replay_sha256": "d18bf3f5ae89a39546dfacb4e703f3ea7036fa667a2df6c1009bfcd1df8e67f4"
+  },
+  {
+    "path": "results/raw/evaluated-dream_vla-ablations/chunk4-step4-100",
+    "policy": "dream_vla",
+    "decisions": 38,
+    "replay_sha256": "324f3946331046f75a1bf687b21c6ff55704f560282490ac3d27480934b74fab"
+  },
+  {
+    "path": "results/raw/evaluated-dream_vla-ablations/generate-4steps-100",
+    "policy": "dream_vla",
+    "decisions": 107,
+    "replay_sha256": "763ab9da26edee85fef0383312d14ac5e2bd57cc8c6a16ef4f17154a8174ec6f"
+  },
+  {
+    "path": "results/raw/evaluated-dream_vla-ablations/native-state-101",
+    "policy": "dream_vla",
+    "decisions": 93,
+    "replay_sha256": "9084f6192ab15554398cedc98e6d2b5a86dfdb81d687de24029f8927e24538d1"
+  },
+  {
+    "path": "results/raw/evaluated-dream_vla-ablations/chunk16-step1-101",
+    "policy": "dream_vla",
+    "decisions": 26,
+    "replay_sha256": "1b6754125d9fc227082e2c7c6fa46e0fc71c2d213b93d33167643b564af9eeab"
+  },
+  {
+    "path": "results/raw/evaluated-dream_vla-ablations/chunk8-step1-100",
+    "policy": "dream_vla",
+    "decisions": 22,
+    "replay_sha256": "2f5d3853d46804b83e06803d2ab3aa08c2677bc43f7f12ad63d3375549f98f30"
+  },
+  {
+    "path": "results/raw/evaluated-dream_vla-ablations/chunk4-execute4-101",
+    "policy": "dream_vla",
+    "decisions": 18,
+    "replay_sha256": "7c8c0a780b46403d69aa4da6499a5f7daecd3616f5fd0ddfb22936c8dbcfbdbd"
+  },
+  {
+    "path": "results/raw/evaluated-dream_vla-ablations/my_way_home-101",
+    "policy": "dream_vla",
+    "decisions": 263,
+    "replay_sha256": "803c671c7ad02a6b7fb80d4dcffaa604575f64a46619777641e8b5accf3a7ed3"
+  },
+  {
+    "path": "results/raw/evaluated-dream_vla-ablations/generate-4steps-102",
+    "policy": "dream_vla",
+    "decisions": 72,
+    "replay_sha256": "c2140d2239b1d62885c59421801ef1c5f1204e0d696ee9326ba88dc0bdf65b0e"
+  },
+  {
+    "path": "results/raw/evaluated-dream_vla-ablations/generate-4steps-101",
+    "policy": "dream_vla",
+    "decisions": 72,
+    "replay_sha256": "250d794960df5c4d34ffd8288af7b83e8da9812516e227d209000a6b5522bbe7"
+  },
+  {
+    "path": "results/raw/evaluated-dream_vla-ablations/chunk8-step1-102",
+    "policy": "dream_vla",
+    "decisions": 34,
+    "replay_sha256": "0faa5f5549107c95f567972e182e0f89daff7f1a09f5b69a4b6be33212dd040e"
+  },
+  {
+    "path": "results/raw/evaluated-dream_vla-ablations/native-16ticks-101",
+    "policy": "dream_vla",
+    "decisions": 15,
+    "replay_sha256": "31fbdcc953e7853bf126efd77209b1903779fb0a5834753957f13bab1cef6f66"
+  },
+  {
+    "path": "results/raw/evaluated-dream_vla-ablations/native-16ticks-102",
+    "policy": "dream_vla",
+    "decisions": 19,
+    "replay_sha256": "6805e11dff4c7acb56e451af41f47988bfeabb79178d6673b5e9af9b61801fcb"
+  },
+  {
+    "path": "results/raw/evaluated-dream_vla-ablations/chunk4-step1-101",
+    "policy": "dream_vla",
+    "decisions": 36,
+    "replay_sha256": "7ae2dda38415592393ee7efc69ab0c8ceb8e3e2e6697a3f3f06f7479b516b7f4"
+  },
+  {
+    "path": "results/raw/evaluated-dream_vla-ablations/chunk4-execute4-100",
+    "policy": "dream_vla",
+    "decisions": 19,
+    "replay_sha256": "b91d1d508a0c6028f483261042dc8f654664a77655930275cbb8db282f62fb38"
+  },
+  {
+    "path": "results/raw/evaluated-dream_vla-ablations/native-4ticks-101",
+    "policy": "dream_vla",
+    "decisions": 72,
+    "replay_sha256": "250d794960df5c4d34ffd8288af7b83e8da9812516e227d209000a6b5522bbe7"
+  },
+  {
+    "path": "results/raw/evaluated-dream_vla-ablations/native-state-102",
+    "policy": "dream_vla",
+    "decisions": 75,
+    "replay_sha256": "5b28535ed7a84e3d60400c5894a1643b32c7612ac5d66f631c394d543df04b69"
+  },
+  {
+    "path": "results/raw/evaluated-dream_vla-ablations/chunk16-step1-100",
+    "policy": "dream_vla",
+    "decisions": 23,
+    "replay_sha256": "ec7a88f3e6fb8fdc904f68584074a769995cf258b72fcf68e18bab591d06739a"
+  },
+  {
+    "path": "results/raw/evaluated-dream_vla-ablations/native-4ticks-102",
+    "policy": "dream_vla",
+    "decisions": 72,
+    "replay_sha256": "c2140d2239b1d62885c59421801ef1c5f1204e0d696ee9326ba88dc0bdf65b0e"
+  },
+  {
+    "path": "results/raw/evaluated-dream_vla-ablations/native-state-100",
+    "policy": "dream_vla",
+    "decisions": 76,
+    "replay_sha256": "66c8b6df39c4b3698a2418b176bb47409fc1302526e32493e2ec204122249119"
+  },
+  {
+    "path": "results/raw/evaluated-dream_vla-ablations/deadly_corridor-100",
+    "policy": "dream_vla",
+    "decisions": 7,
+    "replay_sha256": "9907cd0f5e1b65e3f5a16a601eb09768e8d5e762d5f44c0a0d94d41450d9c05c"
+  },
+  {
+    "path": "results/raw/evaluated-dream_vla-ablations/chunk4-step4-102",
+    "policy": "dream_vla",
+    "decisions": 38,
+    "replay_sha256": "fcddfa26df6c0d65adb271e074223b0f24350b4bc79599af6870aa0f813b51df"
+  },
+  {
+    "path": "results/raw/evaluated-dream_vla-ablations/native-4ticks-100",
+    "policy": "dream_vla",
+    "decisions": 107,
+    "replay_sha256": "763ab9da26edee85fef0383312d14ac5e2bd57cc8c6a16ef4f17154a8174ec6f"
+  },
+  {
+    "path": "results/raw/evaluated-dream_vla-ablations/chunk8-step1-101",
+    "policy": "dream_vla",
+    "decisions": 29,
+    "replay_sha256": "e437ab2161785148e2cad7c959cb4a4f16fe31c447aed4748935e3eb7903b34e"
+  },
+  {
+    "path": "results/raw/evaluated-dream_vla-ablations/deadly_corridor-101",
+    "policy": "dream_vla",
+    "decisions": 28,
+    "replay_sha256": "a643ad2f87d16310db77bc40975e7e76089cb6291683a6ef8b181151d18f0acb"
+  },
+  {
+    "path": "results/raw/evaluated-dream_vla-ablations/chunk16-step1-102",
+    "policy": "dream_vla",
+    "decisions": 19,
+    "replay_sha256": "762bbbf0768309651043da2f8752f566a0dfc9e65bce57bbcbf48a9dd51898ae"
+  },
+  {
+    "path": "results/raw/evaluated-dream_vla-ablations/chunk4-execute4-102",
+    "policy": "dream_vla",
+    "decisions": 19,
+    "replay_sha256": "a269bd596fc04c72a50024b60822789e6ddb31d2a5ad789de4332d1ad682a651"
+  },
+  {
+    "path": "results/raw/evaluated-dream_vla-ablations/chunk4-step4-101",
+    "policy": "dream_vla",
+    "decisions": 36,
+    "replay_sha256": "aff873dce4edad02621b457a92898fea8c272a718b51b6525b4fb8784dad37a9"
+  },
+  {
+    "path": "results/raw/evaluated-dream_vla-ablations/chunk4-step1-102",
+    "policy": "dream_vla",
+    "decisions": 36,
+    "replay_sha256": "c9c01a5524279f8e6a902a3d3c9b5c4506cbf439837d1b60d8650d3f03f95821"
+  },
+  {
+    "path": "results/raw/evaluated-llada_v-ablations/deadly_corridor-102",
+    "policy": "llada_v",
+    "decisions": 15,
+    "replay_sha256": "9f3444d3b07fe0ea471274732ab669275caf84bc9a95f70ae6b80af4c16353b1"
+  },
+  {
+    "path": "results/raw/evaluated-llada_v-ablations/chunk4-step1-100",
+    "policy": "llada_v",
+    "decisions": 56,
+    "replay_sha256": "a30a43b8ffd2c2adb37dd3735779690f2637e855ee64d23797a22506b7228e1f"
+  },
+  {
+    "path": "results/raw/evaluated-llada_v-ablations/my_way_home-100",
+    "policy": "llada_v",
+    "decisions": 263,
+    "replay_sha256": "1a78a8591d9dc915110be025726a40563d97f3943468d3876048d523543828ab"
+  },
+  {
+    "path": "results/raw/evaluated-llada_v-ablations/my_way_home-102",
+    "policy": "llada_v",
+    "decisions": 263,
+    "replay_sha256": "783bea64af6ae3f76d72115c949573e096c969e713ff00e664c74772256bedb3"
+  },
+  {
+    "path": "results/raw/evaluated-llada_v-ablations/native-16ticks-100",
+    "policy": "llada_v",
+    "decisions": 18,
+    "replay_sha256": "1187d064bb91f0d51cb3e2e82c7464b0273a5308e18d8453c2ab0dd8fc429fc3"
+  },
+  {
+    "path": "results/raw/evaluated-llada_v-ablations/chunk4-step4-100",
+    "policy": "llada_v",
+    "decisions": 56,
+    "replay_sha256": "149d02091f6ed687f26cb995ad0f47f7ad9ed612d50798ef644e79233254969c"
+  },
+  {
+    "path": "results/raw/evaluated-llada_v-ablations/generate-4steps-100",
+    "policy": "llada_v",
+    "decisions": 69,
+    "replay_sha256": "1187d064bb91f0d51cb3e2e82c7464b0273a5308e18d8453c2ab0dd8fc429fc3"
+  },
+  {
+    "path": "results/raw/evaluated-llada_v-ablations/native-state-101",
+    "policy": "llada_v",
+    "decisions": 56,
+    "replay_sha256": "9b695e472b9b2001284b9ab6fdae832ccbca978e9632f61dcc29e4587a4bdbdb"
+  },
+  {
+    "path": "results/raw/evaluated-llada_v-ablations/chunk16-step1-101",
+    "policy": "llada_v",
+    "decisions": 26,
+    "replay_sha256": "31c9c217d532c3c12b0af6e7bdda01dce9da25d84b77d691055dd79a26405020"
+  },
+  {
+    "path": "results/raw/evaluated-llada_v-ablations/chunk8-step1-100",
+    "policy": "llada_v",
+    "decisions": 21,
+    "replay_sha256": "f8d75ab8744eafbe8c20a2464b6107ab5206a778287df889cddce3d5798547ab"
+  },
+  {
+    "path": "results/raw/evaluated-llada_v-ablations/chunk4-execute4-101",
+    "policy": "llada_v",
+    "decisions": 27,
+    "replay_sha256": "eccbc5f762ae19156d101961e077e836007fc6b12106f6190f49ec6dc3ab1f9e"
+  },
+  {
+    "path": "results/raw/evaluated-llada_v-ablations/my_way_home-101",
+    "policy": "llada_v",
+    "decisions": 263,
+    "replay_sha256": "6f72ba568d8fc482982c2f9047f442dce001f463162bf4acd2bf0f539e878cf9"
+  },
+  {
+    "path": "results/raw/evaluated-llada_v-ablations/generate-4steps-102",
+    "policy": "llada_v",
+    "decisions": 74,
+    "replay_sha256": "5a0dbb50eb35d93033314eb4cf2cfcea9414668b94874264035487b5e1b30337"
+  },
+  {
+    "path": "results/raw/evaluated-llada_v-ablations/generate-4steps-101",
+    "policy": "llada_v",
+    "decisions": 56,
+    "replay_sha256": "9b695e472b9b2001284b9ab6fdae832ccbca978e9632f61dcc29e4587a4bdbdb"
+  },
+  {
+    "path": "results/raw/evaluated-llada_v-ablations/chunk8-step1-102",
+    "policy": "llada_v",
+    "decisions": 17,
+    "replay_sha256": "569af1fd5ae876f613aaf716c5e9d579e500eca6262c5afc60c230ccca1234d1"
+  },
+  {
+    "path": "results/raw/evaluated-llada_v-ablations/native-16ticks-101",
+    "policy": "llada_v",
+    "decisions": 14,
+    "replay_sha256": "9b695e472b9b2001284b9ab6fdae832ccbca978e9632f61dcc29e4587a4bdbdb"
+  },
+  {
+    "path": "results/raw/evaluated-llada_v-ablations/native-16ticks-102",
+    "policy": "llada_v",
+    "decisions": 19,
+    "replay_sha256": "5a0dbb50eb35d93033314eb4cf2cfcea9414668b94874264035487b5e1b30337"
+  },
+  {
+    "path": "results/raw/evaluated-llada_v-ablations/chunk4-step1-101",
+    "policy": "llada_v",
+    "decisions": 62,
+    "replay_sha256": "fe11aed3c55bf52ceaed6fcc06096d8ce50b9cc83489451d3c62aa4e333d94ed"
+  },
+  {
+    "path": "results/raw/evaluated-llada_v-ablations/chunk4-execute4-100",
+    "policy": "llada_v",
+    "decisions": 34,
+    "replay_sha256": "93d5b5e443a13f19ea7057f795bab7992b7158a87297556d79bf7af58c640ea9"
+  },
+  {
+    "path": "results/raw/evaluated-llada_v-ablations/native-4ticks-101",
+    "policy": "llada_v",
+    "decisions": 56,
+    "replay_sha256": "9b695e472b9b2001284b9ab6fdae832ccbca978e9632f61dcc29e4587a4bdbdb"
+  },
+  {
+    "path": "results/raw/evaluated-llada_v-ablations/native-state-102",
+    "policy": "llada_v",
+    "decisions": 74,
+    "replay_sha256": "5a0dbb50eb35d93033314eb4cf2cfcea9414668b94874264035487b5e1b30337"
+  },
+  {
+    "path": "results/raw/evaluated-llada_v-ablations/chunk16-step1-100",
+    "policy": "llada_v",
+    "decisions": 21,
+    "replay_sha256": "f8d75ab8744eafbe8c20a2464b6107ab5206a778287df889cddce3d5798547ab"
+  },
+  {
+    "path": "results/raw/evaluated-llada_v-ablations/native-4ticks-102",
+    "policy": "llada_v",
+    "decisions": 74,
+    "replay_sha256": "5a0dbb50eb35d93033314eb4cf2cfcea9414668b94874264035487b5e1b30337"
+  },
+  {
+    "path": "results/raw/evaluated-llada_v-ablations/native-state-100",
+    "policy": "llada_v",
+    "decisions": 69,
+    "replay_sha256": "1187d064bb91f0d51cb3e2e82c7464b0273a5308e18d8453c2ab0dd8fc429fc3"
+  },
+  {
+    "path": "results/raw/evaluated-llada_v-ablations/deadly_corridor-100",
+    "policy": "llada_v",
+    "decisions": 7,
+    "replay_sha256": "8ba95dfe3006b93dee8b97828967aefc77197d4b1f74beb5ebe27a952ab64281"
+  },
+  {
+    "path": "results/raw/evaluated-llada_v-ablations/chunk4-step4-102",
+    "policy": "llada_v",
+    "decisions": 37,
+    "replay_sha256": "c51a0d86e666d382befd6077c0d35c7d8436286c91282149074ffa2f865ef34d"
+  },
+  {
+    "path": "results/raw/evaluated-llada_v-ablations/native-4ticks-100",
+    "policy": "llada_v",
+    "decisions": 69,
+    "replay_sha256": "1187d064bb91f0d51cb3e2e82c7464b0273a5308e18d8453c2ab0dd8fc429fc3"
+  },
+  {
+    "path": "results/raw/evaluated-llada_v-ablations/chunk8-step1-101",
+    "policy": "llada_v",
+    "decisions": 26,
+    "replay_sha256": "31c9c217d532c3c12b0af6e7bdda01dce9da25d84b77d691055dd79a26405020"
+  },
+  {
+    "path": "results/raw/evaluated-llada_v-ablations/deadly_corridor-101",
+    "policy": "llada_v",
+    "decisions": 10,
+    "replay_sha256": "7b23ff8abf3e990aadefcfdad9b602cb3d23aaf5412fe3596fb27c1fa5a2ed3b"
+  },
+  {
+    "path": "results/raw/evaluated-llada_v-ablations/chunk16-step1-102",
+    "policy": "llada_v",
+    "decisions": 17,
+    "replay_sha256": "569af1fd5ae876f613aaf716c5e9d579e500eca6262c5afc60c230ccca1234d1"
+  },
+  {
+    "path": "results/raw/evaluated-llada_v-ablations/chunk4-execute4-102",
+    "policy": "llada_v",
+    "decisions": 28,
+    "replay_sha256": "6d555850b502fb17d52fb552f63604b95f6960c6d1b021f0de536ad1e4424495"
+  },
+  {
+    "path": "results/raw/evaluated-llada_v-ablations/chunk4-step4-101",
+    "policy": "llada_v",
+    "decisions": 53,
+    "replay_sha256": "58c40c936db99c1118851b6baa341cac86effe63b9c619e70d5e9642b810ff6a"
+  },
+  {
+    "path": "results/raw/evaluated-llada_v-ablations/chunk4-step1-102",
+    "policy": "llada_v",
+    "decisions": 64,
+    "replay_sha256": "ec0adf58c402819503275e62982d173c742d29f5316fa3ce7ebefae1d31dd94c"
+  },
+  {
+    "path": "results/raw/evaluated-llada_v-head/evaluation-102",
+    "policy": "llada_v",
+    "decisions": 72,
+    "replay_sha256": "a5da82d78767cb84abbe1328f4877b1a75769545044194c341d70a9907b60d37"
+  },
+  {
+    "path": "results/raw/evaluated-llada_v-head/evaluation-100",
+    "policy": "llada_v",
+    "decisions": 76,
+    "replay_sha256": "4d824704071b14c0a8ac45a35d2d2b45d4358b8b0826a794c96a464e5d6cc2e0"
+  },
+  {
+    "path": "results/raw/evaluated-llada_v-head/evaluation-101",
+    "policy": "llada_v",
+    "decisions": 72,
+    "replay_sha256": "f7dae905dbe7e9029bcebf5cb015d16fd0489fe23d803cf882eafd1f08bd26cd"
+  },
+  {
+    "path": "results/raw/teacher-train/episode-4",
+    "policy": "oracle",
+    "decisions": 196,
+    "replay_sha256": "7096ab4ae666fc192d86027b37e33b6b52877061989370e76ce5c5e104ad44fd"
+  },
+  {
+    "path": "results/raw/teacher-train/episode-7",
+    "policy": "oracle",
+    "decisions": 234,
+    "replay_sha256": "725f2fd32b0b82e662223dc3fc98aa181545db95fd8fd6d57a4710f2b3160d4b"
+  },
+  {
+    "path": "results/raw/teacher-train/episode-0",
+    "policy": "oracle",
+    "decisions": 193,
+    "replay_sha256": "2982e0c08002c25c0ac8aaee8f5aa24fe0f45653652768c1b945564e102c4640"
+  },
+  {
+    "path": "results/raw/teacher-train/episode-1",
+    "policy": "oracle",
+    "decisions": 205,
+    "replay_sha256": "da3be593a891110e1c46c5872bb3670b8eebf9f20ec2b02df1ab06e4cb95c846"
+  },
+  {
+    "path": "results/raw/teacher-train/episode-5",
+    "policy": "oracle",
+    "decisions": 184,
+    "replay_sha256": "ce7030a9dbb40b7aea6efeef66b6b8eb71e62367a1c516ce1363c0a1a1fd6b47"
+  },
+  {
+    "path": "results/raw/teacher-train/episode-2",
+    "policy": "oracle",
+    "decisions": 304,
+    "replay_sha256": "52b33e86dc66bea8c0cdef165193b12bd637481e1214ab1dbf1c815e687f74ab"
+  },
+  {
+    "path": "results/raw/teacher-train/episode-3",
+    "policy": "oracle",
+    "decisions": 296,
+    "replay_sha256": "0e72275f6d69528caeeab2352b34eda0791b74cdfb4179e2f71933254603029d"
+  },
+  {
+    "path": "results/raw/teacher-train/episode-6",
+    "policy": "oracle",
+    "decisions": 90,
+    "replay_sha256": "c6eff3f6384a68dfd12c193388a06d715e29c399fd4727a52de3ac42553e927f"
+  },
+  {
+    "path": "results/raw/checked-diffusiongemma-chunk4/defend_the_center-101",
+    "policy": "diffusiongemma",
+    "decisions": 27,
+    "replay_sha256": "f3d551749d36e05ff63450710145deb9fdd59ea29a6543307436d698c8ffac32"
+  },
+  {
+    "path": "results/raw/checked-diffusiongemma-chunk4/defend_the_center-102",
+    "policy": "diffusiongemma",
+    "decisions": 27,
+    "replay_sha256": "2d79f2fd2436340cc88db82b4e0371b69bb0bddd815c329aec3c508730c4047a"
+  },
+  {
+    "path": "results/raw/checked-diffusiongemma-chunk4/defend_the_center-100",
+    "policy": "diffusiongemma",
+    "decisions": 27,
+    "replay_sha256": "153a9586360a7a083b4a05de6e211b49ca4fab10f44c65004f8bd03bee81e99c"
+  },
+  {
+    "path": "results/raw/llada-direct-three-scenarios/deadly_corridor-102",
+    "policy": "llada_v",
+    "decisions": 15,
+    "replay_sha256": "9f3444d3b07fe0ea471274732ab669275caf84bc9a95f70ae6b80af4c16353b1"
+  },
+  {
+    "path": "results/raw/llada-direct-three-scenarios/my_way_home-100",
+    "policy": "llada_v",
+    "decisions": 263,
+    "replay_sha256": "bbb11236e29b2f8bb03d5c3579ea53c0a2c9bf3e5d8243839c84dd9ad78c2355"
+  },
+  {
+    "path": "results/raw/llada-direct-three-scenarios/my_way_home-102",
+    "policy": "llada_v",
+    "decisions": 263,
+    "replay_sha256": "14807145d9e7370988dc2676326ac9cf9b74744b5443e6ea8cd71fef20ae1655"
+  },
+  {
+    "path": "results/raw/llada-direct-three-scenarios/defend_the_center-101",
+    "policy": "llada_v",
+    "decisions": 28,
+    "replay_sha256": "9b695e472b9b2001284b9ab6fdae832ccbca978e9632f61dcc29e4587a4bdbdb"
+  },
+  {
+    "path": "results/raw/llada-direct-three-scenarios/my_way_home-101",
+    "policy": "llada_v",
+    "decisions": 263,
+    "replay_sha256": "9a36ceb3157d1d3ceb701b4c94a3fda2b1ea8865b440a25fa8e574cd4074c4dc"
+  },
+  {
+    "path": "results/raw/llada-direct-three-scenarios/defend_the_center-102",
+    "policy": "llada_v",
+    "decisions": 37,
+    "replay_sha256": "5a0dbb50eb35d93033314eb4cf2cfcea9414668b94874264035487b5e1b30337"
+  },
+  {
+    "path": "results/raw/llada-direct-three-scenarios/deadly_corridor-100",
+    "policy": "llada_v",
+    "decisions": 7,
+    "replay_sha256": "8ba95dfe3006b93dee8b97828967aefc77197d4b1f74beb5ebe27a952ab64281"
+  },
+  {
+    "path": "results/raw/llada-direct-three-scenarios/defend_the_center-100",
+    "policy": "llada_v",
+    "decisions": 35,
+    "replay_sha256": "1187d064bb91f0d51cb3e2e82c7464b0273a5308e18d8453c2ab0dd8fc429fc3"
+  },
+  {
+    "path": "results/raw/llada-direct-three-scenarios/deadly_corridor-101",
+    "policy": "llada_v",
+    "decisions": 10,
+    "replay_sha256": "6e0f3317f6b77aec997b457ad36031f86233a5f88176fff1b34957d0d0afd3e3"
+  },
+  {
+    "path": "results/raw/checked-diffusiongemma-head/frozen-200",
+    "policy": "diffusiongemma",
+    "decisions": 80,
+    "replay_sha256": "a25bf148ac631199a592bfbc993ba67c7acb3c0d5f11853184c380ed2eb8d410"
+  },
+  {
+    "path": "results/raw/checked-diffusiongemma-head/evaluation-202",
+    "policy": "diffusiongemma",
+    "decisions": 59,
+    "replay_sha256": "10b4ed4d4c4fa1366472f7988cae152a89c4a46b064cb45175b9cc51f4797f97"
+  },
+  {
+    "path": "results/raw/checked-diffusiongemma-head/frozen-201",
+    "policy": "diffusiongemma",
+    "decisions": 67,
+    "replay_sha256": "8b38286cf600c9b5ef754de8a13817ce45d8355db2c2880ef317a01d9f91cd4b"
+  },
+  {
+    "path": "results/raw/checked-diffusiongemma-head/evaluation-201",
+    "policy": "diffusiongemma",
+    "decisions": 67,
+    "replay_sha256": "a08a3f7f32a3dcfadc8138d65d6ef3e27c9bad80675a4ad0f2e5c1bde7120e50"
+  },
+  {
+    "path": "results/raw/checked-diffusiongemma-head/frozen-202",
+    "policy": "diffusiongemma",
+    "decisions": 67,
+    "replay_sha256": "804c4d47877e728190f031e91d5f42a13e281d82296acf0ee9ee52e562adef77"
+  },
+  {
+    "path": "results/raw/checked-diffusiongemma-head/evaluation-200",
+    "policy": "diffusiongemma",
+    "decisions": 80,
+    "replay_sha256": "91f06c3b5d54143d5407bf8f2a93a1438e8232e238e1a7dc4a87fca97d6c7277"
+  },
+  {
+    "path": "results/raw/openjev-combat/episode-100",
+    "policy": "openjev",
+    "decisions": 69,
+    "replay_sha256": "1187d064bb91f0d51cb3e2e82c7464b0273a5308e18d8453c2ab0dd8fc429fc3"
+  },
+  {
+    "path": "results/raw/openjev-combat/episode-102",
+    "policy": "openjev",
+    "decisions": 74,
+    "replay_sha256": "5a0dbb50eb35d93033314eb4cf2cfcea9414668b94874264035487b5e1b30337"
+  },
+  {
+    "path": "results/raw/openjev-combat/episode-101",
+    "policy": "openjev",
+    "decisions": 56,
+    "replay_sha256": "9b695e472b9b2001284b9ab6fdae832ccbca978e9632f61dcc29e4587a4bdbdb"
+  },
+  {
+    "path": "results/raw/fixed-cycle/episode-100",
+    "policy": "cycle",
+    "decisions": 56,
+    "replay_sha256": "a30a43b8ffd2c2adb37dd3735779690f2637e855ee64d23797a22506b7228e1f"
+  },
+  {
+    "path": "results/raw/fixed-cycle/episode-102",
+    "policy": "cycle",
+    "decisions": 64,
+    "replay_sha256": "ec0adf58c402819503275e62982d173c742d29f5316fa3ce7ebefae1d31dd94c"
+  },
+  {
+    "path": "results/raw/fixed-cycle/episode-101",
+    "policy": "cycle",
+    "decisions": 62,
+    "replay_sha256": "fe11aed3c55bf52ceaed6fcc06096d8ce50b9cc83489451d3c62aa4e333d94ed"
+  },
+  {
+    "path": "results/raw/evaluated-dream_vla-head/evaluation-102",
+    "policy": "dream_vla",
+    "decisions": 82,
+    "replay_sha256": "35c286e9ebb3ea8c926269d2626df844cce1b615527a71192af2515f06c266ce"
+  },
+  {
+    "path": "results/raw/evaluated-dream_vla-head/evaluation-100",
+    "policy": "dream_vla",
+    "decisions": 113,
+    "replay_sha256": "33a4db961a3b94b7675aaa37347fe68b213b08ff3f712b54e97f76dbb4f855a2"
+  },
+  {
+    "path": "results/raw/evaluated-dream_vla-head/evaluation-101",
+    "policy": "dream_vla",
+    "decisions": 72,
+    "replay_sha256": "784c58097a235f86a219c67b77c529fc161cdc4ef6121366d274605046006008"
+  }
+]

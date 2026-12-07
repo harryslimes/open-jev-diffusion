@@ -1,0 +1,8 @@
+file:///home/jc230/Projects_WSL2/open-jev-diffusion/scripts/gepa_sol.mjs:26
+  if(await exists(path.join(root,'failure.txt')))throw new Error('Local GEPA runner failed; stopping Sol worker');
+                                                       ^
+
+Error: Local GEPA runner failed; stopping Sol worker
+    at file:///home/jc230/Projects_WSL2/open-jev-diffusion/scripts/gepa_sol.mjs:26:56
+
+Node.js v24.12.0

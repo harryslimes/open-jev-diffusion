@@ -1,0 +1,333 @@
+[
+  {
+    "path": "results/raw/checked-diffusiongemma-head/training.json",
+    "head_sha256": "4b00979552ed8c45a1d84edd3d4696feea8599476f4e0fbed5b2688f4dda01ba",
+    "model": {
+      "model": "nvidia/diffusiongemma-26B-A4B-it-NVFP4",
+      "revision": "2ea837236295d617ac27f8c17d61228081932c40",
+      "precision": "NVFP4",
+      "answer_parser": "leading",
+      "kv_cache_dtype": "fp8_e4m3",
+      "kv_scale_source": "checkpoint auto fallback scale 1.0",
+      "kv_cache_memory_bytes": 1073741824,
+      "memory_policy": "explicit_KV_quota_overrides_utilization",
+      "attention_backend": "TRITON_ATTN",
+      "image_max_soft_tokens": 280,
+      "readout": "converged_canvas_option_logprobs",
+      "total_parameters_nominal": 26000000000,
+      "active_parameters_nominal": 4000000000,
+      "canvas_length": 1,
+      "forced_step_budget": true,
+      "worker_budget": {
+        "max_denoising_steps": 1,
+        "stability_threshold": 3,
+        "history_shape": [
+          1,
+          3,
+          1
+        ]
+      },
+      "requested_generation_stability_threshold": 2,
+      "score_transport": "selected_action_logprobs_v1"
+    },
+    "train_episodes": [
+      "results/raw/teacher-train/episode-0",
+      "results/raw/teacher-train/episode-1",
+      "results/raw/teacher-train/episode-2",
+      "results/raw/teacher-train/episode-3",
+      "results/raw/teacher-train/episode-4",
+      "results/raw/teacher-train/episode-5"
+    ],
+    "validation_episodes": [
+      "results/raw/teacher-train/episode-6",
+      "results/raw/teacher-train/episode-7"
+    ],
+    "train_frames": 240,
+    "validation_frames": 80,
+    "elapsed_seconds": 67.48011901099926,
+    "feature_extraction_seconds": 67.06087274600031,
+    "head_fitting_seconds": 0.41924607399960223,
+    "head_training_device": "cpu",
+    "student_observation": "pixels",
+    "teacher": "privileged_labels_oracle",
+    "evaluation_seeds": [
+      200,
+      201,
+      202
+    ],
+    "adaptation": "linear_head_on_scores",
+    "performance_vs_data_volume": [
+      {
+        "train_frames": 60,
+        "validation_cross_entropy": 1.025885820388794,
+        "validation_accuracy": 0.48750001192092896,
+        "trainable_parameters": 12
+      },
+      {
+        "train_frames": 120,
+        "validation_cross_entropy": 1.026871919631958,
+        "validation_accuracy": 0.4375,
+        "trainable_parameters": 12
+      },
+      {
+        "train_frames": 240,
+        "validation_cross_entropy": 1.1131988763809204,
+        "validation_accuracy": 0.4625000059604645,
+        "trainable_parameters": 12
+      }
+    ],
+    "validation_cross_entropy": 1.1131988763809204,
+    "validation_accuracy": 0.4625000059604645,
+    "trainable_parameters": 12,
+    "validation_majority_class_accuracy": 0.4625,
+    "validation_frozen_score_accuracy": 0.2875
+  },
+  {
+    "path": "results/raw/confirmed-dream_vla-hidden-head/training.json",
+    "head_sha256": "53983e70696179ef2b6ec3b0eae1851884173f7424cba6cc9dcc86c109603272",
+    "model": {
+      "model": "Dream-org/Dream-VLA-7B",
+      "revision": "0cd0e25c1771c5b468c74585b5cf35c4a4aa315c",
+      "precision": "bfloat16",
+      "parameters": 8317072896,
+      "readout": "shifted_mask_slots",
+      "mask_token": 151666,
+      "answer_parser": "leading"
+    },
+    "train_episodes": [
+      "results/raw/teacher-train/episode-0",
+      "results/raw/teacher-train/episode-1",
+      "results/raw/teacher-train/episode-2",
+      "results/raw/teacher-train/episode-3",
+      "results/raw/teacher-train/episode-4",
+      "results/raw/teacher-train/episode-5"
+    ],
+    "validation_episodes": [
+      "results/raw/teacher-train/episode-6",
+      "results/raw/teacher-train/episode-7"
+    ],
+    "train_frames": 240,
+    "validation_frames": 80,
+    "elapsed_seconds": 25.87374954400002,
+    "feature_extraction_seconds": 25.018910327000413,
+    "head_fitting_seconds": 0.8548393069995655,
+    "head_training_device": "cpu",
+    "student_observation": "pixels",
+    "teacher": "privileged_labels_oracle",
+    "evaluation_seeds": [
+      200,
+      201,
+      202
+    ],
+    "adaptation": "linear_head_on_hidden",
+    "performance_vs_data_volume": [
+      {
+        "train_frames": 60,
+        "validation_cross_entropy": 4.758719444274902,
+        "validation_accuracy": 0.574999988079071,
+        "trainable_parameters": 10755
+      },
+      {
+        "train_frames": 120,
+        "validation_cross_entropy": 5.936050891876221,
+        "validation_accuracy": 0.5375000238418579,
+        "trainable_parameters": 10755
+      },
+      {
+        "train_frames": 240,
+        "validation_cross_entropy": 4.702070713043213,
+        "validation_accuracy": 0.550000011920929,
+        "trainable_parameters": 10755
+      }
+    ],
+    "validation_cross_entropy": 4.702070713043213,
+    "validation_accuracy": 0.550000011920929,
+    "trainable_parameters": 10755,
+    "validation_majority_class_accuracy": 0.4625,
+    "validation_frozen_score_accuracy": 0.35
+  },
+  {
+    "path": "results/raw/confirmed-llada_v-hidden-head/training.json",
+    "head_sha256": "c82a282e73ce5ad3bc4010f30578f203ae1f2ff78c440aa5bcac36acbc3075c6",
+    "model": {
+      "model": "GSAI-ML/LLaDA-V",
+      "revision": "a10ba1790083e10e07cfcab6e7be93e1823f5792",
+      "precision": "bfloat16",
+      "parameters": 8433894944,
+      "readout": "same_position_mask_slots",
+      "image_aspect_ratio": "pad",
+      "answer_parser": "leading",
+      "prompt_tokenizer": "reused_pinned_instance"
+    },
+    "train_episodes": [
+      "results/raw/teacher-train/episode-0",
+      "results/raw/teacher-train/episode-1",
+      "results/raw/teacher-train/episode-2",
+      "results/raw/teacher-train/episode-3",
+      "results/raw/teacher-train/episode-4",
+      "results/raw/teacher-train/episode-5"
+    ],
+    "validation_episodes": [
+      "results/raw/teacher-train/episode-6",
+      "results/raw/teacher-train/episode-7"
+    ],
+    "train_frames": 240,
+    "validation_frames": 80,
+    "elapsed_seconds": 37.23029423599928,
+    "feature_extraction_seconds": 36.33051958299984,
+    "head_fitting_seconds": 0.8997746029999689,
+    "head_training_device": "cpu",
+    "student_observation": "pixels",
+    "teacher": "privileged_labels_oracle",
+    "evaluation_seeds": [
+      200,
+      201,
+      202
+    ],
+    "adaptation": "linear_head_on_hidden",
+    "performance_vs_data_volume": [
+      {
+        "train_frames": 60,
+        "validation_cross_entropy": 5.605971336364746,
+        "validation_accuracy": 0.737500011920929,
+        "trainable_parameters": 12291
+      },
+      {
+        "train_frames": 120,
+        "validation_cross_entropy": 4.390563011169434,
+        "validation_accuracy": 0.7875000238418579,
+        "trainable_parameters": 12291
+      },
+      {
+        "train_frames": 240,
+        "validation_cross_entropy": 3.4705326557159424,
+        "validation_accuracy": 0.7749999761581421,
+        "trainable_parameters": 12291
+      }
+    ],
+    "validation_cross_entropy": 3.4705326557159424,
+    "validation_accuracy": 0.7749999761581421,
+    "trainable_parameters": 12291,
+    "validation_majority_class_accuracy": 0.4625,
+    "validation_frozen_score_accuracy": 0.275
+  },
+  {
+    "path": "results/raw/evaluated-dream_vla-head/training.json",
+    "head_sha256": "78aeaf0a25446a1f129e152c305169239428439e7d2eb45adb6d050433fe0e05",
+    "model": {
+      "model": "Dream-org/Dream-VLA-7B",
+      "revision": "0cd0e25c1771c5b468c74585b5cf35c4a4aa315c",
+      "precision": "bfloat16",
+      "parameters": 8317072896,
+      "readout": "shifted_mask_slots",
+      "mask_token": 151666
+    },
+    "train_episodes": [
+      "results/raw/teacher-train/episode-0",
+      "results/raw/teacher-train/episode-1",
+      "results/raw/teacher-train/episode-2",
+      "results/raw/teacher-train/episode-3",
+      "results/raw/teacher-train/episode-4",
+      "results/raw/teacher-train/episode-5"
+    ],
+    "validation_episodes": [
+      "results/raw/teacher-train/episode-6",
+      "results/raw/teacher-train/episode-7"
+    ],
+    "train_frames": 240,
+    "validation_frames": 80,
+    "elapsed_seconds": 21.554084098999738,
+    "student_observation": "pixels",
+    "teacher": "privileged_labels_oracle",
+    "adaptation": "linear_head_on_scores",
+    "performance_vs_data_volume": [
+      {
+        "train_frames": 60,
+        "validation_cross_entropy": 0.9900628924369812,
+        "validation_accuracy": 0.5249999761581421,
+        "trainable_parameters": 12
+      },
+      {
+        "train_frames": 120,
+        "validation_cross_entropy": 0.9905301928520203,
+        "validation_accuracy": 0.5625,
+        "trainable_parameters": 12
+      },
+      {
+        "train_frames": 240,
+        "validation_cross_entropy": 0.9889856576919556,
+        "validation_accuracy": 0.5249999761581421,
+        "trainable_parameters": 12
+      }
+    ],
+    "validation_cross_entropy": 0.9889856576919556,
+    "validation_accuracy": 0.5249999761581421,
+    "trainable_parameters": 12,
+    "validation_majority_class_accuracy": 0.4625,
+    "validation_frozen_score_accuracy": 0.35
+  },
+  {
+    "path": "results/raw/evaluated-llada_v-head/training.json",
+    "head_sha256": "ef8fa5d8318aa0c5e2e1019fa1a6d04d849f22d1126f1b1c700c59ae2f194046",
+    "model": {
+      "model": "GSAI-ML/LLaDA-V",
+      "revision": "a10ba1790083e10e07cfcab6e7be93e1823f5792",
+      "precision": "bfloat16",
+      "parameters": 8433894944,
+      "readout": "same_position_mask_slots",
+      "image_aspect_ratio": "pad",
+      "answer_parser": "leading"
+    },
+    "train_episodes": [
+      "results/raw/teacher-train/episode-0",
+      "results/raw/teacher-train/episode-1",
+      "results/raw/teacher-train/episode-2",
+      "results/raw/teacher-train/episode-3",
+      "results/raw/teacher-train/episode-4",
+      "results/raw/teacher-train/episode-5"
+    ],
+    "validation_episodes": [
+      "results/raw/teacher-train/episode-6",
+      "results/raw/teacher-train/episode-7"
+    ],
+    "train_frames": 240,
+    "validation_frames": 80,
+    "elapsed_seconds": 163.2679637049996,
+    "feature_extraction_seconds": 162.93388665899965,
+    "head_fitting_seconds": 0.3340767350000533,
+    "head_training_device": "cpu",
+    "student_observation": "pixels",
+    "teacher": "privileged_labels_oracle",
+    "evaluation_seeds": [
+      100,
+      101,
+      102
+    ],
+    "adaptation": "linear_head_on_scores",
+    "performance_vs_data_volume": [
+      {
+        "train_frames": 60,
+        "validation_cross_entropy": 0.9389398694038391,
+        "validation_accuracy": 0.5249999761581421,
+        "trainable_parameters": 12
+      },
+      {
+        "train_frames": 120,
+        "validation_cross_entropy": 0.8227680325508118,
+        "validation_accuracy": 0.612500011920929,
+        "trainable_parameters": 12
+      },
+      {
+        "train_frames": 240,
+        "validation_cross_entropy": 0.8074954152107239,
+        "validation_accuracy": 0.675000011920929,
+        "trainable_parameters": 12
+      }
+    ],
+    "validation_cross_entropy": 0.8074954152107239,
+    "validation_accuracy": 0.675000011920929,
+    "trainable_parameters": 12,
+    "validation_majority_class_accuracy": 0.4625,
+    "validation_frozen_score_accuracy": 0.275
+  }
+]

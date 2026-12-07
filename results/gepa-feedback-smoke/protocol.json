@@ -1,0 +1,6 @@
+{
+  "initial": {
+    "controller": "{\"prompt\": \"Aim at approaching enemies and shoot to survive.\", \"ticks\": 8, \"crosshair\": false, \"shoot_bias\": 0.0}"
+  },
+  "purpose": "SDK integration smoke only, no gameplay claim"
+}

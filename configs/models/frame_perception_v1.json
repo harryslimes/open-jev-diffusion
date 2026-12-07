@@ -1,0 +1,11 @@
+{
+  "name": "perception-crosshair-560",
+  "kind": "perception",
+  "crosshair": true,
+  "image_tokens": 560,
+  "steps": 1,
+  "seed": 11,
+  "canvas": 32,
+  "selection": "Frozen before heldout evaluation: 32/32 development accuracy, lower median latency than 1120 tokens. No heldout tuning.",
+  "action_mapping": {"fire": "SHOOT", "left": "TURN_LEFT_SMALL", "right": "TURN_RIGHT_SMALL", "absent": "WAIT"}
+}

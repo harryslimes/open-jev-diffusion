@@ -1,0 +1,24 @@
+{
+  "scenario": "basic",
+  "kind": "oracle",
+  "seed": 901,
+  "kills": 1.0,
+  "damage_dealt": 15.0,
+  "damage_taken": 0.0,
+  "rounds_fired": 1,
+  "hit_rounds": 1,
+  "missed_rounds": 0,
+  "unmatched_hits": 0,
+  "ammo_gained": 0,
+  "ambiguous_pickup_ticks": 0,
+  "survival_seconds": 0.2857142857142857,
+  "score": 1.99,
+  "score_terms": {
+    "kills": 2.0,
+    "damage_dealt": 0.01,
+    "missed_rounds": -0.0,
+    "rounds_fired": -0.02,
+    "damage_taken": -0.0,
+    "no_combat_contribution": 0.0
+  }
+}

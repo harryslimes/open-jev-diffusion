@@ -1,0 +1,20 @@
+{
+  "version": "doom-macros-v1",
+  "buttons": ["MOVE_FORWARD", "MOVE_BACKWARD", "MOVE_LEFT", "MOVE_RIGHT", "TURN_LEFT", "TURN_RIGHT", "ATTACK", "USE"],
+  "actions": {
+    "WAIT": [0,0,0,0,0,0,0,0],
+    "FORWARD": [1,0,0,0,0,0,0,0],
+    "BACKWARD": [0,1,0,0,0,0,0,0],
+    "STRAFE_LEFT": [0,0,1,0,0,0,0,0],
+    "STRAFE_RIGHT": [0,0,0,1,0,0,0,0],
+    "TURN_LEFT": [0,0,0,0,1,0,0,0],
+    "TURN_RIGHT": [0,0,0,0,0,1,0,0],
+    "SHOOT": [0,0,0,0,0,0,1,0],
+    "FORWARD_SHOOT": [1,0,0,0,0,0,1,0],
+    "STRAFE_LEFT_SHOOT": [0,0,1,0,0,0,1,0],
+    "STRAFE_RIGHT_SHOOT": [0,0,0,1,0,0,1,0],
+    "TURN_LEFT_SHOOT": [0,0,0,0,1,0,1,0],
+    "TURN_RIGHT_SHOOT": [0,0,0,0,0,1,1,0],
+    "USE": [0,0,0,0,0,0,0,1]
+  }
+}

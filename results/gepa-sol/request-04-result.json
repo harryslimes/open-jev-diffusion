@@ -1,0 +1,21 @@
+{
+  "model": "gpt-5.6-sol",
+  "sdk": "0.154.0",
+  "thread": "01a0af28-e0e3-7291-b2ee-3459cbc1e9eb",
+  "request": "request-04.json",
+  "elapsed_ms": 19207,
+  "usage": {
+    "input_tokens": 20609,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 664,
+    "reasoning_output_tokens": 421
+  },
+  "proposal": {
+    "rationale": "The parent is aggressive enough to spend 20–26 rounds, but several shots occur with the enemy visibly offset: left of centre in seeds 403/404 at decision 24 and right of centre in seed 400 at decision 16. Seed 404 also turns left when the enemy is visibly right at decision 12, so the prompt should explicitly reinforce screen-direction mapping. Four-tick turns should better match these moderate offsets than the roughly 28-degree eight-tick turns, and a centre crosshair provides a stable aiming reference. A small positive SHOOT bias retains the firing aggression associated with the five-kill seed without requiring perfect centring.",
+    "prompt": "Kill visible enemies aggressively. Use the centre crosshair to aim. Enemy left of the crosshair: TURN_LEFT. Enemy right of the crosshair: TURN_RIGHT. Enemy near the crosshair: SHOOT repeatedly, including at long range; keep firing through small aim errors and correct only clear offsets. If no enemy is visible, turn to search. Prioritise kills over ammunition conservation.",
+    "ticks": 4,
+    "crosshair": true,
+    "shoot_bias": 0.15
+  }
+}

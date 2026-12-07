@@ -1,0 +1,58 @@
+{
+  "openjev": {
+    "live_episodes": 3,
+    "scenarios": [
+      "defend_the_center"
+    ],
+    "native_episodes": 3,
+    "adapted_episodes": 0,
+    "generated_episodes": 0,
+    "measured_vram": true,
+    "sustained_live_gate": true,
+    "three_scenarios_gate": false
+  },
+  "diffusiongemma": {
+    "live_episodes": 19,
+    "scenarios": [
+      "deadly_corridor",
+      "defend_the_center",
+      "my_way_home"
+    ],
+    "native_episodes": 19,
+    "adapted_episodes": 0,
+    "generated_episodes": 0,
+    "measured_vram": true,
+    "sustained_live_gate": true,
+    "three_scenarios_gate": true
+  },
+  "dream_vla": {
+    "live_episodes": 45,
+    "scenarios": [
+      "deadly_corridor",
+      "defend_the_center",
+      "my_way_home"
+    ],
+    "native_episodes": 36,
+    "adapted_episodes": 6,
+    "generated_episodes": 3,
+    "measured_vram": true,
+    "sustained_live_gate": true,
+    "three_scenarios_gate": true
+  },
+  "llada_v": {
+    "live_episodes": 60,
+    "scenarios": [
+      "deadly_corridor",
+      "defend_the_center",
+      "my_way_home"
+    ],
+    "native_episodes": 48,
+    "adapted_episodes": 6,
+    "generated_episodes": 6,
+    "measured_vram": true,
+    "sustained_live_gate": true,
+    "three_scenarios_gate": true
+  },
+  "all_diffusion_live": true,
+  "note": "Review research, pinned setup, failures, adaptation, comparisons and final report separately."
+}

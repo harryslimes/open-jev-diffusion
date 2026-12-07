@@ -1,0 +1,21 @@
+{
+  "model": "gpt-5.6-sol",
+  "sdk": "0.154.0",
+  "thread": "01a0af1f-bba5-71e1-a5a3-4f70abb92940",
+  "request": "request-01.json",
+  "elapsed_ms": 27270,
+  "usage": {
+    "input_tokens": 20152,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 688,
+    "reasoning_output_tokens": 516
+  },
+  "proposal": {
+    "rationale": "The parent fires heavily but achieves only 0–1 kills, including repeated shots while the enemy is visibly offset; seed 405 dies without a kill after oscillating around the target. Four-tick actions should make corrections finer than the roughly 28-degree eight-tick turns, while a centre crosshair supplies an explicit visual aiming reference. A mild negative SHOOT bias suppresses only borderline shots, preserving confident repeated fire and prioritising kills rather than ammunition conservation.",
+    "prompt": "Track the visible enemy. Turn toward it when it is clearly left or right of the screen centre; when it is near the centre, shoot repeatedly until it dies. Correct aim promptly and prioritise kills over saving ammunition.",
+    "ticks": 4,
+    "crosshair": true,
+    "shoot_bias": -0.2
+  }
+}

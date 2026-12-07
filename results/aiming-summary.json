@@ -1,0 +1,628 @@
+{
+  "frames": {
+    "01-frame-development": {
+      "original": {
+        "n": 26,
+        "fire_opportunities": 18,
+        "nonfire_opportunities": 8,
+        "true_fire": 18,
+        "false_fire": 6,
+        "threshold_screen": {
+          "0.9": {
+            "true_fire": 18,
+            "false_fire": 6
+          },
+          "0.99": {
+            "true_fire": 18,
+            "false_fire": 5
+          },
+          "0.999": {
+            "true_fire": 18,
+            "false_fire": 3
+          },
+          "0.9999": {
+            "true_fire": 18,
+            "false_fire": 1
+          },
+          "0.99999": {
+            "true_fire": 6,
+            "false_fire": 0
+          }
+        }
+      },
+      "precision": {
+        "n": 26,
+        "fire_opportunities": 18,
+        "nonfire_opportunities": 8,
+        "true_fire": 15,
+        "false_fire": 2,
+        "threshold_screen": {
+          "0.9": {
+            "true_fire": 9,
+            "false_fire": 0
+          },
+          "0.99": {
+            "true_fire": 2,
+            "false_fire": 0
+          },
+          "0.999": {
+            "true_fire": 0,
+            "false_fire": 0
+          },
+          "0.9999": {
+            "true_fire": 0,
+            "false_fire": 0
+          },
+          "0.99999": {
+            "true_fire": 0,
+            "false_fire": 0
+          }
+        }
+      },
+      "precision-zoom": {
+        "n": 26,
+        "fire_opportunities": 18,
+        "nonfire_opportunities": 8,
+        "true_fire": 11,
+        "false_fire": 0,
+        "threshold_screen": {
+          "0.9": {
+            "true_fire": 6,
+            "false_fire": 0
+          },
+          "0.99": {
+            "true_fire": 1,
+            "false_fire": 0
+          },
+          "0.999": {
+            "true_fire": 0,
+            "false_fire": 0
+          },
+          "0.9999": {
+            "true_fire": 0,
+            "false_fire": 0
+          },
+          "0.99999": {
+            "true_fire": 0,
+            "false_fire": 0
+          }
+        }
+      }
+    },
+    "04-heldout-frames": {
+      "original": {
+        "n": 26,
+        "fire_opportunities": 14,
+        "nonfire_opportunities": 12,
+        "true_fire": 14,
+        "false_fire": 8
+      },
+      "precision-zoom": {
+        "n": 26,
+        "fire_opportunities": 14,
+        "nonfire_opportunities": 12,
+        "true_fire": 11,
+        "false_fire": 0
+      }
+    }
+  },
+  "live": {
+    "03-live-precision": {
+      "precision-zoom-pulse": {
+        "episodes": 1,
+        "completed_episodes": 1,
+        "seeds": [
+          3100
+        ],
+        "kills": 6,
+        "required_targets": 6,
+        "misses": 1,
+        "privileged": false,
+        "metrics": {
+          "kills": {
+            "mean": 6,
+            "std": null,
+            "values": [
+              6
+            ]
+          },
+          "misses": {
+            "mean": 1,
+            "std": null,
+            "values": [
+              1
+            ]
+          },
+          "game_seconds": {
+            "mean": 9.628571428571428,
+            "std": null,
+            "values": [
+              9.628571428571428
+            ]
+          },
+          "wall_seconds": {
+            "mean": 21.47019735700087,
+            "std": null,
+            "values": [
+              21.47019735700087
+            ]
+          },
+          "decisions": {
+            "mean": 54,
+            "std": null,
+            "values": [
+              54
+            ]
+          },
+          "rotation_degrees": {
+            "mean": 1069.7387695288585,
+            "std": null,
+            "values": [
+              1069.7387695288585
+            ]
+          },
+          "turn_reversals": {
+            "mean": 0,
+            "std": null,
+            "values": [
+              0
+            ]
+          }
+        },
+        "search_seconds": [
+          0.2857142857142857,
+          0.6571428571428571,
+          1.0857142857142856,
+          1.0285714285714285,
+          1.457142857142857,
+          1.2857142857142858
+        ],
+        "aim_seconds_completed": [
+          0.3142857142857143,
+          0.7142857142857143,
+          0.5142857142857142,
+          0.5714285714285714,
+          1.4,
+          0.3142857142857143
+        ],
+        "unseen_censored": 0,
+        "not_spawned": 0,
+        "note": "Targets within an episode are dependent; do not treat pooled targets as independent episodes."
+      }
+    },
+    "02-live-mechanics": {
+      "baseline": {
+        "episodes": 1,
+        "completed_episodes": 1,
+        "seeds": [
+          3100
+        ],
+        "kills": 6,
+        "required_targets": 6,
+        "misses": 9,
+        "privileged": false,
+        "metrics": {
+          "kills": {
+            "mean": 6,
+            "std": null,
+            "values": [
+              6
+            ]
+          },
+          "misses": {
+            "mean": 9,
+            "std": null,
+            "values": [
+              9
+            ]
+          },
+          "game_seconds": {
+            "mean": 12.542857142857143,
+            "std": null,
+            "values": [
+              12.542857142857143
+            ]
+          },
+          "wall_seconds": {
+            "mean": 41.737935034001566,
+            "std": null,
+            "values": [
+              41.737935034001566
+            ]
+          },
+          "decisions": {
+            "mean": 110,
+            "std": null,
+            "values": [
+              110
+            ]
+          },
+          "rotation_degrees": {
+            "mean": 1175.9326172098324,
+            "std": null,
+            "values": [
+              1175.9326172098324
+            ]
+          },
+          "turn_reversals": {
+            "mean": 8,
+            "std": null,
+            "values": [
+              8
+            ]
+          }
+        },
+        "search_seconds": [
+          0.2857142857142857,
+          0.5428571428571428,
+          0.6285714285714286,
+          0.9142857142857143,
+          1.4857142857142858,
+          1.3714285714285714
+        ],
+        "aim_seconds_completed": [
+          2.257142857142857,
+          0.9428571428571428,
+          1.2571428571428571,
+          1.1428571428571428,
+          0.8571428571428571,
+          0.8571428571428571
+        ],
+        "unseen_censored": 0,
+        "not_spawned": 0,
+        "note": "Targets within an episode are dependent; do not treat pooled targets as independent episodes."
+      },
+      "fine-pulse": {
+        "episodes": 1,
+        "completed_episodes": 0,
+        "seeds": [
+          3100
+        ],
+        "kills": 0,
+        "required_targets": 6,
+        "misses": 40,
+        "privileged": false,
+        "metrics": {
+          "kills": {
+            "mean": 0,
+            "std": null,
+            "values": [
+              0
+            ]
+          },
+          "misses": {
+            "mean": 40,
+            "std": null,
+            "values": [
+              40
+            ]
+          },
+          "game_seconds": {
+            "mean": 29.0,
+            "std": null,
+            "values": [
+              29.0
+            ]
+          },
+          "wall_seconds": {
+            "mean": 19.48485106500084,
+            "std": null,
+            "values": [
+              19.48485106500084
+            ]
+          },
+          "decisions": {
+            "mean": 55,
+            "std": null,
+            "values": [
+              55
+            ]
+          },
+          "rotation_degrees": {
+            "mean": 113.97216791146718,
+            "std": null,
+            "values": [
+              113.97216791146718
+            ]
+          },
+          "turn_reversals": {
+            "mean": 0,
+            "std": null,
+            "values": [
+              0
+            ]
+          }
+        },
+        "search_seconds": [
+          0.2857142857142857
+        ],
+        "aim_seconds_completed": [],
+        "unseen_censored": 0,
+        "not_spawned": 5,
+        "note": "Targets within an episode are dependent; do not treat pooled targets as independent episodes."
+      }
+    },
+    "05-live-validation": {
+      "baseline": {
+        "episodes": 2,
+        "completed_episodes": 1,
+        "seeds": [
+          3400,
+          3401
+        ],
+        "kills": 9,
+        "required_targets": 12,
+        "misses": 49,
+        "privileged": false,
+        "metrics": {
+          "kills": {
+            "mean": 4.5,
+            "std": 2.1213203435596424,
+            "values": [
+              3,
+              6
+            ]
+          },
+          "misses": {
+            "mean": 24.5,
+            "std": 21.920310216782973,
+            "values": [
+              40,
+              9
+            ]
+          },
+          "game_seconds": {
+            "mean": 21.457142857142856,
+            "std": 10.667210870471346,
+            "values": [
+              29.0,
+              13.914285714285715
+            ]
+          },
+          "wall_seconds": {
+            "mean": 70.08715357999972,
+            "std": 35.291136795669644,
+            "values": [
+              95.04175572399981,
+              45.13255143599963
+            ]
+          },
+          "decisions": {
+            "mean": 188,
+            "std": 93.33809511662427,
+            "values": [
+              254,
+              122
+            ]
+          },
+          "rotation_degrees": {
+            "mean": 1401.800537058558,
+            "std": 225.9858721607623,
+            "values": [
+              1561.5966797157892,
+              1242.0043944013266
+            ]
+          },
+          "turn_reversals": {
+            "mean": 23.5,
+            "std": 19.091883092036785,
+            "values": [
+              37,
+              10
+            ]
+          }
+        },
+        "search_seconds": [
+          0.9142857142857143,
+          0.5142857142857142,
+          1.0285714285714285,
+          0.5714285714285714,
+          0.2,
+          1.457142857142857,
+          1.3428571428571427,
+          1.0857142857142856,
+          2.342857142857143
+        ],
+        "aim_seconds_completed": [
+          1.6285714285714286,
+          0.8571428571428571,
+          0.9714285714285714,
+          0.9428571428571428,
+          1.7428571428571429,
+          1.3428571428571427,
+          0.9428571428571428,
+          0.9714285714285714,
+          0.9714285714285714
+        ],
+        "unseen_censored": 1,
+        "not_spawned": 2,
+        "note": "Targets within an episode are dependent; do not treat pooled targets as independent episodes."
+      },
+      "precision-zoom-pulse": {
+        "episodes": 2,
+        "completed_episodes": 2,
+        "seeds": [
+          3400,
+          3401
+        ],
+        "kills": 12,
+        "required_targets": 12,
+        "misses": 16,
+        "privileged": false,
+        "metrics": {
+          "kills": {
+            "mean": 6,
+            "std": 0.0,
+            "values": [
+              6,
+              6
+            ]
+          },
+          "misses": {
+            "mean": 8,
+            "std": 8.48528137423857,
+            "values": [
+              14,
+              2
+            ]
+          },
+          "game_seconds": {
+            "mean": 22.542857142857144,
+            "std": 9.050966799187808,
+            "values": [
+              28.942857142857143,
+              16.142857142857142
+            ]
+          },
+          "wall_seconds": {
+            "mean": 47.532740303002356,
+            "std": 13.059880365604661,
+            "values": [
+              56.76747027100646,
+              38.29801033499825
+            ]
+          },
+          "decisions": {
+            "mean": 132,
+            "std": 36.76955262170047,
+            "values": [
+              158,
+              106
+            ]
+          },
+          "rotation_degrees": {
+            "mean": 1214.3957519844196,
+            "std": 59.677671690748575,
+            "values": [
+              1256.5942383223723,
+              1172.1972656464668
+            ]
+          },
+          "turn_reversals": {
+            "mean": 59,
+            "std": 24.041630560342615,
+            "values": [
+              76,
+              42
+            ]
+          }
+        },
+        "search_seconds": [
+          0.9142857142857143,
+          2.7142857142857144,
+          0.8285714285714286,
+          1.0285714285714285,
+          1.4,
+          15.971428571428572,
+          0.5714285714285714,
+          0.6571428571428571,
+          1.457142857142857,
+          1.0285714285714285,
+          6.885714285714286,
+          1.9714285714285715
+        ],
+        "aim_seconds_completed": [
+          1.0571428571428572,
+          0.7142857142857143,
+          0.3142857142857143,
+          2.9714285714285715,
+          0.42857142857142855,
+          0.6,
+          0.8285714285714286,
+          0.4857142857142857,
+          0.6,
+          1.0285714285714285,
+          0.3142857142857143,
+          0.3142857142857143
+        ],
+        "unseen_censored": 0,
+        "not_spawned": 0,
+        "note": "Targets within an episode are dependent; do not treat pooled targets as independent episodes."
+      }
+    },
+    "06-trigger-ablation": {
+      "precision-zoom-held": {
+        "episodes": 1,
+        "completed_episodes": 1,
+        "seeds": [
+          3100
+        ],
+        "kills": 6,
+        "required_targets": 6,
+        "misses": 1,
+        "privileged": false,
+        "metrics": {
+          "kills": {
+            "mean": 6,
+            "std": null,
+            "values": [
+              6
+            ]
+          },
+          "misses": {
+            "mean": 1,
+            "std": null,
+            "values": [
+              1
+            ]
+          },
+          "game_seconds": {
+            "mean": 7.0,
+            "std": null,
+            "values": [
+              7.0
+            ]
+          },
+          "wall_seconds": {
+            "mean": 23.079799024999375,
+            "std": null,
+            "values": [
+              23.079799024999375
+            ]
+          },
+          "decisions": {
+            "mean": 62,
+            "std": null,
+            "values": [
+              62
+            ]
+          },
+          "rotation_degrees": {
+            "mean": 1071.7382812480741,
+            "std": null,
+            "values": [
+              1071.7382812480741
+            ]
+          },
+          "turn_reversals": {
+            "mean": 0,
+            "std": null,
+            "values": [
+              0
+            ]
+          }
+        },
+        "search_seconds": [
+          0.2857142857142857,
+          0.2,
+          0.6285714285714286,
+          0.5714285714285714,
+          1.0,
+          0.7428571428571429
+        ],
+        "aim_seconds_completed": [
+          0.3142857142857143,
+          0.7142857142857143,
+          0.5142857142857142,
+          0.5714285714285714,
+          1.1428571428571428,
+          0.3142857142857143
+        ],
+        "unseen_censored": 0,
+        "not_spawned": 0,
+        "note": "Targets within an episode are dependent; do not treat pooled targets as independent episodes."
+      }
+    }
+  },
+  "selection": "configs/models/aiming_v2.json"
+}

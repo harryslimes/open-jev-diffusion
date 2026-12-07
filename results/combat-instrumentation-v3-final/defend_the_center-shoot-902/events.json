@@ -1,0 +1,258 @@
+[
+  {
+    "tick": 20,
+    "action": "SHOOT",
+    "rounds": 1,
+    "hits": 1,
+    "damage": 5.0,
+    "damage_taken": 0.0
+  },
+  {
+    "tick": 34,
+    "action": "SHOOT",
+    "rounds": 1,
+    "hits": 0,
+    "damage": 0.0,
+    "damage_taken": 0.0
+  },
+  {
+    "tick": 48,
+    "action": "SHOOT",
+    "rounds": 1,
+    "hits": 0,
+    "damage": 0.0,
+    "damage_taken": 0.0
+  },
+  {
+    "tick": 62,
+    "action": "SHOOT",
+    "rounds": 1,
+    "hits": 0,
+    "damage": 0.0,
+    "damage_taken": 0.0
+  },
+  {
+    "tick": 76,
+    "action": "SHOOT",
+    "rounds": 1,
+    "hits": 0,
+    "damage": 0.0,
+    "damage_taken": 0.0
+  },
+  {
+    "tick": 90,
+    "action": "SHOOT",
+    "rounds": 1,
+    "hits": 0,
+    "damage": 0.0,
+    "damage_taken": 0.0
+  },
+  {
+    "tick": 104,
+    "action": "SHOOT",
+    "rounds": 1,
+    "hits": 0,
+    "damage": 0.0,
+    "damage_taken": 0.0
+  },
+  {
+    "tick": 118,
+    "action": "SHOOT",
+    "rounds": 1,
+    "hits": 0,
+    "damage": 0.0,
+    "damage_taken": 0.0
+  },
+  {
+    "tick": 132,
+    "action": "SHOOT",
+    "rounds": 1,
+    "hits": 0,
+    "damage": 0.0,
+    "damage_taken": 0.0
+  },
+  {
+    "tick": 146,
+    "action": "SHOOT",
+    "rounds": 1,
+    "hits": 0,
+    "damage": 0.0,
+    "damage_taken": 0.0
+  },
+  {
+    "tick": 160,
+    "action": "SHOOT",
+    "rounds": 1,
+    "hits": 0,
+    "damage": 0.0,
+    "damage_taken": 0.0
+  },
+  {
+    "tick": 173,
+    "action": "SHOOT",
+    "rounds": 0,
+    "hits": 0,
+    "damage": 0.0,
+    "damage_taken": 4.0
+  },
+  {
+    "tick": 174,
+    "action": "SHOOT",
+    "rounds": 1,
+    "hits": 0,
+    "damage": 0.0,
+    "damage_taken": 0.0
+  },
+  {
+    "tick": 188,
+    "action": "SHOOT",
+    "rounds": 1,
+    "hits": 0,
+    "damage": 0.0,
+    "damage_taken": 0.0
+  },
+  {
+    "tick": 202,
+    "action": "SHOOT",
+    "rounds": 1,
+    "hits": 0,
+    "damage": 0.0,
+    "damage_taken": 0.0
+  },
+  {
+    "tick": 216,
+    "action": "SHOOT",
+    "rounds": 1,
+    "hits": 0,
+    "damage": 0.0,
+    "damage_taken": 0.0
+  },
+  {
+    "tick": 223,
+    "action": "SHOOT",
+    "rounds": 0,
+    "hits": 0,
+    "damage": 0.0,
+    "damage_taken": 12.0
+  },
+  {
+    "tick": 230,
+    "action": "SHOOT",
+    "rounds": 1,
+    "hits": 0,
+    "damage": 0.0,
+    "damage_taken": 0.0
+  },
+  {
+    "tick": 244,
+    "action": "SHOOT",
+    "rounds": 1,
+    "hits": 0,
+    "damage": 0.0,
+    "damage_taken": 0.0
+  },
+  {
+    "tick": 247,
+    "action": "SHOOT",
+    "rounds": 0,
+    "hits": 0,
+    "damage": 0.0,
+    "damage_taken": 36.0
+  },
+  {
+    "tick": 258,
+    "action": "SHOOT",
+    "rounds": 1,
+    "hits": 0,
+    "damage": 0.0,
+    "damage_taken": 0.0
+  },
+  {
+    "tick": 272,
+    "action": "SHOOT",
+    "rounds": 1,
+    "hits": 0,
+    "damage": 0.0,
+    "damage_taken": 0.0
+  },
+  {
+    "tick": 286,
+    "action": "SHOOT",
+    "rounds": 1,
+    "hits": 0,
+    "damage": 0.0,
+    "damage_taken": 0.0
+  },
+  {
+    "tick": 300,
+    "action": "SHOOT",
+    "rounds": 1,
+    "hits": 0,
+    "damage": 0.0,
+    "damage_taken": 0.0
+  },
+  {
+    "tick": 303,
+    "action": "SHOOT",
+    "rounds": 0,
+    "hits": 0,
+    "damage": 0.0,
+    "damage_taken": 12.0
+  },
+  {
+    "tick": 305,
+    "action": "SHOOT",
+    "rounds": 0,
+    "hits": 0,
+    "damage": 0.0,
+    "damage_taken": 12.0
+  },
+  {
+    "tick": 314,
+    "action": "SHOOT",
+    "rounds": 1,
+    "hits": 0,
+    "damage": 0.0,
+    "damage_taken": 0.0
+  },
+  {
+    "tick": 328,
+    "action": "SHOOT",
+    "rounds": 1,
+    "hits": 0,
+    "damage": 0.0,
+    "damage_taken": 0.0
+  },
+  {
+    "tick": 342,
+    "action": "SHOOT",
+    "rounds": 1,
+    "hits": 0,
+    "damage": 0.0,
+    "damage_taken": 0.0
+  },
+  {
+    "tick": 356,
+    "action": "SHOOT",
+    "rounds": 1,
+    "hits": 0,
+    "damage": 0.0,
+    "damage_taken": 0.0
+  },
+  {
+    "tick": 357,
+    "action": "SHOOT",
+    "rounds": 0,
+    "hits": 0,
+    "damage": 0.0,
+    "damage_taken": 20.0
+  },
+  {
+    "tick": 359,
+    "action": "SHOOT",
+    "rounds": 0,
+    "hits": 0,
+    "damage": 0.0,
+    "damage_taken": 32.0
+  }
+]

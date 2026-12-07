@@ -1,0 +1,24 @@
+{
+  "model": "GSAI-ML/LLaDA-V",
+  "revision": "a10ba1790083e10e07cfcab6e7be93e1823f5792",
+  "checks": [
+    {
+      "scenario": "defend_the_center",
+      "text_equal": true,
+      "token_ids_equal": true,
+      "tokens": 111
+    },
+    {
+      "scenario": "my_way_home",
+      "text_equal": true,
+      "token_ids_equal": true,
+      "tokens": 128
+    },
+    {
+      "scenario": "deadly_corridor",
+      "text_equal": true,
+      "token_ids_equal": true,
+      "tokens": 177
+    }
+  ]
+}

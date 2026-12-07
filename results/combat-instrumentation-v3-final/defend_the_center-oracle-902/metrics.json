@@ -1,0 +1,24 @@
+{
+  "scenario": "defend_the_center",
+  "kind": "oracle",
+  "seed": 902,
+  "kills": 22.0,
+  "damage_dealt": 230.0,
+  "damage_taken": 72.0,
+  "rounds_fired": 26,
+  "hit_rounds": 22,
+  "missed_rounds": 4,
+  "unmatched_hits": 0,
+  "ammo_gained": 0,
+  "ambiguous_pickup_ticks": 0,
+  "survival_seconds": 30.0,
+  "score": 42.74,
+  "score_terms": {
+    "kills": 44.0,
+    "damage_dealt": 0.22,
+    "missed_rounds": -0.6,
+    "rounds_fired": -0.52,
+    "damage_taken": -0.36,
+    "no_combat_contribution": 0.0
+  }
+}

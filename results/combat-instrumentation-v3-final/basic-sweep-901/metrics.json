@@ -1,0 +1,24 @@
+{
+  "scenario": "basic",
+  "kind": "sweep",
+  "seed": 901,
+  "kills": 1.0,
+  "damage_dealt": 15.0,
+  "damage_taken": 0.0,
+  "rounds_fired": 4,
+  "hit_rounds": 1,
+  "missed_rounds": 3,
+  "unmatched_hits": 0,
+  "ammo_gained": 0,
+  "ambiguous_pickup_ticks": 0,
+  "survival_seconds": 1.3714285714285714,
+  "score": 1.48,
+  "score_terms": {
+    "kills": 2.0,
+    "damage_dealt": 0.01,
+    "missed_rounds": -0.44999999999999996,
+    "rounds_fired": -0.08,
+    "damage_taken": -0.0,
+    "no_combat_contribution": 0.0
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "model": "gpt-5.6-sol",
+  "sdk": "0.154.0",
+  "thread": "01a0af39-efaf-72c3-8ec6-74f3e1a1a395",
+  "request": "request-01.json",
+  "elapsed_ms": 22423,
+  "usage": {
+    "input_tokens": 22527,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 602,
+    "reasoning_output_tokens": 325
+  },
+  "proposal": {
+    "rationale": "Hypothesis: four-tick corrections plus permissive, broadly aligned firing can outperform the 8-tick parent even without an overlay. The parent averaged 2.0 validation kills, while the strongest single controller averaged 2.8 with ticks 4 and bias -0.2; its instruction to fire when broadly aligned was also much better than the stricter near-centre variant at 1.2. The parent traces show sustained firing at poor alignment—seed 405 used 14 rounds for zero kills—so the modest negative bias should allow clear corrective turns without imposing the previously harmful centred-only firing rule. This exploration isolates whether the timing and aiming language transfer when crosshair=false.",
+    "prompt": "Hunt and kill visible enemies quickly. Treat the middle of the screen as the aiming point even though no crosshair is shown. If an enemy is clearly left of the middle, TURN_LEFT; if clearly right, TURN_RIGHT. When it is broadly aligned with the middle, SHOOT repeatedly, including when tiny or distant; do not wait for perfect centring. Use brief turns to correct obvious offsets, then resume firing. If no enemy is visible, turn to search. Prioritise kills over saving ammunition.",
+    "ticks": 4,
+    "crosshair": false,
+    "shoot_bias": -0.2
+  }
+}

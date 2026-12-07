@@ -1,0 +1,7 @@
+{
+  "version": "combat-v3",
+  "weights": {"kills": 2.0, "damage_dealt": 0.01, "missed_rounds": -0.15, "rounds_fired": -0.02, "damage_taken": -0.005},
+  "no_damage_penalty": -3.0,
+  "notes": "Finite-ammo pistol hitscan only: defend_the_center and basic. Actual rounds from per-tick ammo decreases; matched hit events credit useful shots. Health costs discourage reckless trades; no survival-time bonus exploitable by waiting. No navigation generalisation claim. Excludes defend_the_line because its ACS replenishes ammo every tick, masking shots.",
+  "acceptance": {"max_mean_kill_regression": 0.25, "max_mean_damage_taken_regression": 10.0, "require_lower_mean_missed_rounds": true}
+}

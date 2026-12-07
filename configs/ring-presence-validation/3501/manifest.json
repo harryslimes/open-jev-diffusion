@@ -1,0 +1,20 @@
+{
+  "seed": 3501,
+  "bearings": [
+    120,
+    -170,
+    -75,
+    -120,
+    170,
+    75
+  ],
+  "radius": 448,
+  "fov_degrees": 90,
+  "spawn_center_min_degrees": 75,
+  "target_health": 1,
+  "targets": 6,
+  "ammo_reserve": 1000000,
+  "acc_revision": "bdb9bc4d2c5aee7ca3ff8da985d73aaf83af0557",
+  "wad_sha256": "efd3b2fe1243bd144f4fd6b719999e0597a9b81ba82c3da55c3185c12f24f417",
+  "source_sha256": "b1441775c0a68264295248bfc8e04f10b9f7808eda68e584587243cdfcc6e364"
+}

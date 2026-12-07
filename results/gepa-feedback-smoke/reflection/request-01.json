@@ -1,0 +1,1034 @@
+{
+  "candidate": {
+    "controller": "{\"prompt\": \"Aim at approaching enemies and shoot to survive.\", \"ticks\": 8, \"crosshair\": false, \"shoot_bias\": 0.0}"
+  },
+  "feedback": {
+    "controller": [
+      {
+        "seed": 403,
+        "kills": 1.0,
+        "survival_seconds": 11.142857142857142,
+        "ammo_used": 23.0,
+        "actions": {
+          "SHOOT": 34,
+          "TURN_LEFT": 11,
+          "TURN_RIGHT": 4
+        },
+        "latency_ms": {
+          "50": 201.17425399985223,
+          "90": 205.79460600056336,
+          "95": 206.91374800044287
+        },
+        "episode": "results/raw/gepa-gemma-sol-v2/episodes/0006-27042fa1beca-403",
+        "sampled_decisions": [
+          {
+            "step": 0,
+            "action": "SHOOT",
+            "scores": [
+              0.3042576043943543,
+              0.15063768520306034,
+              0.5451047104025853
+            ],
+            "health": 100.0,
+            "ammo": 26.0,
+            "kills": 0.0,
+            "frame": "results/raw/gepa-gemma-sol-v2/episodes/0006-27042fa1beca-403/frames/00000.png"
+          },
+          {
+            "step": 4,
+            "action": "SHOOT",
+            "scores": [
+              0.16996388161413628,
+              0.2577516178125976,
+              0.5722845005732662
+            ],
+            "health": 100.0,
+            "ammo": 24.0,
+            "kills": 0.0,
+            "frame": "results/raw/gepa-gemma-sol-v2/episodes/0006-27042fa1beca-403/frames/00004.png"
+          },
+          {
+            "step": 8,
+            "action": "TURN_RIGHT",
+            "scores": [
+              0.15752511523137086,
+              0.6243848432074858,
+              0.21809004156114348
+            ],
+            "health": 100.0,
+            "ammo": 22.0,
+            "kills": 0.0,
+            "frame": "results/raw/gepa-gemma-sol-v2/episodes/0006-27042fa1beca-403/frames/00008.png"
+          },
+          {
+            "step": 12,
+            "action": "SHOOT",
+            "scores": [
+              0.17279778949968586,
+              0.053586749561124365,
+              0.7736154609391898
+            ],
+            "health": 100.0,
+            "ammo": 21.0,
+            "kills": 0.0,
+            "frame": "results/raw/gepa-gemma-sol-v2/episodes/0006-27042fa1beca-403/frames/00012.png"
+          },
+          {
+            "step": 16,
+            "action": "SHOOT",
+            "scores": [
+              0.04804948001499815,
+              0.053205406894951505,
+              0.8987451130900503
+            ],
+            "health": 100.0,
+            "ammo": 19.0,
+            "kills": 0.0,
+            "frame": "results/raw/gepa-gemma-sol-v2/episodes/0006-27042fa1beca-403/frames/00016.png"
+          },
+          {
+            "step": 20,
+            "action": "SHOOT",
+            "scores": [
+              0.09929279750426641,
+              0.3078907281379922,
+              0.5928164743577415
+            ],
+            "health": 84.0,
+            "ammo": 17.0,
+            "kills": 0.0,
+            "frame": "results/raw/gepa-gemma-sol-v2/episodes/0006-27042fa1beca-403/frames/00020.png"
+          },
+          {
+            "step": 24,
+            "action": "SHOOT",
+            "scores": [
+              0.04977009506825813,
+              0.11592129093354427,
+              0.8343086139981977
+            ],
+            "health": 84.0,
+            "ammo": 15.0,
+            "kills": 1.0,
+            "frame": "results/raw/gepa-gemma-sol-v2/episodes/0006-27042fa1beca-403/frames/00024.png"
+          },
+          {
+            "step": 28,
+            "action": "SHOOT",
+            "scores": [
+              0.10623732460388341,
+              0.14423783123927722,
+              0.7495248441568393
+            ],
+            "health": 64.0,
+            "ammo": 13.0,
+            "kills": 1.0,
+            "frame": "results/raw/gepa-gemma-sol-v2/episodes/0006-27042fa1beca-403/frames/00028.png"
+          },
+          {
+            "step": 32,
+            "action": "SHOOT",
+            "scores": [
+              0.19662183429592595,
+              0.036830381112961844,
+              0.7665477845911123
+            ],
+            "health": 64.0,
+            "ammo": 11.0,
+            "kills": 1.0,
+            "frame": "results/raw/gepa-gemma-sol-v2/episodes/0006-27042fa1beca-403/frames/00032.png"
+          },
+          {
+            "step": 36,
+            "action": "SHOOT",
+            "scores": [
+              0.11387401050585154,
+              0.025736004777395807,
+              0.8603899847167527
+            ],
+            "health": 56.0,
+            "ammo": 10.0,
+            "kills": 1.0,
+            "frame": "results/raw/gepa-gemma-sol-v2/episodes/0006-27042fa1beca-403/frames/00036.png"
+          },
+          {
+            "step": 40,
+            "action": "SHOOT",
+            "scores": [
+              0.3189094665204389,
+              0.01638555977512758,
+              0.6647049737044336
+            ],
+            "health": 36.0,
+            "ammo": 8.0,
+            "kills": 1.0,
+            "frame": "results/raw/gepa-gemma-sol-v2/episodes/0006-27042fa1beca-403/frames/00040.png"
+          },
+          {
+            "step": 44,
+            "action": "SHOOT",
+            "scores": [
+              0.04269706168345692,
+              0.3481798122906177,
+              0.6091231260259254
+            ],
+            "health": 8.0,
+            "ammo": 6.0,
+            "kills": 1.0,
+            "frame": "results/raw/gepa-gemma-sol-v2/episodes/0006-27042fa1beca-403/frames/00044.png"
+          },
+          {
+            "step": 48,
+            "action": "SHOOT",
+            "scores": [
+              0.06446244793227872,
+              0.4438328420770489,
+              0.4917047099906723
+            ],
+            "health": 8.0,
+            "ammo": 4.0,
+            "kills": 1.0,
+            "frame": "results/raw/gepa-gemma-sol-v2/episodes/0006-27042fa1beca-403/frames/00048.png"
+          }
+        ]
+      },
+      {
+        "seed": 404,
+        "kills": 1.0,
+        "survival_seconds": 11.6,
+        "ammo_used": 23.0,
+        "actions": {
+          "TURN_LEFT": 13,
+          "TURN_RIGHT": 6,
+          "SHOOT": 32
+        },
+        "latency_ms": {
+          "50": 202.52635200085933,
+          "90": 206.6555139990669,
+          "95": 207.28747799876146
+        },
+        "episode": "results/raw/gepa-gemma-sol-v2/episodes/0007-27042fa1beca-404",
+        "sampled_decisions": [
+          {
+            "step": 0,
+            "action": "TURN_LEFT",
+            "scores": [
+              0.651857051037491,
+              0.11233274249207031,
+              0.2358102064704388
+            ],
+            "health": 100.0,
+            "ammo": 26.0,
+            "kills": 0.0,
+            "frame": "results/raw/gepa-gemma-sol-v2/episodes/0007-27042fa1beca-404/frames/00000.png"
+          },
+          {
+            "step": 4,
+            "action": "SHOOT",
+            "scores": [
+              0.24897839649705594,
+              0.16844985933858403,
+              0.58257174416436
+            ],
+            "health": 100.0,
+            "ammo": 25.0,
+            "kills": 0.0,
+            "frame": "results/raw/gepa-gemma-sol-v2/episodes/0007-27042fa1beca-404/frames/00004.png"
+          },
+          {
+            "step": 8,
+            "action": "SHOOT",
+            "scores": [
+              0.018574876350505705,
+              0.09253806739062526,
+              0.8888870562588691
+            ],
+            "health": 100.0,
+            "ammo": 22.0,
+            "kills": 0.0,
+            "frame": "results/raw/gepa-gemma-sol-v2/episodes/0007-27042fa1beca-404/frames/00008.png"
+          },
+          {
+            "step": 12,
+            "action": "SHOOT",
+            "scores": [
+              0.23198958485013257,
+              0.23198958485013257,
+              0.5360208302997349
+            ],
+            "health": 100.0,
+            "ammo": 20.0,
+            "kills": 0.0,
+            "frame": "results/raw/gepa-gemma-sol-v2/episodes/0007-27042fa1beca-404/frames/00012.png"
+          },
+          {
+            "step": 16,
+            "action": "SHOOT",
+            "scores": [
+              0.23576129138525442,
+              0.3372071895690241,
+              0.42703151904572145
+            ],
+            "health": 100.0,
+            "ammo": 18.0,
+            "kills": 0.0,
+            "frame": "results/raw/gepa-gemma-sol-v2/episodes/0007-27042fa1beca-404/frames/00016.png"
+          },
+          {
+            "step": 20,
+            "action": "SHOOT",
+            "scores": [
+              0.12650022477717757,
+              0.06790753970289821,
+              0.8055922355199242
+            ],
+            "health": 92.0,
+            "ammo": 16.0,
+            "kills": 0.0,
+            "frame": "results/raw/gepa-gemma-sol-v2/episodes/0007-27042fa1beca-404/frames/00020.png"
+          },
+          {
+            "step": 24,
+            "action": "TURN_LEFT",
+            "scores": [
+              0.6981062429469213,
+              0.18496562698973845,
+              0.11692813006334035
+            ],
+            "health": 60.0,
+            "ammo": 15.0,
+            "kills": 0.0,
+            "frame": "results/raw/gepa-gemma-sol-v2/episodes/0007-27042fa1beca-404/frames/00024.png"
+          },
+          {
+            "step": 28,
+            "action": "TURN_RIGHT",
+            "scores": [
+              0.1569450866159659,
+              0.6468310752247015,
+              0.19622383815933245
+            ],
+            "health": 60.0,
+            "ammo": 13.0,
+            "kills": 1.0,
+            "frame": "results/raw/gepa-gemma-sol-v2/episodes/0007-27042fa1beca-404/frames/00028.png"
+          },
+          {
+            "step": 32,
+            "action": "TURN_LEFT",
+            "scores": [
+              0.4387250243935009,
+              0.23764921146535972,
+              0.32362576414113936
+            ],
+            "health": 48.0,
+            "ammo": 11.0,
+            "kills": 1.0,
+            "frame": "results/raw/gepa-gemma-sol-v2/episodes/0007-27042fa1beca-404/frames/00032.png"
+          },
+          {
+            "step": 36,
+            "action": "SHOOT",
+            "scores": [
+              0.06250166878946163,
+              0.08535603327995893,
+              0.8521422979305795
+            ],
+            "health": 48.0,
+            "ammo": 10.0,
+            "kills": 1.0,
+            "frame": "results/raw/gepa-gemma-sol-v2/episodes/0007-27042fa1beca-404/frames/00036.png"
+          },
+          {
+            "step": 40,
+            "action": "SHOOT",
+            "scores": [
+              0.21829504270502412,
+              0.10959995177953477,
+              0.6721050055154411
+            ],
+            "health": 40.0,
+            "ammo": 7.0,
+            "kills": 1.0,
+            "frame": "results/raw/gepa-gemma-sol-v2/episodes/0007-27042fa1beca-404/frames/00040.png"
+          },
+          {
+            "step": 44,
+            "action": "SHOOT",
+            "scores": [
+              0.023233594651196007,
+              0.02740543457560018,
+              0.9493609707732038
+            ],
+            "health": 8.0,
+            "ammo": 5.0,
+            "kills": 1.0,
+            "frame": "results/raw/gepa-gemma-sol-v2/episodes/0007-27042fa1beca-404/frames/00044.png"
+          },
+          {
+            "step": 48,
+            "action": "TURN_LEFT",
+            "scores": [
+              0.4769092100031599,
+              0.3449847803626743,
+              0.17810600963416565
+            ],
+            "health": 8.0,
+            "ammo": 3.0,
+            "kills": 1.0,
+            "frame": "results/raw/gepa-gemma-sol-v2/episodes/0007-27042fa1beca-404/frames/00048.png"
+          }
+        ]
+      },
+      {
+        "seed": 405,
+        "kills": 0.0,
+        "survival_seconds": 7.6571428571428575,
+        "ammo_used": 14.0,
+        "actions": {
+          "TURN_LEFT": 8,
+          "TURN_RIGHT": 3,
+          "SHOOT": 23
+        },
+        "latency_ms": {
+          "50": 201.7890939996505,
+          "90": 205.86235559949273,
+          "95": 208.42358374939067
+        },
+        "episode": "results/raw/gepa-gemma-sol-v2/episodes/0008-27042fa1beca-405",
+        "sampled_decisions": [
+          {
+            "step": 0,
+            "action": "TURN_LEFT",
+            "scores": [
+              0.5619151838123105,
+              0.13009435871258118,
+              0.3079904574751082
+            ],
+            "health": 100.0,
+            "ammo": 26.0,
+            "kills": 0.0,
+            "frame": "results/raw/gepa-gemma-sol-v2/episodes/0008-27042fa1beca-405/frames/00000.png"
+          },
+          {
+            "step": 2,
+            "action": "SHOOT",
+            "scores": [
+              0.03568030418357626,
+              0.14974367587347517,
+              0.8145760199429485
+            ],
+            "health": 100.0,
+            "ammo": 26.0,
+            "kills": 0.0,
+            "frame": "results/raw/gepa-gemma-sol-v2/episodes/0008-27042fa1beca-405/frames/00002.png"
+          },
+          {
+            "step": 4,
+            "action": "SHOOT",
+            "scores": [
+              0.30257194174733243,
+              0.11335264766759907,
+              0.5840754105850685
+            ],
+            "health": 100.0,
+            "ammo": 25.0,
+            "kills": 0.0,
+            "frame": "results/raw/gepa-gemma-sol-v2/episodes/0008-27042fa1beca-405/frames/00004.png"
+          },
+          {
+            "step": 6,
+            "action": "SHOOT",
+            "scores": [
+              0.051361334366331786,
+              0.03932013262109887,
+              0.9093185330125694
+            ],
+            "health": 100.0,
+            "ammo": 24.0,
+            "kills": 0.0,
+            "frame": "results/raw/gepa-gemma-sol-v2/episodes/0008-27042fa1beca-405/frames/00006.png"
+          },
+          {
+            "step": 8,
+            "action": "SHOOT",
+            "scores": [
+              0.02412418980858814,
+              0.0034330559494743407,
+              0.9724427542419376
+            ],
+            "health": 100.0,
+            "ammo": 22.0,
+            "kills": 0.0,
+            "frame": "results/raw/gepa-gemma-sol-v2/episodes/0008-27042fa1beca-405/frames/00008.png"
+          },
+          {
+            "step": 10,
+            "action": "SHOOT",
+            "scores": [
+              0.07115374529302264,
+              0.05264431062869564,
+              0.8762019440782817
+            ],
+            "health": 100.0,
+            "ammo": 21.0,
+            "kills": 0.0,
+            "frame": "results/raw/gepa-gemma-sol-v2/episodes/0008-27042fa1beca-405/frames/00010.png"
+          },
+          {
+            "step": 12,
+            "action": "SHOOT",
+            "scores": [
+              0.07844637341513788,
+              0.002700973398063511,
+              0.9188526531867987
+            ],
+            "health": 100.0,
+            "ammo": 20.0,
+            "kills": 0.0,
+            "frame": "results/raw/gepa-gemma-sol-v2/episodes/0008-27042fa1beca-405/frames/00012.png"
+          },
+          {
+            "step": 14,
+            "action": "SHOOT",
+            "scores": [
+              0.1864052656058955,
+              0.12611512168549038,
+              0.6874796127086141
+            ],
+            "health": 100.0,
+            "ammo": 19.0,
+            "kills": 0.0,
+            "frame": "results/raw/gepa-gemma-sol-v2/episodes/0008-27042fa1beca-405/frames/00014.png"
+          },
+          {
+            "step": 16,
+            "action": "TURN_LEFT",
+            "scores": [
+              0.36806525622157305,
+              0.36806525622157305,
+              0.2638694875568538
+            ],
+            "health": 100.0,
+            "ammo": 18.0,
+            "kills": 0.0,
+            "frame": "results/raw/gepa-gemma-sol-v2/episodes/0008-27042fa1beca-405/frames/00016.png"
+          },
+          {
+            "step": 18,
+            "action": "SHOOT",
+            "scores": [
+              0.02402477580038886,
+              0.16756688830124655,
+              0.8084083358983646
+            ],
+            "health": 100.0,
+            "ammo": 17.0,
+            "kills": 0.0,
+            "frame": "results/raw/gepa-gemma-sol-v2/episodes/0008-27042fa1beca-405/frames/00018.png"
+          },
+          {
+            "step": 20,
+            "action": "SHOOT",
+            "scores": [
+              0.2751148943553367,
+              0.3058591979028575,
+              0.4190259077418058
+            ],
+            "health": 76.0,
+            "ammo": 16.0,
+            "kills": 0.0,
+            "frame": "results/raw/gepa-gemma-sol-v2/episodes/0008-27042fa1beca-405/frames/00020.png"
+          },
+          {
+            "step": 22,
+            "action": "SHOOT",
+            "scores": [
+              0.09237794418787289,
+              0.2629460328999695,
+              0.6446760229121576
+            ],
+            "health": 76.0,
+            "ammo": 15.0,
+            "kills": 0.0,
+            "frame": "results/raw/gepa-gemma-sol-v2/episodes/0008-27042fa1beca-405/frames/00022.png"
+          },
+          {
+            "step": 24,
+            "action": "TURN_RIGHT",
+            "scores": [
+              0.13355573732228193,
+              0.5134794609054473,
+              0.3529648017722707
+            ],
+            "health": 76.0,
+            "ammo": 14.0,
+            "kills": 0.0,
+            "frame": "results/raw/gepa-gemma-sol-v2/episodes/0008-27042fa1beca-405/frames/00024.png"
+          },
+          {
+            "step": 26,
+            "action": "TURN_RIGHT",
+            "scores": [
+              0.20277534694194896,
+              0.4423575364375142,
+              0.35486711662053677
+            ],
+            "health": 76.0,
+            "ammo": 13.0,
+            "kills": 0.0,
+            "frame": "results/raw/gepa-gemma-sol-v2/episodes/0008-27042fa1beca-405/frames/00026.png"
+          },
+          {
+            "step": 28,
+            "action": "SHOOT",
+            "scores": [
+              0.3237098651891625,
+              0.2852118143607124,
+              0.39107832045012514
+            ],
+            "health": 52.0,
+            "ammo": 12.0,
+            "kills": 0.0,
+            "frame": "results/raw/gepa-gemma-sol-v2/episodes/0008-27042fa1beca-405/frames/00028.png"
+          },
+          {
+            "step": 30,
+            "action": "TURN_LEFT",
+            "scores": [
+              0.6542769025896353,
+              0.05400008806489366,
+              0.29172300934547113
+            ],
+            "health": 52.0,
+            "ammo": 12.0,
+            "kills": 0.0,
+            "frame": "results/raw/gepa-gemma-sol-v2/episodes/0008-27042fa1beca-405/frames/00030.png"
+          },
+          {
+            "step": 32,
+            "action": "TURN_LEFT",
+            "scores": [
+              0.5105949184594031,
+              0.0681656598845001,
+              0.42123942165609685
+            ],
+            "health": 52.0,
+            "ammo": 12.0,
+            "kills": 0.0,
+            "frame": "results/raw/gepa-gemma-sol-v2/episodes/0008-27042fa1beca-405/frames/00032.png"
+          }
+        ]
+      }
+    ]
+  },
+  "components": [
+    "controller"
+  ],
+  "metadata": {
+    "metadata": {
+      "iteration_id": "6fc53a44",
+      "parent_iteration_id": "seed"
+    }
+  },
+  "objective": "Maximise complete live episode kills. Ammo efficiency is diagnostic only.",
+  "schema": "controller is JSON: prompt <=1600 chars, ticks in [2,4,8,16], crosshair bool, shoot_bias in [-1.5,1.5]. No code.",
+  "outcome_history": {
+    "evaluations": [
+      {
+        "controller": {
+          "crosshair": false,
+          "prompt": "Aim at approaching enemies and shoot to survive.",
+          "shoot_bias": 0.0,
+          "ticks": 8
+        },
+        "split": "validation",
+        "evaluations": 5,
+        "mean_kills": 2.0,
+        "std_kills": 2.449489742783178,
+        "per_seed": [
+          {
+            "seed": 450,
+            "kills": 2.0
+          },
+          {
+            "seed": 451,
+            "kills": 0.0
+          },
+          {
+            "seed": 452,
+            "kills": 2.0
+          },
+          {
+            "seed": 453,
+            "kills": 6.0
+          },
+          {
+            "seed": 454,
+            "kills": 0.0
+          }
+        ],
+        "caution": "Repeated seeds are repeated measurements, not independent episodes/maps."
+      },
+      {
+        "controller": {
+          "crosshair": false,
+          "prompt": "Aim at approaching enemies and shoot to survive.",
+          "shoot_bias": 0.0,
+          "ticks": 8
+        },
+        "split": "train",
+        "evaluations": 12,
+        "mean_kills": 1.4166666666666667,
+        "std_kills": 1.2401124093721456,
+        "per_seed": [
+          {
+            "seed": 403,
+            "kills": 1.0
+          },
+          {
+            "seed": 404,
+            "kills": 1.0
+          },
+          {
+            "seed": 405,
+            "kills": 0.0
+          },
+          {
+            "seed": 401,
+            "kills": 1.0
+          },
+          {
+            "seed": 402,
+            "kills": 2.0
+          },
+          {
+            "seed": 400,
+            "kills": 2.0
+          },
+          {
+            "seed": 403,
+            "kills": 1.0
+          },
+          {
+            "seed": 404,
+            "kills": 1.0
+          },
+          {
+            "seed": 400,
+            "kills": 5.0
+          },
+          {
+            "seed": 405,
+            "kills": 1.0
+          },
+          {
+            "seed": 403,
+            "kills": 1.0
+          },
+          {
+            "seed": 402,
+            "kills": 1.0
+          }
+        ],
+        "caution": "Repeated seeds are repeated measurements, not independent episodes/maps."
+      },
+      {
+        "controller": {
+          "crosshair": true,
+          "prompt": "Track the visible enemy. Turn toward it when it is clearly left or right of the screen centre; when it is near the centre, shoot repeatedly until it dies. Correct aim promptly and prioritise kills over saving ammunition.",
+          "shoot_bias": -0.2,
+          "ticks": 4
+        },
+        "split": "train",
+        "evaluations": 6,
+        "mean_kills": 1.8333333333333333,
+        "std_kills": 0.752772652709081,
+        "per_seed": [
+          {
+            "seed": 403,
+            "kills": 2.0
+          },
+          {
+            "seed": 404,
+            "kills": 2.0
+          },
+          {
+            "seed": 405,
+            "kills": 3.0
+          },
+          {
+            "seed": 401,
+            "kills": 1.0
+          },
+          {
+            "seed": 402,
+            "kills": 2.0
+          },
+          {
+            "seed": 405,
+            "kills": 1.0
+          }
+        ],
+        "caution": "Repeated seeds are repeated measurements, not independent episodes/maps."
+      },
+      {
+        "controller": {
+          "crosshair": true,
+          "prompt": "Track the visible enemy. Turn toward it when it is clearly left or right of the screen centre; when it is near the centre, shoot repeatedly until it dies. Correct aim promptly and prioritise kills over saving ammunition.",
+          "shoot_bias": -0.2,
+          "ticks": 4
+        },
+        "split": "validation",
+        "evaluations": 5,
+        "mean_kills": 1.2,
+        "std_kills": 1.0954451150103321,
+        "per_seed": [
+          {
+            "seed": 450,
+            "kills": 1.0
+          },
+          {
+            "seed": 451,
+            "kills": 1.0
+          },
+          {
+            "seed": 452,
+            "kills": 1.0
+          },
+          {
+            "seed": 453,
+            "kills": 0.0
+          },
+          {
+            "seed": 454,
+            "kills": 3.0
+          }
+        ],
+        "caution": "Repeated seeds are repeated measurements, not independent episodes/maps."
+      },
+      {
+        "controller": {
+          "crosshair": true,
+          "prompt": "Hunt visible enemies aggressively. Use the centre crosshair as an aiming reference: if an enemy is clearly left of it, TURN_LEFT; if clearly right, TURN_RIGHT. Make short corrections and reverse direction if the enemy crosses the centre. When an enemy is near the crosshair, SHOOT repeatedly while making any needed corrections. If no enemy is visible, turn to search. Prioritise kills over saving ammunition.",
+          "shoot_bias": 0.1,
+          "ticks": 4
+        },
+        "split": "train",
+        "evaluations": 3,
+        "mean_kills": 1.6666666666666667,
+        "std_kills": 0.5773502691896257,
+        "per_seed": [
+          {
+            "seed": 401,
+            "kills": 1.0
+          },
+          {
+            "seed": 402,
+            "kills": 2.0
+          },
+          {
+            "seed": 400,
+            "kills": 2.0
+          }
+        ],
+        "caution": "Repeated seeds are repeated measurements, not independent episodes/maps."
+      },
+      {
+        "controller": {
+          "crosshair": true,
+          "prompt": "Attack visible enemies aggressively, including tiny distant ones. If an enemy is on or near the centre crosshair, SHOOT repeatedly; do not turn away from a centred target. If it is clearly left, TURN_LEFT; if clearly right, TURN_RIGHT, until it approaches the crosshair. Keep shooting during small aiming corrections rather than waiting for perfect alignment. After a kill or when no enemy is visible, turn to search. Prioritise fast kills over ammunition conservation.",
+          "shoot_bias": 0.15,
+          "ticks": 4
+        },
+        "split": "train",
+        "evaluations": 3,
+        "mean_kills": 2.3333333333333335,
+        "std_kills": 1.5275252316519468,
+        "per_seed": [
+          {
+            "seed": 401,
+            "kills": 4.0
+          },
+          {
+            "seed": 402,
+            "kills": 1.0
+          },
+          {
+            "seed": 405,
+            "kills": 2.0
+          }
+        ],
+        "caution": "Repeated seeds are repeated measurements, not independent episodes/maps."
+      },
+      {
+        "controller": {
+          "crosshair": true,
+          "prompt": "Attack visible enemies aggressively, including tiny distant ones. If an enemy is on or near the centre crosshair, SHOOT repeatedly; do not turn away from a centred target. If it is clearly left, TURN_LEFT; if clearly right, TURN_RIGHT, until it approaches the crosshair. Keep shooting during small aiming corrections rather than waiting for perfect alignment. After a kill or when no enemy is visible, turn to search. Prioritise fast kills over ammunition conservation.",
+          "shoot_bias": 0.15,
+          "ticks": 4
+        },
+        "split": "validation",
+        "evaluations": 5,
+        "mean_kills": 1.8,
+        "std_kills": 0.8366600265340756,
+        "per_seed": [
+          {
+            "seed": 450,
+            "kills": 1.0
+          },
+          {
+            "seed": 451,
+            "kills": 2.0
+          },
+          {
+            "seed": 452,
+            "kills": 2.0
+          },
+          {
+            "seed": 453,
+            "kills": 3.0
+          },
+          {
+            "seed": 454,
+            "kills": 1.0
+          }
+        ],
+        "caution": "Repeated seeds are repeated measurements, not independent episodes/maps."
+      },
+      {
+        "controller": {
+          "crosshair": true,
+          "prompt": "Kill visible enemies aggressively. Use the centre crosshair to aim. Enemy left of the crosshair: TURN_LEFT. Enemy right of the crosshair: TURN_RIGHT. Enemy near the crosshair: SHOOT repeatedly, including at long range; keep firing through small aim errors and correct only clear offsets. If no enemy is visible, turn to search. Prioritise kills over ammunition conservation.",
+          "shoot_bias": 0.15,
+          "ticks": 4
+        },
+        "split": "train",
+        "evaluations": 3,
+        "mean_kills": 2.0,
+        "std_kills": 1.0,
+        "per_seed": [
+          {
+            "seed": 403,
+            "kills": 2.0
+          },
+          {
+            "seed": 404,
+            "kills": 3.0
+          },
+          {
+            "seed": 400,
+            "kills": 1.0
+          }
+        ],
+        "caution": "Repeated seeds are repeated measurements, not independent episodes/maps."
+      },
+      {
+        "controller": {
+          "crosshair": true,
+          "prompt": "Kill enemies aggressively. Use the crosshair as the screen centre. If a visible enemy is clearly left of it, TURN_LEFT; if clearly right, TURN_RIGHT. If the enemy is broadly aligned with the crosshair, SHOOT repeatedly, even when it is tiny or distant; do not wait for perfect centring. Correct obvious aim errors before continuing fire. If no enemy is visible, turn to search. Prioritise kills over ammunition conservation.",
+          "shoot_bias": -0.2,
+          "ticks": 4
+        },
+        "split": "train",
+        "evaluations": 3,
+        "mean_kills": 2.0,
+        "std_kills": 2.6457513110645907,
+        "per_seed": [
+          {
+            "seed": 405,
+            "kills": 0.0
+          },
+          {
+            "seed": 403,
+            "kills": 5.0
+          },
+          {
+            "seed": 402,
+            "kills": 1.0
+          }
+        ],
+        "caution": "Repeated seeds are repeated measurements, not independent episodes/maps."
+      },
+      {
+        "controller": {
+          "crosshair": true,
+          "prompt": "Kill enemies aggressively. Use the crosshair as the screen centre. If a visible enemy is clearly left of it, TURN_LEFT; if clearly right, TURN_RIGHT. If the enemy is broadly aligned with the crosshair, SHOOT repeatedly, even when it is tiny or distant; do not wait for perfect centring. Correct obvious aim errors before continuing fire. If no enemy is visible, turn to search. Prioritise kills over ammunition conservation.",
+          "shoot_bias": -0.2,
+          "ticks": 4
+        },
+        "split": "validation",
+        "evaluations": 5,
+        "mean_kills": 2.8,
+        "std_kills": 1.9235384061671346,
+        "per_seed": [
+          {
+            "seed": 450,
+            "kills": 3.0
+          },
+          {
+            "seed": 451,
+            "kills": 5.0
+          },
+          {
+            "seed": 452,
+            "kills": 2.0
+          },
+          {
+            "seed": 453,
+            "kills": 4.0
+          },
+          {
+            "seed": 454,
+            "kills": 0.0
+          }
+        ],
+        "caution": "Repeated seeds are repeated measurements, not independent episodes/maps."
+      }
+    ],
+    "selection_events": [
+      {
+        "event": "validation",
+        "candidate_idx": 0,
+        "candidate": {
+          "controller": "{\"prompt\": \"Aim at approaching enemies and shoot to survive.\", \"ticks\": 8, \"crosshair\": false, \"shoot_bias\": 0.0}"
+        },
+        "average_score": 2.0,
+        "provenance": "completed search result; no inferred rejection labels"
+      },
+      {
+        "event": "validation",
+        "candidate_idx": 1,
+        "candidate": {
+          "controller": "{\"prompt\":\"Track the visible enemy. Turn toward it when it is clearly left or right of the screen centre; when it is near the centre, shoot repeatedly until it dies. Correct aim promptly and prioritise kills over saving ammunition.\",\"ticks\":4,\"crosshair\":true,\"shoot_bias\":-0.2}"
+        },
+        "average_score": 1.2,
+        "provenance": "completed search result; no inferred rejection labels"
+      },
+      {
+        "event": "validation",
+        "candidate_idx": 2,
+        "candidate": {
+          "controller": "{\"prompt\":\"Attack visible enemies aggressively, including tiny distant ones. If an enemy is on or near the centre crosshair, SHOOT repeatedly; do not turn away from a centred target. If it is clearly left, TURN_LEFT; if clearly right, TURN_RIGHT, until it approaches the crosshair. Keep shooting during small aiming corrections rather than waiting for perfect alignment. After a kill or when no enemy is visible, turn to search. Prioritise fast kills over ammunition conservation.\",\"ticks\":4,\"crosshair\":true,\"shoot_bias\":0.15}"
+        },
+        "average_score": 1.8,
+        "provenance": "completed search result; no inferred rejection labels"
+      },
+      {
+        "event": "validation",
+        "candidate_idx": 3,
+        "candidate": {
+          "controller": "{\"prompt\":\"Kill enemies aggressively. Use the crosshair as the screen centre. If a visible enemy is clearly left of it, TURN_LEFT; if clearly right, TURN_RIGHT. If the enemy is broadly aligned with the crosshair, SHOOT repeatedly, even when it is tiny or distant; do not wait for perfect centring. Correct obvious aim errors before continuing fire. If no enemy is visible, turn to search. Prioritise kills over ammunition conservation.\",\"ticks\":4,\"crosshair\":true,\"shoot_bias\":-0.2}"
+        },
+        "average_score": 2.8,
+        "provenance": "completed search result; no inferred rejection labels"
+      }
+    ]
+  },
+  "diversity": {
+    "mode": "explore",
+    "required_ticks": 4,
+    "required_crosshair": false,
+    "instruction": "Test this under-explored timing/overlay combination. You choose the prompt and firing bias; honour the required fields."
+  }
+}

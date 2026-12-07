@@ -1,0 +1,66 @@
+[
+  {
+    "tick": 173,
+    "action": "WAIT",
+    "rounds": 0,
+    "hits": 0,
+    "damage": 0.0,
+    "damage_taken": 4.0
+  },
+  {
+    "tick": 185,
+    "action": "WAIT",
+    "rounds": 0,
+    "hits": 0,
+    "damage": 0.0,
+    "damage_taken": 4.0
+  },
+  {
+    "tick": 199,
+    "action": "WAIT",
+    "rounds": 0,
+    "hits": 0,
+    "damage": 0.0,
+    "damage_taken": 8.0
+  },
+  {
+    "tick": 209,
+    "action": "WAIT",
+    "rounds": 0,
+    "hits": 0,
+    "damage": 0.0,
+    "damage_taken": 36.0
+  },
+  {
+    "tick": 267,
+    "action": "WAIT",
+    "rounds": 0,
+    "hits": 0,
+    "damage": 0.0,
+    "damage_taken": 12.0
+  },
+  {
+    "tick": 293,
+    "action": "WAIT",
+    "rounds": 0,
+    "hits": 0,
+    "damage": 0.0,
+    "damage_taken": 12.0
+  },
+  {
+    "tick": 343,
+    "action": "WAIT",
+    "rounds": 0,
+    "hits": 0,
+    "damage": 0.0,
+    "damage_taken": 20.0
+  },
+  {
+    "tick": 345,
+    "action": "WAIT",
+    "rounds": 0,
+    "hits": 0,
+    "damage": 0.0,
+    "damage_taken": 32.0
+  }
+]

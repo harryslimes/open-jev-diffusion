@@ -1,0 +1,785 @@
+[
+  {
+    "episode": "results/raw/dream-direct-combat/episode-100",
+    "n": 107,
+    "nll": 1.0928931979636898,
+    "brier": 0.6629962635997381,
+    "accuracy": 0.4672897196261682,
+    "mean_confidence": 0.3692707835003647,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/dream-direct-combat/episode-102",
+    "n": 72,
+    "nll": 1.0861453831413075,
+    "brier": 0.6587432950265598,
+    "accuracy": 0.5138888888888888,
+    "mean_confidence": 0.3621677651486754,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/dream-direct-combat/episode-101",
+    "n": 72,
+    "nll": 1.0938584396478648,
+    "brier": 0.6640588685480995,
+    "accuracy": 0.5416666666666666,
+    "mean_confidence": 0.3645860755238829,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/confirmed-llada_v-hidden-head/frozen-200",
+    "n": 84,
+    "nll": 3.53022951491954,
+    "brier": 1.6735881134299626,
+    "accuracy": 0.03571428571428571,
+    "mean_confidence": 0.8774868573435514,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/confirmed-llada_v-hidden-head/evaluation-202",
+    "n": 73,
+    "nll": 7.83474969068437,
+    "brier": 0.8022990911652634,
+    "accuracy": 0.5753424657534246,
+    "mean_confidence": 0.967341738552881,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/confirmed-llada_v-hidden-head/frozen-201",
+    "n": 58,
+    "nll": 3.4330758465799716,
+    "brier": 1.6429142204665186,
+    "accuracy": 0.05172413793103448,
+    "mean_confidence": 0.8756099666107512,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/confirmed-llada_v-hidden-head/evaluation-201",
+    "n": 67,
+    "nll": 8.570583877504784,
+    "brier": 0.9120730261817521,
+    "accuracy": 0.5373134328358209,
+    "mean_confidence": 0.9765840159277366,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/confirmed-llada_v-hidden-head/frozen-202",
+    "n": 60,
+    "nll": 3.470557816208738,
+    "brier": 1.6496429259252674,
+    "accuracy": 0.05,
+    "mean_confidence": 0.8761213695123412,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/confirmed-llada_v-hidden-head/evaluation-200",
+    "n": 80,
+    "nll": 8.721008440125873,
+    "brier": 1.0205676251591753,
+    "accuracy": 0.45,
+    "mean_confidence": 0.9671092242898063,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/confirmed-dream_vla-hidden-head/frozen-200",
+    "n": 80,
+    "nll": 1.1037161089281866,
+    "brier": 0.670067788352326,
+    "accuracy": 0.5,
+    "mean_confidence": 0.36297082547370396,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/confirmed-dream_vla-hidden-head/evaluation-202",
+    "n": 92,
+    "nll": 9.338837210304643,
+    "brier": 1.2345379912276813,
+    "accuracy": 0.3695652173913043,
+    "mean_confidence": 0.9826853638436124,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/confirmed-dream_vla-hidden-head/frozen-201",
+    "n": 67,
+    "nll": 1.0989066534005312,
+    "brier": 0.6670799034525694,
+    "accuracy": 0.5223880597014925,
+    "mean_confidence": 0.36645509726863973,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/confirmed-dream_vla-hidden-head/evaluation-201",
+    "n": 139,
+    "nll": 13.019502551735647,
+    "brier": 1.3983466073288477,
+    "accuracy": 0.2949640287769784,
+    "mean_confidence": 0.9888056272172902,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/confirmed-dream_vla-hidden-head/frozen-202",
+    "n": 64,
+    "nll": 1.10114901131608,
+    "brier": 0.6684497745166487,
+    "accuracy": 0.515625,
+    "mean_confidence": 0.3665436735701721,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/confirmed-dream_vla-hidden-head/evaluation-200",
+    "n": 138,
+    "nll": 11.889379468551049,
+    "brier": 1.4013359132693852,
+    "accuracy": 0.2608695652173913,
+    "mean_confidence": 0.9703001285106072,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/gemma-direct-three-scenarios-sampling/defend_the_center-101",
+    "n": 36,
+    "nll": 2.046834216586778,
+    "brier": 1.1918825184360793,
+    "accuracy": 0.08333333333333333,
+    "mean_confidence": 0.6852443270051242,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/gemma-direct-three-scenarios-sampling/defend_the_center-102",
+    "n": 55,
+    "nll": 1.5563717498003535,
+    "brier": 0.9380486612762514,
+    "accuracy": 0.2727272727272727,
+    "mean_confidence": 0.6418900917120842,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/gemma-direct-three-scenarios-sampling/defend_the_center-100",
+    "n": 47,
+    "nll": 2.0846637813398337,
+    "brier": 1.138752797099115,
+    "accuracy": 0.1702127659574468,
+    "mean_confidence": 0.7135779828420239,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-diffusiongemma-budgets/native1-100",
+    "n": 47,
+    "nll": 2.3128651111534904,
+    "brier": 1.2287751727265805,
+    "accuracy": 0.1702127659574468,
+    "mean_confidence": 0.7315765493533504,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-diffusiongemma-budgets/native1-101",
+    "n": 43,
+    "nll": 1.8073187130536887,
+    "brier": 1.0424510568637895,
+    "accuracy": 0.20930232558139536,
+    "mean_confidence": 0.6464006762240926,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-diffusiongemma-budgets/native1-102",
+    "n": 55,
+    "nll": 1.8488055721511738,
+    "brier": 1.0700501097569715,
+    "accuracy": 0.16363636363636364,
+    "mean_confidence": 0.6655484132687435,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-dream_vla-ablations/chunk4-step1-100",
+    "n": 38,
+    "nll": 0.9397607636687951,
+    "brier": 0.5581548007640894,
+    "accuracy": 0.8947368421052632,
+    "mean_confidence": 0.3936988267253074,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-dream_vla-ablations/native-16ticks-100",
+    "n": 19,
+    "nll": 1.0717530571575509,
+    "brier": 0.6474172925416379,
+    "accuracy": 0.6842105263157895,
+    "mean_confidence": 0.36389072945833345,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-dream_vla-ablations/chunk4-step4-100",
+    "n": 38,
+    "nll": 0.9338177468845064,
+    "brier": 0.5545964547633344,
+    "accuracy": 0.9736842105263158,
+    "mean_confidence": 0.39471906149635494,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-dream_vla-ablations/generate-4steps-100",
+    "n": 107,
+    "nll": 1.0928931979636898,
+    "brier": 0.6629962635997381,
+    "accuracy": 0.4672897196261682,
+    "mean_confidence": 0.3692707835003647,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-dream_vla-ablations/native-state-101",
+    "n": 93,
+    "nll": 1.1423536034130815,
+    "brier": 0.6956902525938481,
+    "accuracy": 0.27956989247311825,
+    "mean_confidence": 0.36393787794260657,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-dream_vla-ablations/chunk16-step1-101",
+    "n": 26,
+    "nll": 1.0506125908796826,
+    "brier": 0.635982122324413,
+    "accuracy": 0.5769230769230769,
+    "mean_confidence": 0.3745406519799811,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-dream_vla-ablations/chunk8-step1-100",
+    "n": 22,
+    "nll": 1.0402140583862434,
+    "brier": 0.6279073401335953,
+    "accuracy": 0.8181818181818182,
+    "mean_confidence": 0.3578871597118122,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-dream_vla-ablations/chunk4-execute4-101",
+    "n": 18,
+    "nll": 1.0730077151955417,
+    "brier": 0.6476929723360249,
+    "accuracy": 0.4444444444444444,
+    "mean_confidence": 0.37758636228500964,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-dream_vla-ablations/generate-4steps-102",
+    "n": 72,
+    "nll": 1.0861453831413075,
+    "brier": 0.6587432950265598,
+    "accuracy": 0.5138888888888888,
+    "mean_confidence": 0.3621677651486754,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-dream_vla-ablations/generate-4steps-101",
+    "n": 72,
+    "nll": 1.0938584396478648,
+    "brier": 0.6640588685480995,
+    "accuracy": 0.5416666666666666,
+    "mean_confidence": 0.3645860755238829,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-dream_vla-ablations/chunk8-step1-102",
+    "n": 34,
+    "nll": 1.0186220644428472,
+    "brier": 0.6129657818300042,
+    "accuracy": 0.7058823529411765,
+    "mean_confidence": 0.36974266503714587,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-dream_vla-ablations/native-16ticks-101",
+    "n": 15,
+    "nll": 1.0746549298655295,
+    "brier": 0.6498791922115676,
+    "accuracy": 0.6,
+    "mean_confidence": 0.3654159075417907,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-dream_vla-ablations/native-16ticks-102",
+    "n": 19,
+    "nll": 1.072187519326378,
+    "brier": 0.6489862002974558,
+    "accuracy": 0.631578947368421,
+    "mean_confidence": 0.36375003860818994,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-dream_vla-ablations/chunk4-step1-101",
+    "n": 36,
+    "nll": 1.0092668497938508,
+    "brier": 0.606369884914422,
+    "accuracy": 0.5833333333333334,
+    "mean_confidence": 0.39668346305916025,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-dream_vla-ablations/chunk4-execute4-100",
+    "n": 19,
+    "nll": 1.061633511591574,
+    "brier": 0.6422779557139472,
+    "accuracy": 0.42105263157894735,
+    "mean_confidence": 0.3626855003039483,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-dream_vla-ablations/native-4ticks-101",
+    "n": 72,
+    "nll": 1.0938584396478648,
+    "brier": 0.6640588685480995,
+    "accuracy": 0.5416666666666666,
+    "mean_confidence": 0.3645860755238829,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-dream_vla-ablations/native-state-102",
+    "n": 75,
+    "nll": 1.1133667706381323,
+    "brier": 0.6777816466524347,
+    "accuracy": 0.32,
+    "mean_confidence": 0.3661070120179167,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-dream_vla-ablations/chunk16-step1-100",
+    "n": 23,
+    "nll": 1.124159417948915,
+    "brier": 0.6834338055487023,
+    "accuracy": 0.34782608695652173,
+    "mean_confidence": 0.3709900590844056,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-dream_vla-ablations/native-4ticks-102",
+    "n": 72,
+    "nll": 1.0861453831413075,
+    "brier": 0.6587432950265598,
+    "accuracy": 0.5138888888888888,
+    "mean_confidence": 0.3621677651486754,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-dream_vla-ablations/native-state-100",
+    "n": 76,
+    "nll": 1.1122164300645585,
+    "brier": 0.6775563535423823,
+    "accuracy": 0.3026315789473684,
+    "mean_confidence": 0.3641563531527686,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-dream_vla-ablations/chunk4-step4-102",
+    "n": 38,
+    "nll": 0.9745500544318723,
+    "brier": 0.583709122922493,
+    "accuracy": 0.7894736842105263,
+    "mean_confidence": 0.38906788475421106,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-dream_vla-ablations/native-4ticks-100",
+    "n": 107,
+    "nll": 1.0928931979636898,
+    "brier": 0.6629962635997381,
+    "accuracy": 0.4672897196261682,
+    "mean_confidence": 0.3692707835003647,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-dream_vla-ablations/chunk8-step1-101",
+    "n": 29,
+    "nll": 1.0647631241050126,
+    "brier": 0.64328437201125,
+    "accuracy": 0.7241379310344828,
+    "mean_confidence": 0.3668091877216984,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-dream_vla-ablations/chunk16-step1-102",
+    "n": 19,
+    "nll": 1.0828135239253165,
+    "brier": 0.6569728050810294,
+    "accuracy": 0.47368421052631576,
+    "mean_confidence": 0.3574729107919308,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-dream_vla-ablations/chunk4-execute4-102",
+    "n": 19,
+    "nll": 1.0276990426655288,
+    "brier": 0.6185384575718245,
+    "accuracy": 0.7894736842105263,
+    "mean_confidence": 0.3629835991446381,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-dream_vla-ablations/chunk4-step4-101",
+    "n": 36,
+    "nll": 0.9610721788545961,
+    "brier": 0.5738924610826823,
+    "accuracy": 0.8055555555555556,
+    "mean_confidence": 0.39137026306602374,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-dream_vla-ablations/chunk4-step1-102",
+    "n": 36,
+    "nll": 0.981279973226994,
+    "brier": 0.5877603916679068,
+    "accuracy": 0.8055555555555556,
+    "mean_confidence": 0.3899878068947398,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-llada_v-ablations/chunk4-step1-100",
+    "n": 56,
+    "nll": 1.5488285684040939,
+    "brier": 0.970287316092478,
+    "accuracy": 0.07142857142857142,
+    "mean_confidence": 0.5996595522904931,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-llada_v-ablations/native-16ticks-100",
+    "n": 18,
+    "nll": 3.2974722250163837,
+    "brier": 1.6077534905918032,
+    "accuracy": 0.05555555555555555,
+    "mean_confidence": 0.8573709664304845,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-llada_v-ablations/chunk4-step4-100",
+    "n": 56,
+    "nll": 1.724910337878964,
+    "brier": 1.1002886281841318,
+    "accuracy": 0.07142857142857142,
+    "mean_confidence": 0.6622504276486451,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-llada_v-ablations/generate-4steps-100",
+    "n": 69,
+    "nll": 3.4834643379660606,
+    "brier": 1.6579881419660334,
+    "accuracy": 0.043478260869565216,
+    "mean_confidence": 0.8754707940814647,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-llada_v-ablations/native-state-101",
+    "n": 56,
+    "nll": 4.242888160604986,
+    "brier": 1.7402418585176613,
+    "accuracy": 0.05357142857142857,
+    "mean_confidence": 0.9218412119330844,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-llada_v-ablations/chunk16-step1-101",
+    "n": 26,
+    "nll": 1.4862909321715567,
+    "brier": 0.9022131623637691,
+    "accuracy": 0.11538461538461539,
+    "mean_confidence": 0.523389160650138,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-llada_v-ablations/chunk8-step1-100",
+    "n": 21,
+    "nll": 1.6050386599145243,
+    "brier": 0.9868292011474363,
+    "accuracy": 0.047619047619047616,
+    "mean_confidence": 0.5461551266253675,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-llada_v-ablations/chunk4-execute4-101",
+    "n": 27,
+    "nll": 1.5042068949883078,
+    "brier": 0.8931771777784953,
+    "accuracy": 0.1111111111111111,
+    "mean_confidence": 0.4952126025553234,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-llada_v-ablations/generate-4steps-102",
+    "n": 74,
+    "nll": 3.4505347631198964,
+    "brier": 1.658417637817985,
+    "accuracy": 0.04054054054054054,
+    "mean_confidence": 0.8747106247931565,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-llada_v-ablations/generate-4steps-101",
+    "n": 56,
+    "nll": 3.421745632168708,
+    "brier": 1.6367485346072441,
+    "accuracy": 0.05357142857142857,
+    "mean_confidence": 0.8726467881249054,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-llada_v-ablations/chunk8-step1-102",
+    "n": 17,
+    "nll": 1.5003736410939135,
+    "brier": 0.9268033782198514,
+    "accuracy": 0.11764705882352941,
+    "mean_confidence": 0.5509847455504989,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-llada_v-ablations/native-16ticks-101",
+    "n": 14,
+    "nll": 3.1478584892405985,
+    "brier": 1.5534520030314678,
+    "accuracy": 0.07142857142857142,
+    "mean_confidence": 0.8407408027717617,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-llada_v-ablations/native-16ticks-102",
+    "n": 19,
+    "nll": 3.27513954821922,
+    "brier": 1.606904008573495,
+    "accuracy": 0.05263157894736842,
+    "mean_confidence": 0.8558140425425899,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-llada_v-ablations/chunk4-step1-101",
+    "n": 62,
+    "nll": 1.6644949276121648,
+    "brier": 1.010725208969613,
+    "accuracy": 0.08064516129032258,
+    "mean_confidence": 0.6002056225234164,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-llada_v-ablations/chunk4-execute4-100",
+    "n": 34,
+    "nll": 1.3587047393090423,
+    "brier": 0.8005827714212174,
+    "accuracy": 0.29411764705882354,
+    "mean_confidence": 0.49176252384784114,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-llada_v-ablations/native-4ticks-101",
+    "n": 56,
+    "nll": 3.421745632168708,
+    "brier": 1.6367485346072441,
+    "accuracy": 0.05357142857142857,
+    "mean_confidence": 0.8726467881249054,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-llada_v-ablations/native-state-102",
+    "n": 74,
+    "nll": 4.259021461937345,
+    "brier": 1.7592485824615223,
+    "accuracy": 0.04054054054054054,
+    "mean_confidence": 0.9211545055584383,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-llada_v-ablations/chunk16-step1-100",
+    "n": 21,
+    "nll": 1.5534270212670678,
+    "brier": 0.9475390310987435,
+    "accuracy": 0.047619047619047616,
+    "mean_confidence": 0.5200958954282556,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-llada_v-ablations/native-4ticks-102",
+    "n": 74,
+    "nll": 3.4505347631198964,
+    "brier": 1.658417637817985,
+    "accuracy": 0.04054054054054054,
+    "mean_confidence": 0.8747106247931565,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-llada_v-ablations/native-state-100",
+    "n": 69,
+    "nll": 4.317666372682002,
+    "brier": 1.769539527325858,
+    "accuracy": 0.043478260869565216,
+    "mean_confidence": 0.9283170513667585,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-llada_v-ablations/chunk4-step4-102",
+    "n": 37,
+    "nll": 1.6719284906565572,
+    "brier": 1.071930759915323,
+    "accuracy": 0.08108108108108109,
+    "mean_confidence": 0.6541073734682675,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-llada_v-ablations/native-4ticks-100",
+    "n": 69,
+    "nll": 3.4834643379660606,
+    "brier": 1.6579881419660334,
+    "accuracy": 0.043478260869565216,
+    "mean_confidence": 0.8754707940814647,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-llada_v-ablations/chunk8-step1-101",
+    "n": 26,
+    "nll": 1.5483487277400876,
+    "brier": 0.9416842861941179,
+    "accuracy": 0.11538461538461539,
+    "mean_confidence": 0.5547624999582094,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-llada_v-ablations/chunk16-step1-102",
+    "n": 17,
+    "nll": 1.49694623732803,
+    "brier": 0.9162886473782851,
+    "accuracy": 0.11764705882352941,
+    "mean_confidence": 0.5353037486086379,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-llada_v-ablations/chunk4-execute4-102",
+    "n": 28,
+    "nll": 1.4206782841148187,
+    "brier": 0.8696053962561706,
+    "accuracy": 0.07142857142857142,
+    "mean_confidence": 0.5136082429026725,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-llada_v-ablations/chunk4-step4-101",
+    "n": 53,
+    "nll": 1.7376301740517497,
+    "brier": 1.1124817882777467,
+    "accuracy": 0.05660377358490566,
+    "mean_confidence": 0.6620637942552349,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-llada_v-ablations/chunk4-step1-102",
+    "n": 64,
+    "nll": 1.7320666339568644,
+    "brier": 1.039466406442089,
+    "accuracy": 0.078125,
+    "mean_confidence": 0.6047330485621284,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-llada_v-head/evaluation-102",
+    "n": 72,
+    "nll": 1.1081160124848348,
+    "brier": 0.6721421470423352,
+    "accuracy": 0.4861111111111111,
+    "mean_confidence": 0.5662647914607815,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-llada_v-head/evaluation-100",
+    "n": 76,
+    "nll": 1.122979230017842,
+    "brier": 0.6800294711948633,
+    "accuracy": 0.39473684210526316,
+    "mean_confidence": 0.562596969485214,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-llada_v-head/evaluation-101",
+    "n": 72,
+    "nll": 1.0479025719480868,
+    "brier": 0.6443644500704093,
+    "accuracy": 0.4444444444444444,
+    "mean_confidence": 0.5465549555105771,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/llada-direct-three-scenarios/defend_the_center-101",
+    "n": 28,
+    "nll": 3.147210185602719,
+    "brier": 1.593588719350713,
+    "accuracy": 0.07142857142857142,
+    "mean_confidence": 0.8726692613044006,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/llada-direct-three-scenarios/defend_the_center-102",
+    "n": 37,
+    "nll": 3.2176727858236047,
+    "brier": 1.623979897462092,
+    "accuracy": 0.05405405405405406,
+    "mean_confidence": 0.8744059739991789,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/llada-direct-three-scenarios/defend_the_center-100",
+    "n": 35,
+    "nll": 3.2595342254351753,
+    "brier": 1.6309251743169852,
+    "accuracy": 0.05714285714285714,
+    "mean_confidence": 0.8795311685738632,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/openjev-combat/episode-100",
+    "n": 69,
+    "nll": 1.1341234963387983,
+    "brier": 0.7172806127811794,
+    "accuracy": 0.043478260869565216,
+    "mean_confidence": 0.4677228333793954,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/openjev-combat/episode-102",
+    "n": 74,
+    "nll": 1.1591918181819911,
+    "brier": 0.7327493218446045,
+    "accuracy": 0.04054054054054054,
+    "mean_confidence": 0.46876752472762556,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/openjev-combat/episode-101",
+    "n": 56,
+    "nll": 1.1510636048632712,
+    "brier": 0.7267576619193825,
+    "accuracy": 0.05357142857142857,
+    "mean_confidence": 0.4693892529598876,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-dream_vla-head/evaluation-102",
+    "n": 82,
+    "nll": 1.05033416701422,
+    "brier": 0.6315140745213088,
+    "accuracy": 0.47560975609756095,
+    "mean_confidence": 0.49344762131062686,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-dream_vla-head/evaluation-100",
+    "n": 113,
+    "nll": 1.0025142421782787,
+    "brier": 0.6047365116611773,
+    "accuracy": 0.5309734513274337,
+    "mean_confidence": 0.5085572012820727,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  },
+  {
+    "episode": "results/raw/evaluated-dream_vla-head/evaluation-101",
+    "n": 72,
+    "nll": 0.9801621757761936,
+    "brier": 0.588981450952357,
+    "accuracy": 0.5416666666666666,
+    "mean_confidence": 0.4980771589562226,
+    "target": "privileged_scripted_combat_oracle_not_game_success"
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "scenario": "defend_the_center",
+  "kind": "shoot",
+  "seed": 902,
+  "kills": 1.0,
+  "damage_dealt": 5.0,
+  "damage_taken": 128.0,
+  "rounds_fired": 25,
+  "hit_rounds": 1,
+  "missed_rounds": 24,
+  "unmatched_hits": 0,
+  "ammo_gained": 0,
+  "survival_seconds": 10.0,
+  "score": -2.6899999999999995,
+  "score_terms": {
+    "kills": 2.0,
+    "damage_dealt": 0.05,
+    "missed_rounds": -3.5999999999999996,
+    "rounds_fired": -0.5,
+    "damage_taken": -0.64,
+    "no_combat_contribution": 0.0
+  }
+}

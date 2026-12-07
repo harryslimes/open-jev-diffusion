@@ -1,0 +1,122 @@
+INFO 09-17 08:53:30 [api_utils.py:286] non-default args: {'dtype': 'bfloat16', 'max_model_len': 2048, 'enable_prefix_caching': False, 'gpu_memory_utilization': 0.85, 'max_num_seqs': 1, 'max_logprobs': -1, 'disable_log_stats': True, 'revision': '2ea837236295d617ac27f8c17d61228081932c40', 'tokenizer_revision': '2ea837236295d617ac27f8c17d61228081932c40', 'enforce_eager': True, 'limit_mm_per_prompt': {'image': 1, 'video': 0}, 'mm_processor_kwargs': {'max_soft_tokens': 280}, 'diffusion_config': {'canvas_length': 1, 'max_denoising_steps': 1}, 'worker_cls': 'policies.gemma_worker.DoomGPUWorker', 'generation_config': 'vllm', 'override_generation_config': {'stability_threshold': 2}, 'attention_backend': 'TRITON_ATTN', 'model': 'nvidia/diffusiongemma-26B-A4B-it-NVFP4'}
+INFO 09-17 08:53:30 [model.py:688] Resolved architecture: DiffusionGemmaForBlockDiffusion
+INFO 09-17 08:53:30 [model.py:2025] Using max model len 2048
+WARNING 09-17 08:53:30 [model.py:985] Model does not support mm_device_do_normalize, forcing mm_device_do_normalize = False.
+[transformers] `SiglipImageProcessorFast` is deprecated. The `Fast` suffix for image processors has been removed; use `SiglipImageProcessor` instead.
+INFO 09-17 08:53:35 [cache.py:337] Using fp8_e4m3 data type to store kv cache. It reduces the GPU memory footprint and boosts the performance. Meanwhile, it may cause accuracy drop without a proper scaling factor
+INFO 09-17 08:53:35 [scheduler.py:277] Chunked prefill is enabled with max_num_batched_tokens=2048.
+INFO 09-17 08:53:35 [config.py:320] DiffusionGemma: removing server-wide max_new_tokens cap from generation_config.json (use --override-generation-config to set a custom limit).
+Parse safetensors files:   0%|          | 0/2 [00:00<?, ?it/s]Parse safetensors files:  50%|█████     | 1/2 [00:01<00:01,  1.18s/it]Parse safetensors files: 100%|██████████| 2/2 [00:01<00:00,  1.56it/s]Parse safetensors files: 100%|██████████| 2/2 [00:01<00:00,  1.38it/s]
+WARNING 09-17 08:53:37 [vllm.py:1375] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none
+WARNING 09-17 08:53:37 [vllm.py:1410] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.
+INFO 09-17 08:53:37 [kernel.py:372] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native'])
+INFO 09-17 08:53:37 [vllm.py:1589] Cudagraph is disabled under eager mode
+INFO 09-17 08:53:37 [compilation.py:329] Enabled custom fusions: norm_quant, act_quant
+WARNING 09-17 08:53:41 [system_utils.py:157] We must use the `spawn` multiprocessing start method. Overriding VLLM_WORKER_MULTIPROC_METHOD to 'spawn'. See https://docs.vllm.ai/en/latest/usage/troubleshooting.html#python-multiprocessing for more information. Reasons: CUDA is initialized; WSL is detected and NVML is not compatible with fork
+(EngineCore pid=3747) INFO 09-17 08:53:47 [core.py:123] Initializing a V1 LLM engine (v0.28.1rc1.dev278+g73029d424) with config: model='nvidia/diffusiongemma-26B-A4B-it-NVFP4', speculative_config=None, tokenizer='nvidia/diffusiongemma-26B-A4B-it-NVFP4', skip_tokenizer_init=False, tokenizer_mode=auto, revision=2ea837236295d617ac27f8c17d61228081932c40, tokenizer_revision=2ea837236295d617ac27f8c17d61228081932c40, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=2048, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, decode_context_parallel_size=1, dcp_comm_backend=ag_rs, disable_custom_all_reduce=False, quantization=modelopt_fp4, quantization_config=None, enforce_eager=True, enable_return_routed_experts=False, kv_cache_dtype=fp8_e4m3, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None, per_request_spec_decode_metrics='none', kv_cache_metrics=False, kv_cache_metrics_sample=0.01, cudagraph_metrics=False, enable_layerwise_nvtx_tracing=False, enable_mfu_metrics=False, enable_mm_processor_stats=False, enable_logging_iteration_details=False, jit_monitor_mode='warn', jit_monitor_verbose=False), seed=0, served_model_name=nvidia/diffusiongemma-26B-A4B-it-NVFP4, enable_prefix_caching=False, enable_chunked_prefill=True, pooler_config=None, compilation_config={'mode': <CompilationMode.NONE: 0>, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['all'], 'ir_enable_torch_wrap': False, 'splitting_ops': [], 'compile_mm_encoder': False, 'cudagraph_mm_encoder': False, 'encoder_cudagraph_token_budgets': [], 'encoder_cudagraph_max_vision_items_per_batch': 0, 'encoder_cudagraph_max_frames_per_batch': None, 'compile_sizes': [], 'compile_ranges_endpoints': [2048], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': <CUDAGraphMode.NONE: 0>, 'cudagraph_num_of_warmups': 0, 'cudagraph_capture_sizes': [], 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {'fuse_norm_quant': True, 'fuse_act_quant': True, 'fuse_attn_quant': False, 'enable_sp': False, 'fuse_gemm_comms': False, 'fuse_allreduce_rms': False, 'enable_qk_norm_rope_fusion': False, 'fuse_rope_kvcache_cat_mla': False, 'fuse_act_padding': False, 'fuse_qk_norm_rope_kvcache': False}, 'max_cudagraph_capture_size': 0, 'dynamic_shapes_config': {'type': <DynamicShapesType.BACKED: 'backed'>, 'evaluate_guards': False, 'assume_32_bit_indexing': False}, 'local_cache_dir': None, 'fast_moe_cold_start': False, 'static_all_moe_layers': []}, kernel_config=KernelConfig(ir_op_priority=IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native']), enable_flashinfer_autotune=True, enable_cutedsl_warmup=True, enable_jit_warmup=True, enable_bf16x3_router_gemm=False, moe_backend='auto', linear_backend='auto')
+(EngineCore pid=3747) [transformers] `SiglipImageProcessorFast` is deprecated. The `Fast` suffix for image processors has been removed; use `SiglipImageProcessor` instead.
+(EngineCore pid=3747) INFO 09-17 08:53:50 [parallel_state.py:1798] world_size=1 rank=0 local_rank=0 distributed_init_method=file:///tmp/vllm_dist_f07c45478751488694f2f16a40558c4c backend=nccl
+(EngineCore pid=3747) INFO 09-17 08:53:50 [parallel_state.py:2142] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 0, EP rank 0, EPLB rank N/A
+(EngineCore pid=3747) INFO 09-17 08:53:50 [gpu_worker.py:433] Using V2 Model Runner
+(EngineCore pid=3747) INFO 09-17 08:53:51 [model_runner.py:383] Loading model from scratch...
+(EngineCore pid=3747) INFO 09-17 08:53:51 [cuda.py:432] Using AttentionBackendEnum.TRITON_ATTN backend.
+(EngineCore pid=3747) INFO 09-17 08:53:51 [deep_gemm.py:186] deep_gemm not found in site-packages, trying vendored vllm.third_party.deep_gemm
+(EngineCore pid=3747) INFO 09-17 08:53:51 [deep_gemm.py:213] DeepGEMM PDL enabled on vllm.third_party.deep_gemm.
+(EngineCore pid=3747) INFO 09-17 08:53:51 [deep_gemm.py:131] DeepGEMM E8M0 enabled on current platform.
+(EngineCore pid=3747) INFO 09-17 08:53:51 [nvfp4.py:304] Using 'FLASHINFER_CUTLASS' NvFp4 MoE backend out of potential backends: ['FLASHINFER_TRTLLM', 'FLASHINFER_CUTEDSL', 'FLASHINFER_CUTEDSL_BATCHED', 'FLASHINFER_CUTLASS', 'VLLM_CUTLASS', 'MARLIN', 'HUMMING', 'EMULATION'].
+(EngineCore pid=3747) INFO 09-17 08:53:51 [cuda.py:432] Using AttentionBackendEnum.TRITON_ATTN backend.
+(EngineCore pid=3747) INFO 09-17 08:53:52 [weight_utils.py:863] Filesystem type for checkpoints: 9P. Checkpoint size: 17.53 GiB. Available RAM: 10.53 GiB.
+(EngineCore pid=3747) INFO 09-17 08:53:52 [weight_utils.py:893] Auto-prefetch is disabled because the filesystem (9P) is not a recognized network FS (NFS/Lustre) and the checkpoint size (17.53 GiB) exceeds 90% of available RAM (10.53 GiB).
+(EngineCore pid=3747) Loading safetensors checkpoint shards:   0% Completed | 0/2 [00:00<?, ?it/s]
+(EngineCore pid=3747) Loading safetensors checkpoint shards:  50% Completed | 1/2 [01:08<01:08, 68.22s/it]
+(EngineCore pid=3747) Loading safetensors checkpoint shards: 100% Completed | 2/2 [02:11<00:00, 65.40s/it]
+(EngineCore pid=3747) Loading safetensors checkpoint shards: 100% Completed | 2/2 [02:11<00:00, 65.82s/it]
+(EngineCore pid=3747) 
+(EngineCore pid=3747) INFO 09-17 08:56:04 [default_loader.py:430] Loading weights took 132.33 seconds
+(EngineCore pid=3747) WARNING 09-17 08:56:04 [kv_cache.py:130] Checkpoint does not provide a q scaling factor. Setting it to k_scale. This only matters for FP8 Attention backends (flash-attn or flashinfer).
+(EngineCore pid=3747) WARNING 09-17 08:56:04 [kv_cache.py:147] Using KV cache scaling factor 1.0 for fp8_e4m3. If this is unintended, verify that k/v_scale scaling factors are properly set in the checkpoint.
+(EngineCore pid=3747) INFO 09-17 08:56:04 [nvfp4.py:613] Using MoEPrepareAndFinalizeNoDPEPModular
+(EngineCore pid=3747) INFO 09-17 08:56:05 [model_runner.py:408] Model loading took 18.19 GiB memory and 134.670103 seconds
+(EngineCore pid=3747) INFO 09-17 08:56:05 [topk_topp_sampler.py:62] Using FlashInfer for top-p & top-k sampling.
+(EngineCore pid=3747) INFO 09-17 08:56:05 [utils.py:306] Using LBNHC KV cache layout.
+(EngineCore pid=3747) INFO 09-17 08:56:19 [encoder_runner.py:131] Encoder cache will be initialized with a budget of 2048 tokens, and profiled with 1 image items of the maximum feature size.
+(EngineCore pid=3747) INFO 09-17 08:56:22 [gpu_worker.py:629] Available KV cache memory: 8.33 GiB
+(EngineCore pid=3747) INFO 09-17 08:56:22 [kv_cache_utils.py:2042] GPU KV cache size: 78,860 tokens, Maximum concurrency for 2,048 tokens per request: 38.51x
+(EngineCore pid=3747) INFO 09-17 08:56:22 [kernel_warmup.py:133] JIT kernel warmup starting.
+(EngineCore pid=3747) INFO 09-17 08:56:22 [kernel_warmup.py:143] JIT kernel warmup finished in 0.00s.
+(EngineCore pid=3747) INFO 09-17 08:56:22 [kernel_warmup.py:95] Warming up ll_bf16 router GEMM kernels for shapes: ((2816, 128),).
+(EngineCore pid=3747) INFO 09-17 08:56:23 [kernel_warmup.py:329] Using FlashInfer autotune cache file: /root/.cache/vllm/flashinfer_autotune_cache/0.6.18/120f/04a60f310eec7031d69d5d9a4ba950739aa07e78cc13921a8eae553bfbbeee6b/autotune_configs.json
+(EngineCore pid=3747) 2026-09-17 08:56:23,937 - INFO - autotuner.py:2789 - flashinfer.jit: [Autotuner]: Loaded 42 configs from /root/.cache/vllm/flashinfer_autotune_cache/0.6.18/120f/04a60f310eec7031d69d5d9a4ba950739aa07e78cc13921a8eae553bfbbeee6b/autotune_configs.json
+(EngineCore pid=3747) 2026-09-17 08:56:23,938 - INFO - autotuner.py:972 - flashinfer.jit: [Autotuner]: Autotuning process starts ...
+(EngineCore pid=3747) INFO 09-17 08:56:23 [kernel_warmup.py:286] Running FlashInfer autotune with 2048 tokens.
+(EngineCore pid=3747) 2026-09-17 08:56:24,389 - INFO - autotuner.py:1487 - flashinfer.jit: [Autotuner]: Config cache hit for trtllm::fused_moe::gemm1 (runner=MoERunner, source=config file)
+(EngineCore pid=3747) 2026-09-17 08:56:24,391 - INFO - autotuner.py:1487 - flashinfer.jit: [Autotuner]: Config cache hit for trtllm::fused_moe::gemm2 (runner=MoERunner, source=config file)
+(EngineCore pid=3747) 2026-09-17 08:56:25,084 - INFO - autotuner.py:995 - flashinfer.jit: [Autotuner]: Autotuning process ends
+(EngineCore pid=3747) 2026-09-17 08:56:25,088 - INFO - autotuner.py:2652 - flashinfer.jit: [Autotuner]: Saved 42 configs to /root/.cache/vllm/flashinfer_autotune_cache/0.6.18/120f/04a60f310eec7031d69d5d9a4ba950739aa07e78cc13921a8eae553bfbbeee6b/autotune_configs.json (0 new, 42 from previous config)
+(EngineCore pid=3747) INFO 09-17 08:56:25 [gpu_worker.py:864] Free memory on device (30.2/31.82 GiB) on startup. Desired GPU memory utilization is (0.85, 27.04 GiB). Actual usage is 18.46 GiB for consumed memory (weights + non-torch), 0.25 GiB for peak activation, and 0.0 GiB for CUDAGraph memory. Replace gpu_memory_utilization config with `--kv-cache-memory=8788717978` (8.19 GiB) to fit into requested memory, or `--kv-cache-memory=12180314112` (11.34 GiB) to fully utilize gpu memory. Current kv cache memory in use is 8.33 GiB.
+(EngineCore pid=3747) WARNING 09-17 08:56:25 [diffusion_gemma.py:1116] DiffusionGemma does not support repetition/frequency/presence penalties; ignoring them for this request.
+(EngineCore pid=3747) INFO 09-17 08:56:28 [jit_monitor.py:85] Kernel JIT monitor activated; monitored JIT compilations during inference will use mode=warn.
+(EngineCore pid=3747) INFO 09-17 08:56:28 [torch_utils.py:280] Reducing Torch threads from 8 to 1 for serving. Set OMP_NUM_THREADS in the external environment to override.
+(EngineCore pid=3747) INFO 09-17 08:56:28 [core.py:368] init engine (profile, create kv cache, warmup model) took 22.90 s
+(EngineCore pid=3747) Parse safetensors files:   0%|          | 0/2 [00:00<?, ?it/s]Parse safetensors files:  50%|█████     | 1/2 [00:01<00:01,  1.17s/it]Parse safetensors files: 100%|██████████| 2/2 [00:01<00:00,  1.68it/s]Parse safetensors files: 100%|██████████| 2/2 [00:01<00:00,  1.47it/s]
+(EngineCore pid=3747) WARNING 09-17 08:56:30 [vllm.py:1375] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none
+(EngineCore pid=3747) WARNING 09-17 08:56:30 [vllm.py:1410] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.
+(EngineCore pid=3747) INFO 09-17 08:56:30 [kernel.py:372] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native'])
+(EngineCore pid=3747) INFO 09-17 08:56:30 [vllm.py:1589] Cudagraph is disabled under eager mode
+(EngineCore pid=3747) INFO 09-17 08:56:30 [compilation.py:329] Enabled custom fusions: norm_quant, act_quant
+INFO 09-17 08:56:35 [hf.py:589] Detected the chat template content format to be 'openai'. You can set `--chat-template-content-format` to override this.
+INFO 09-17 08:57:00 [base.py:244] Multi-modal warmup completed in 25.217s
+INFO 09-17 08:57:00 [base.py:244] Readonly multi-modal warmup completed in 0.004s
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/eval/benchmark.py", line 63, in <module>
+    if __name__=='__main__': main()
+                             ^^^^^^
+  File "/workspace/eval/benchmark.py", line 49, in main
+    test(policy,'results/raw/oracle-combat/episode-100',args.output/'offline.json',
+  File "/workspace/eval/offline.py", line 23, in test
+    decision=policy.act(frame,state,row['history'])
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/policies/diffusiongemma.py", line 52, in act
+    result = self.llm.generate([dict(prompt=text,multi_modal_data={'image':Image.fromarray(observation)})],
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/vllm/entrypoints/llm.py", line 472, in generate
+    return self._run_completion(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/vllm/entrypoints/offline_utils.py", line 341, in _run_completion
+    self._add_completion_requests(
+  File "/usr/local/lib/python3.12/dist-packages/vllm/entrypoints/offline_utils.py", line 309, in _add_completion_requests
+    return self._render_and_add_requests(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/vllm/entrypoints/offline_utils.py", line 549, in _render_and_add_requests
+    raise e
+  File "/usr/local/lib/python3.12/dist-packages/vllm/entrypoints/offline_utils.py", line 536, in _render_and_add_requests
+    request_id = self._add_request(
+                 ^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/vllm/entrypoints/offline_utils.py", line 566, in _add_request
+    return self.llm_engine.add_request(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/llm_engine.py", line 252, in add_request
+    request = self.input_processor.process_inputs(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/input_processor.py", line 296, in process_inputs
+    self._validate_params(params, supported_tasks)
+  File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/input_processor.py", line 97, in _validate_params
+    params.verify(
+  File "/usr/local/lib/python3.12/dist-packages/vllm/sampling_params.py", line 807, in verify
+    self._validate_diffusion(model_config)
+  File "/usr/local/lib/python3.12/dist-packages/vllm/sampling_params.py", line 1042, in _validate_diffusion
+    raise VLLMValidationError(
+vllm.exceptions.VLLMValidationError: The temperature, min_p, seed, min_tokens, logit_bias, bad_words, and allowed_token_ids sampling parameters are not yet supported with diffusion models.
+INFO 09-17 08:57:00 [utils.py:620] [shutdown] Process manager: send sigterm to process EngineCore
+(EngineCore pid=3747) INFO 09-17 08:57:00 [core.py:1350] [shutdown] EngineCore: trigger received signal=SIGTERM
+(EngineCore pid=3747) INFO 09-17 08:57:00 [core.py:1501] [shutdown] EngineCore: start mode=abort timeout=0s
+(EngineCore pid=3747) INFO 09-17 08:57:00 [core.py:1532] [shutdown] EngineCore: request processing complete; starting resource teardown
+(EngineCore pid=3747) INFO 09-17 08:57:00 [core.py:1363] [shutdown] EngineCore: exiting busy loop
+WARNING 09-17 08:57:03 [core_client.py:728] [shutdown] MPClient: engine core exited unexpectedly; starting cleanup
+INFO 09-17 08:57:03 [core_client.py:689] [shutdown] MPClient: start timeout=default
+INFO 09-17 08:57:03 [core_client.py:691] [shutdown] MPClient: stopping engine manager
+INFO 09-17 08:57:03 [core_client.py:693] [shutdown] MPClient: engine manager stopped
+INFO 09-17 08:57:03 [core_client.py:694] [shutdown] MPClient: cleaning up background resources
+INFO 09-17 08:57:03 [core_client.py:696] [shutdown] MPClient: complete

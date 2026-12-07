@@ -1,0 +1,6 @@
+{
+  "name": "doom-gepa-codex-reflection",
+  "private": true,
+  "type": "module",
+  "dependencies": {"@openai/codex-sdk": "0.154.0"}
+}

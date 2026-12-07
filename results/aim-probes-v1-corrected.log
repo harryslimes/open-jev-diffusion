@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/eval/aim_probes.py", line 70, in <module>
+    p=argparse.ArgumentParser();p.add_argument('--output',type=Path,required=True);p.add_argument('--maps',type=Path,default=Path('configs/aim-probes'));a=p.parse_args();collect(a.output,a.maps)
+                                                                                                                                                                          ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/eval/aim_probes.py", line 47, in collect
+    raise RuntimeError('Probe target moved under fire')
+RuntimeError: Probe target moved under fire

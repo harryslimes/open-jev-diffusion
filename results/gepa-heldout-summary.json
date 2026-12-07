@@ -1,0 +1,58 @@
+{
+  "baseline": {
+    "n": 10,
+    "kills": [
+      2.0,
+      5.0,
+      2.0,
+      3.0,
+      2.0,
+      1.0,
+      1.0,
+      4.0,
+      2.0,
+      0.0
+    ],
+    "mean_kills": 2.2,
+    "std_kills": 1.4757295747452437,
+    "survival_seconds_mean": 11.16,
+    "ammo_used_mean": 22.3,
+    "episode_median_latency_ms_mean": 199.8166949503684
+  },
+  "winner": {
+    "n": 10,
+    "kills": [
+      3.0,
+      5.0,
+      2.0,
+      1.0,
+      1.0,
+      4.0,
+      2.0,
+      2.0,
+      2.0,
+      1.0
+    ],
+    "mean_kills": 2.3,
+    "std_kills": 1.3374935098492586,
+    "survival_seconds_mean": 10.834285714285713,
+    "ammo_used_mean": 21.3,
+    "episode_median_latency_ms_mean": 199.35788765023972
+  },
+  "paired": {
+    "mean_kills_difference": 0.1,
+    "bootstrap95": [
+      -0.8,
+      1.0
+    ],
+    "wins": 4,
+    "ties": 3,
+    "losses": 3
+  },
+  "winner_config": {
+    "prompt": "Kill enemies aggressively. Use the crosshair as the screen centre. If a visible enemy is clearly left of it, TURN_LEFT; if clearly right, TURN_RIGHT. If the enemy is broadly aligned with the crosshair, SHOOT repeatedly, even when it is tiny or distant; do not wait for perfect centring. Correct obvious aim errors before continuing fire. If no enemy is visible, turn to search. Prioritise kills over ammunition conservation.",
+    "ticks": 4,
+    "crosshair": true,
+    "shoot_bias": -0.2
+  }
+}

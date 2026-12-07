@@ -1,0 +1,17 @@
+{
+ "corpus":"results/target-presence-v1",
+ "development_frames":{"split":"development","limit":100,"configs":[
+  {"name":"zoom-baseline","kind":"precision","zoom":true,"image_tokens":560},
+  {"name":"full-frame","kind":"precision","image_tokens":560},
+  {"name":"explicit-negatives-zoom","kind":"verified","zoom":true,"image_tokens":560},
+  {"name":"presence-full","kind":"presence","image_tokens":560}
+ ]},
+ "development_live":{"type":"aim_live","seeds":[3401],"timeout":1050,"capture":true,"configs":[
+  {"name":"explicit-negatives","kind":"verified","zoom":true,"aim_turn":6,"fine_turn":2,"pulse":true,"maps":"configs/ring-aim-validation"},
+  {"name":"presence-gated","presence_gate":true,"aim_turn":6,"fine_turn":2,"pulse":true,"maps":"configs/ring-aim-validation"}
+ ]},
+ "validation_live":{"type":"aim_live","seeds":[3500,3501],"timeout":1050,"capture":true,"configs":[
+  {"name":"zoom-baseline","kind":"precision","zoom":true,"aim_turn":6,"fine_turn":2,"pulse":true,"maps":"configs/ring-presence-validation"},
+  {"name":"presence-gated","presence_gate":true,"aim_turn":6,"fine_turn":2,"pulse":true,"maps":"configs/ring-presence-validation"}
+ ]}
+}

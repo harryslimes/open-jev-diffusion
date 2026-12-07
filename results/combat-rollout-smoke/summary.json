@@ -1,0 +1,82 @@
+{
+  "seed": 904,
+  "noise_seed": 11,
+  "scenario": "basic",
+  "controller": {
+    "prompt": "Kill enemies and survive. Aim before firing; avoid wasting shots on empty space. Use small turns to aim and large turns to search.",
+    "ticks": 8,
+    "crosshair": false,
+    "shoot_bias": 0.0
+  },
+  "visual": "normal",
+  "scripted": "shoot",
+  "metrics": {
+    "kills": 0.0,
+    "damage_dealt": 0.0,
+    "damage_taken": 0.0,
+    "rounds_fired": 50,
+    "hit_rounds": 0,
+    "missed_rounds": 50,
+    "unmatched_hits": 0,
+    "ammo_gained": 0,
+    "ambiguous_pickup_ticks": 0,
+    "survival_seconds": 30.0,
+    "score": -11.5,
+    "score_terms": {
+      "kills": 0.0,
+      "damage_dealt": 0.0,
+      "missed_rounds": -7.5,
+      "rounds_fired": -1.0,
+      "damage_taken": -0.0,
+      "no_combat_contribution": -3.0
+    }
+  },
+  "complete": true,
+  "decisions": 132,
+  "executions": 132,
+  "ticks": 8,
+  "policy": "shoot",
+  "mode": "direct",
+  "observation": "pixels",
+  "chunk": 1,
+  "execute": 1,
+  "requested_denoising_steps": 1,
+  "model": {},
+  "reward": -1300.0,
+  "action_durations": {
+    "WAIT": 4,
+    "TURN_LEFT_SMALL": 4,
+    "TURN_LEFT_LARGE": 4,
+    "TURN_RIGHT_SMALL": 4,
+    "TURN_RIGHT_LARGE": 4,
+    "SHOOT": 8
+  },
+  "final_state": {
+    "health": 100.0,
+    "armor": 0.0,
+    "selected_weapon_ammo": 0.0,
+    "selected_weapon": 2.0,
+    "killcount": 0.0,
+    "deathcount": 0.0,
+    "hitcount": 0.0,
+    "damagecount": 0.0,
+    "damage_taken": 0.0,
+    "position_x": -384.0,
+    "position_y": 32.0,
+    "angle": 0.0
+  },
+  "game_ticks": 1064,
+  "elapsed_seconds": 6.100920848999522,
+  "effective_wall_policy_hz": 21.636078104774366,
+  "latency_ms": {
+    "50": 0.003937999281333759,
+    "90": 0.004766997881233692,
+    "95": 0.005258999772195236
+  },
+  "peak_device_used_bytes": null,
+  "peak_process_tree_rss_bytes": 727052288,
+  "concurrency": 1,
+  "video_timebase": "simulation_time, variable action durations",
+  "physics_timing": "one engine tick per accounting step; game pauses for inference",
+  "score_version": "combat-v3"
+}

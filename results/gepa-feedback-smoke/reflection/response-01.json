@@ -1,0 +1,3 @@
+{
+  "controller": "{\"prompt\":\"Hunt and kill visible enemies quickly. Treat the middle of the screen as the aiming point even though no crosshair is shown. If an enemy is clearly left of the middle, TURN_LEFT; if clearly right, TURN_RIGHT. When it is broadly aligned with the middle, SHOOT repeatedly, including when tiny or distant; do not wait for perfect centring. Use brief turns to correct obvious offsets, then resume firing. If no enemy is visible, turn to search. Prioritise kills over saving ammunition.\",\"ticks\":4,\"crosshair\":false,\"shoot_bias\":-0.2}"
+}

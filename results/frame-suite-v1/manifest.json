@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "vizdoom": "1.3.0",
+  "examples": 64,
+  "rejected": [],
+  "labels": "single first-shot hit probe + visible target side",
+  "limitations": [
+    "Stationary single-enemy basic scenario; not occlusion, corpses, motion or general gameplay.",
+    "absent means not visible; search direction is intentionally not uniquely labelled.",
+    "First-shot probe validates the current frame, not a moving/continuous-fire policy."
+  ]
+}

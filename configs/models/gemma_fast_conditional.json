@@ -1,0 +1,20 @@
+{
+  "name": "gemma-encoder-graph-conditional-presence-v1",
+  "omp_threads": 1,
+  "vision_attention": "default",
+  "encoder_graph": true,
+  "conditional_presence": true,
+  "max_aim_only": 3,
+  "llm": {
+    "enforce_eager": false,
+    "compilation_config": {
+      "mode": 0,
+      "cudagraph_mode": "FULL",
+      "cudagraph_capture_sizes": [32, 657, 699],
+      "custom_ops": ["all"]
+    }
+  },
+  "scope": "Frozen serial presence/precision prompts, 560 image tokens, 32-position canvas. Revalidate changes.",
+  "guards": "Verify acquisition and every proposed shot. Invalidate after fire/absence. At most three aim-only turns between checks.",
+  "reference": "results/raw/gemma-encoder-conditional-v1"
+}

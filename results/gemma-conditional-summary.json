@@ -1,0 +1,1133 @@
+{
+  "episodes": [
+    {
+      "controller": "always_verify",
+      "seed": 3601,
+      "metrics": {
+        "kills": 19.0,
+        "damage_dealt": 195.0,
+        "damage_taken": 60.0,
+        "rounds_fired": 21,
+        "hit_rounds": 19,
+        "missed_rounds": 2,
+        "unmatched_hits": 0,
+        "ammo_gained": 0,
+        "ambiguous_pickup_ticks": 0,
+        "survival_seconds": 30.0,
+        "score": 37.17,
+        "score_terms": {
+          "kills": 38.0,
+          "damage_dealt": 0.19,
+          "missed_rounds": -0.3,
+          "rounds_fired": -0.42,
+          "damage_taken": -0.3,
+          "no_combat_contribution": 0.0
+        }
+      },
+      "decisions": 153,
+      "model_calls": 285,
+      "latency": {
+        "n": 153,
+        "mean_ms": 412.1395821894825,
+        "median_ms": 442.35721100267256,
+        "p95_ms": 446.8588140007341
+      },
+      "by_calls": {
+        "1": {
+          "n": 21,
+          "mean_ms": 219.81750071427086,
+          "median_ms": 219.64916899742093,
+          "p95_ms": 221.75814900401747
+        },
+        "2": {
+          "n": 132,
+          "mean_ms": 442.7362769696298,
+          "median_ms": 442.92586500159814,
+          "p95_ms": 447.1550254515023
+        }
+      },
+      "by_action": {
+        "aim": {
+          "n": 102,
+          "mean_ms": 442.25897394083887,
+          "median_ms": 442.6376724986767,
+          "p95_ms": 446.2810112967418
+        },
+        "search": {
+          "n": 29,
+          "mean_ms": 281.3150886898351,
+          "median_ms": 220.83164299692726,
+          "p95_ms": 444.8202442014008
+        },
+        "fire": {
+          "n": 22,
+          "mean_ms": 444.9455982281837,
+          "median_ms": 443.8110075025179,
+          "p95_ms": 455.24060815114353
+        }
+      },
+      "unverified_firing_decisions": 0,
+      "reused_confirmations": 0,
+      "shot_vetoes": 0,
+      "peak_device_bytes": 25185726464,
+      "source": "results/raw/gemma-encoder-conditional-v1/always_verify/defend_the_center-3601",
+      "mm_cache": "not reset explicitly",
+      "same_control_trace_as_always_verify": true
+    },
+    {
+      "controller": "always_verify",
+      "seed": 3700,
+      "metrics": {
+        "kills": 3.0,
+        "damage_dealt": 35.0,
+        "damage_taken": 116.0,
+        "rounds_fired": 7,
+        "hit_rounds": 3,
+        "missed_rounds": 4,
+        "unmatched_hits": 0,
+        "ammo_gained": 0,
+        "ambiguous_pickup_ticks": 0,
+        "survival_seconds": 8.571428571428571,
+        "score": 4.71,
+        "score_terms": {
+          "kills": 6.0,
+          "damage_dealt": 0.03,
+          "missed_rounds": -0.6,
+          "rounds_fired": -0.14,
+          "damage_taken": -0.58,
+          "no_combat_contribution": 0.0
+        }
+      },
+      "decisions": 35,
+      "model_calls": 67,
+      "latency": {
+        "n": 35,
+        "mean_ms": 423.12051382842975,
+        "median_ms": 442.60963399574393,
+        "p95_ms": 450.70290050425683
+      },
+      "by_calls": {
+        "1": {
+          "n": 3,
+          "mean_ms": 224.3332376650263,
+          "median_ms": 220.1943029940594,
+          "p95_ms": 232.65936510142637
+        },
+        "2": {
+          "n": 32,
+          "mean_ms": 441.7568209687488,
+          "median_ms": 442.6562094995461,
+          "p95_ms": 450.91951175454597
+        }
+      },
+      "by_action": {
+        "aim": {
+          "n": 22,
+          "mean_ms": 443.94868681874044,
+          "median_ms": 442.7379385015229,
+          "p95_ms": 451.64154925550974
+        },
+        "search": {
+          "n": 5,
+          "mean_ms": 312.38323699944885,
+          "median_ms": 234.04437200224493,
+          "p95_ms": 446.23652860318543
+        },
+        "fire": {
+          "n": 8,
+          "mean_ms": 435.0538361231884,
+          "median_ms": 440.57644049826195,
+          "p95_ms": 444.4369224995171
+        }
+      },
+      "unverified_firing_decisions": 0,
+      "reused_confirmations": 0,
+      "shot_vetoes": 0,
+      "peak_device_bytes": 25186250752,
+      "source": "results/raw/gemma-encoder-conditional-v1/always_verify/defend_the_center-3700",
+      "mm_cache": "not reset explicitly",
+      "same_control_trace_as_always_verify": true
+    },
+    {
+      "controller": "always_verify",
+      "seed": 3701,
+      "metrics": {
+        "kills": 5.0,
+        "damage_dealt": 55.0,
+        "damage_taken": 108.0,
+        "rounds_fired": 7,
+        "hit_rounds": 5,
+        "missed_rounds": 2,
+        "unmatched_hits": 0,
+        "ammo_gained": 0,
+        "ambiguous_pickup_ticks": 0,
+        "survival_seconds": 8.228571428571428,
+        "score": 9.07,
+        "score_terms": {
+          "kills": 10.0,
+          "damage_dealt": 0.05,
+          "missed_rounds": -0.3,
+          "rounds_fired": -0.14,
+          "damage_taken": -0.54,
+          "no_combat_contribution": 0.0
+        }
+      },
+      "decisions": 35,
+      "model_calls": 66,
+      "latency": {
+        "n": 35,
+        "mean_ms": 413.30521868491945,
+        "median_ms": 442.13695699727396,
+        "p95_ms": 451.2836043977586
+      },
+      "by_calls": {
+        "1": {
+          "n": 4,
+          "mean_ms": 223.03224425013468,
+          "median_ms": 221.6285569993488,
+          "p95_ms": 230.30644850296085
+        },
+        "2": {
+          "n": 31,
+          "mean_ms": 437.8565702248917,
+          "median_ms": 442.40621899371035,
+          "p95_ms": 451.87413999883574
+        }
+      },
+      "by_action": {
+        "aim": {
+          "n": 22,
+          "mean_ms": 439.80954331775797,
+          "median_ms": 444.3271204982011,
+          "p95_ms": 453.2028451012593
+        },
+        "search": {
+          "n": 5,
+          "mean_ms": 266.4733487996273,
+          "median_ms": 222.3508140014019,
+          "p95_ms": 398.53229039872525
+        },
+        "fire": {
+          "n": 8,
+          "mean_ms": 432.18824462292105,
+          "median_ms": 441.127135498391,
+          "p95_ms": 443.196245900981
+        }
+      },
+      "unverified_firing_decisions": 0,
+      "reused_confirmations": 0,
+      "shot_vetoes": 0,
+      "peak_device_bytes": 25185202176,
+      "source": "results/raw/gemma-encoder-conditional-v1/always_verify/defend_the_center-3701",
+      "mm_cache": "not reset explicitly",
+      "same_control_trace_as_always_verify": true
+    },
+    {
+      "controller": "conditional",
+      "seed": 3601,
+      "metrics": {
+        "kills": 19.0,
+        "damage_dealt": 195.0,
+        "damage_taken": 60.0,
+        "rounds_fired": 21,
+        "hit_rounds": 19,
+        "missed_rounds": 2,
+        "unmatched_hits": 0,
+        "ammo_gained": 0,
+        "ambiguous_pickup_ticks": 0,
+        "survival_seconds": 30.0,
+        "score": 37.17,
+        "score_terms": {
+          "kills": 38.0,
+          "damage_dealt": 0.19,
+          "missed_rounds": -0.3,
+          "rounds_fired": -0.42,
+          "damage_taken": -0.3,
+          "no_combat_contribution": 0.0
+        }
+      },
+      "decisions": 153,
+      "model_calls": 215,
+      "latency": {
+        "n": 153,
+        "mean_ms": 310.29246055545417,
+        "median_ms": 225.31842599710217,
+        "p95_ms": 446.03780639590696
+      },
+      "by_calls": {
+        "1": {
+          "n": 91,
+          "mean_ms": 219.61912514274405,
+          "median_ms": 222.9169380007079,
+          "p95_ms": 226.4204429993697
+        },
+        "2": {
+          "n": 62,
+          "mean_ms": 443.3775173708836,
+          "median_ms": 442.7310690007289,
+          "p95_ms": 449.88413239843794
+        }
+      },
+      "by_action": {
+        "aim": {
+          "n": 102,
+          "mean_ms": 289.68438801951146,
+          "median_ms": 224.79436150024412,
+          "p95_ms": 443.99877044525056
+        },
+        "search": {
+          "n": 29,
+          "mean_ms": 281.2845656198674,
+          "median_ms": 220.9437249985058,
+          "p95_ms": 444.1614931973163
+        },
+        "fire": {
+          "n": 22,
+          "mean_ms": 444.0766583644621,
+          "median_ms": 442.5216025010741,
+          "p95_ms": 455.2794251474552
+        }
+      },
+      "unverified_firing_decisions": 0,
+      "reused_confirmations": 70,
+      "shot_vetoes": 0,
+      "peak_device_bytes": 25096466432,
+      "source": "results/raw/gemma-conditional-clean-v1/defend_the_center-3601",
+      "mm_cache": "reset before episode",
+      "same_control_trace_as_always_verify": true
+    },
+    {
+      "controller": "conditional",
+      "seed": 3700,
+      "metrics": {
+        "kills": 3.0,
+        "damage_dealt": 35.0,
+        "damage_taken": 116.0,
+        "rounds_fired": 7,
+        "hit_rounds": 3,
+        "missed_rounds": 4,
+        "unmatched_hits": 0,
+        "ammo_gained": 0,
+        "ambiguous_pickup_ticks": 0,
+        "survival_seconds": 8.571428571428571,
+        "score": 4.71,
+        "score_terms": {
+          "kills": 6.0,
+          "damage_dealt": 0.03,
+          "missed_rounds": -0.6,
+          "rounds_fired": -0.14,
+          "damage_taken": -0.58,
+          "no_combat_contribution": 0.0
+        }
+      },
+      "decisions": 35,
+      "model_calls": 52,
+      "latency": {
+        "n": 35,
+        "mean_ms": 328.04267005745453,
+        "median_ms": 223.5672960014199,
+        "p95_ms": 446.68721050038585
+      },
+      "by_calls": {
+        "1": {
+          "n": 18,
+          "mean_ms": 219.86660866686077,
+          "median_ms": 219.93276849752874,
+          "p95_ms": 223.33757585220155
+        },
+        "2": {
+          "n": 17,
+          "mean_ms": 442.58202917690676,
+          "median_ms": 435.7458829981624,
+          "p95_ms": 461.20623099996004
+        }
+      },
+      "by_action": {
+        "aim": {
+          "n": 22,
+          "mean_ms": 288.7188800906932,
+          "median_ms": 221.85498049657326,
+          "p95_ms": 444.3926640000427
+        },
+        "search": {
+          "n": 5,
+          "mean_ms": 306.3759424025193,
+          "median_ms": 222.25448000244796,
+          "p95_ms": 440.16332040482666
+        },
+        "fire": {
+          "n": 8,
+          "mean_ms": 449.72479725038284,
+          "median_ms": 441.9607750023715,
+          "p95_ms": 492.87783175204817
+        }
+      },
+      "unverified_firing_decisions": 0,
+      "reused_confirmations": 15,
+      "shot_vetoes": 0,
+      "peak_device_bytes": 25092272128,
+      "source": "results/raw/gemma-conditional-clean-v1/defend_the_center-3700",
+      "mm_cache": "reset before episode",
+      "same_control_trace_as_always_verify": true
+    },
+    {
+      "controller": "conditional",
+      "seed": 3701,
+      "metrics": {
+        "kills": 5.0,
+        "damage_dealt": 55.0,
+        "damage_taken": 108.0,
+        "rounds_fired": 7,
+        "hit_rounds": 5,
+        "missed_rounds": 2,
+        "unmatched_hits": 0,
+        "ammo_gained": 0,
+        "ambiguous_pickup_ticks": 0,
+        "survival_seconds": 8.228571428571428,
+        "score": 9.07,
+        "score_terms": {
+          "kills": 10.0,
+          "damage_dealt": 0.05,
+          "missed_rounds": -0.3,
+          "rounds_fired": -0.14,
+          "damage_taken": -0.54,
+          "no_combat_contribution": 0.0
+        }
+      },
+      "decisions": 35,
+      "model_calls": 51,
+      "latency": {
+        "n": 35,
+        "mean_ms": 317.1615555720304,
+        "median_ms": 220.83428400219418,
+        "p95_ms": 439.24536129998154
+      },
+      "by_calls": {
+        "1": {
+          "n": 19,
+          "mean_ms": 218.30539605281572,
+          "median_ms": 218.89478199591395,
+          "p95_ms": 220.86130910247448
+        },
+        "2": {
+          "n": 16,
+          "mean_ms": 434.5532450010978,
+          "median_ms": 432.94289400364505,
+          "p95_ms": 448.5723709985905
+        }
+      },
+      "by_action": {
+        "aim": {
+          "n": 22,
+          "mean_ms": 296.5696227739417,
+          "median_ms": 220.23966149936314,
+          "p95_ms": 433.67445429757936
+        },
+        "search": {
+          "n": 5,
+          "mean_ms": 216.20989039802225,
+          "median_ms": 215.84777999669313,
+          "p95_ms": 219.31663239811314
+        },
+        "fire": {
+          "n": 8,
+          "mean_ms": 436.88416150052944,
+          "median_ms": 433.4570889986935,
+          "p95_ms": 449.0608574014914
+        }
+      },
+      "unverified_firing_decisions": 0,
+      "reused_confirmations": 15,
+      "shot_vetoes": 0,
+      "peak_device_bytes": 25093976064,
+      "source": "results/raw/gemma-conditional-clean-v1/defend_the_center-3701",
+      "mm_cache": "reset before episode",
+      "same_control_trace_as_always_verify": true
+    }
+  ],
+  "aggregate": {
+    "always_verify": {
+      "kills": {
+        "mean": 9.0,
+        "sample_sd": 8.717797887081348
+      },
+      "missed_rounds": {
+        "mean": 2.6666666666666665,
+        "sample_sd": 1.1547005383792515
+      },
+      "survival_seconds": {
+        "mean": 15.6,
+        "sample_sd": 12.471944024694068
+      }
+    },
+    "conditional": {
+      "kills": {
+        "mean": 9.0,
+        "sample_sd": 8.717797887081348
+      },
+      "missed_rounds": {
+        "mean": 2.6666666666666665,
+        "sample_sd": 1.1547005383792515
+      },
+      "survival_seconds": {
+        "mean": 15.6,
+        "sample_sd": 12.471944024694068
+      }
+    }
+  },
+  "ring": {
+    "always_verify": [
+      {
+        "seed": 3401,
+        "controller": "always_verify",
+        "kills": 6,
+        "targets_completed": 6,
+        "targets_required": 6,
+        "rounds": 6,
+        "hits": 6,
+        "misses": 0,
+        "decisions": 57,
+        "game_seconds": 9.4,
+        "wall_seconds": 22.461187341003097,
+        "rotation_degrees": 1073.7377929672898,
+        "turn_reversals": 0,
+        "targets": [
+          {
+            "wave": 1,
+            "spawn_tick": 0,
+            "first_visible_tick": 20,
+            "spawn_state": {
+              "angle": 0.0,
+              "position_x": 0.0,
+              "position_y": 0.0,
+              "health": 100.0,
+              "killcount": 0.0,
+              "hitcount": 0.0,
+              "selected_weapon_ammo": 1000000.0,
+              "wave": 1.0,
+              "relative": 170.0,
+              "complete": 0.0,
+              "target_x": -441.1640625,
+              "target_y": 77.6015625
+            },
+            "rounds_start": 0,
+            "hits_start": 0,
+            "rotation_start": 0.0,
+            "visible_at_spawn": false,
+            "end_tick": 49,
+            "killed": true,
+            "search_ticks": 20,
+            "aim_ticks": 29,
+            "rounds": 1,
+            "hits": 1,
+            "rotation_degrees": 189.953613241658,
+            "decisions": 12,
+            "missed_rounds": 0
+          },
+          {
+            "wave": 2,
+            "spawn_tick": 49,
+            "first_visible_tick": 72,
+            "spawn_state": {
+              "angle": 170.046386758342,
+              "position_x": 0.0,
+              "position_y": 0.0,
+              "health": 100.0,
+              "killcount": 1.0,
+              "hitcount": 1.0,
+              "selected_weapon_ammo": 999999.0,
+              "wave": 2.0,
+              "relative": -75.0,
+              "complete": 0.0,
+              "target_x": -39.115234375,
+              "target_y": 446.2568359375
+            },
+            "rounds_start": 1,
+            "hits_start": 1,
+            "rotation_start": 189.953613241658,
+            "visible_at_spawn": false,
+            "end_tick": 89,
+            "killed": true,
+            "search_ticks": 23,
+            "aim_ticks": 17,
+            "rounds": 1,
+            "hits": 1,
+            "rotation_degrees": 71.9824218917596,
+            "decisions": 5,
+            "missed_rounds": 0
+          },
+          {
+            "wave": 3,
+            "spawn_tick": 89,
+            "first_visible_tick": 140,
+            "spawn_state": {
+              "angle": 98.0639648665823,
+              "position_x": 0.0,
+              "position_y": 0.0,
+              "health": 100.0,
+              "killcount": 2.0,
+              "hitcount": 2.0,
+              "selected_weapon_ammo": 999998.0,
+              "wave": 3.0,
+              "relative": 75.0,
+              "complete": 0.0,
+              "target_x": -444.7119140625,
+              "target_y": 53.8125
+            },
+            "rounds_start": 2,
+            "hits_start": 2,
+            "rotation_start": 261.9360351334176,
+            "visible_at_spawn": false,
+            "end_tick": 161,
+            "killed": true,
+            "search_ticks": 51,
+            "aim_ticks": 21,
+            "rounds": 1,
+            "hits": 1,
+            "rotation_degrees": 283.93066404478793,
+            "decisions": 13,
+            "missed_rounds": 0
+          },
+          {
+            "wave": 4,
+            "spawn_tick": 161,
+            "first_visible_tick": 197,
+            "spawn_state": {
+              "angle": 174.13330082179357,
+              "position_x": 0.0,
+              "position_y": 0.0,
+              "health": 100.0,
+              "killcount": 3.0,
+              "hitcount": 3.0,
+              "selected_weapon_ammo": 999997.0,
+              "wave": 4.0,
+              "relative": -170.0,
+              "complete": 0.0,
+              "target_x": 446.810546875,
+              "target_y": 32.265625
+            },
+            "rounds_start": 3,
+            "hits_start": 3,
+            "rotation_start": 545.8666991782055,
+            "visible_at_spawn": false,
+            "end_tick": 233,
+            "killed": true,
+            "search_ticks": 36,
+            "aim_ticks": 36,
+            "rounds": 1,
+            "hits": 1,
+            "rotation_degrees": 167.958984414106,
+            "decisions": 13,
+            "missed_rounds": 0
+          },
+          {
+            "wave": 5,
+            "spawn_tick": 233,
+            "first_visible_tick": 262,
+            "spawn_state": {
+              "angle": 6.17431640768757,
+              "position_x": 0.0,
+              "position_y": 0.0,
+              "health": 100.0,
+              "killcount": 4.0,
+              "hitcount": 4.0,
+              "selected_weapon_ammo": 999996.0,
+              "wave": 5.0,
+              "relative": -120.0,
+              "complete": 0.0,
+              "target_x": -180.9130859375,
+              "target_y": -409.705078125
+            },
+            "rounds_start": 4,
+            "hits_start": 4,
+            "rotation_start": 713.8256835923115,
+            "visible_at_spawn": false,
+            "end_tick": 273,
+            "killed": true,
+            "search_ticks": 29,
+            "aim_ticks": 11,
+            "rounds": 1,
+            "hits": 1,
+            "rotation_degrees": 119.97070306911348,
+            "decisions": 5,
+            "missed_rounds": 0
+          },
+          {
+            "wave": 6,
+            "spawn_tick": 273,
+            "first_visible_tick": 318,
+            "spawn_state": {
+              "angle": 246.20361333857375,
+              "position_x": 0.0,
+              "position_y": 0.0,
+              "health": 100.0,
+              "killcount": 5.0,
+              "hitcount": 5.0,
+              "selected_weapon_ammo": 999995.0,
+              "wave": 6.0,
+              "relative": 120.0,
+              "complete": 0.0,
+              "target_x": 445.3408203125,
+              "target_y": 48.3505859375
+            },
+            "rounds_start": 5,
+            "hits_start": 5,
+            "rotation_start": 833.796386661425,
+            "visible_at_spawn": false,
+            "end_tick": 329,
+            "killed": true,
+            "search_ticks": 45,
+            "aim_ticks": 11,
+            "rounds": 1,
+            "hits": 1,
+            "rotation_degrees": 239.9414063058648,
+            "decisions": 9,
+            "missed_rounds": 0
+          }
+        ],
+        "latency_ms": {
+          "50": 411.3331339976867,
+          "90": 449.8859597966657,
+          "95": 453.27666539815255
+        },
+        "model": {
+          "model": "nvidia/diffusiongemma-26B-A4B-it-NVFP4",
+          "revision": "2ea837236295d617ac27f8c17d61228081932c40",
+          "precision": "NVFP4",
+          "enforce_eager": false,
+          "compilation_config": {
+            "mode": 0,
+            "cudagraph_mode": "FULL",
+            "cudagraph_capture_sizes": [
+              32,
+              657,
+              699
+            ],
+            "custom_ops": [
+              "all"
+            ]
+          },
+          "answer_parser": "leading",
+          "moe_backend_requested": "flashinfer_cutlass",
+          "deterministic_moe_finalize": true,
+          "kv_cache_dtype": "fp8_e4m3",
+          "kv_scale_source": "checkpoint auto fallback scale 1.0",
+          "kv_cache_memory_bytes": 1073741824,
+          "memory_policy": "explicit_KV_quota_overrides_utilization",
+          "attention_backend": "TRITON_ATTN",
+          "image_max_soft_tokens": 560,
+          "readout": "converged_canvas_option_logprobs",
+          "total_parameters_nominal": 26000000000,
+          "active_parameters_nominal": 4000000000,
+          "canvas_length": 32,
+          "forced_step_budget": true,
+          "worker_budget": {
+            "max_denoising_steps": 1,
+            "stability_threshold": 3,
+            "history_shape": [
+              1,
+              3,
+              32
+            ]
+          },
+          "requested_generation_stability_threshold": 2,
+          "max_num_seqs": 1,
+          "noise_control": {
+            "seed": 11,
+            "tokens": [
+              141209,
+              36543,
+              21584,
+              203867,
+              97617,
+              102327,
+              83213,
+              57676,
+              161441,
+              49735,
+              62290,
+              20248,
+              105069,
+              169564,
+              25264,
+              40701,
+              146848,
+              167725,
+              111852,
+              256637,
+              193412,
+              72226,
+              139404,
+              65409,
+              190282,
+              212005,
+              161269,
+              83175,
+              204244,
+              85073,
+              42075,
+              106904
+            ],
+            "mode": "fixed_seeded_canvas_one_step_v1"
+          },
+          "controller": "frame-v1-precision",
+          "history_used": false,
+          "state_used": false,
+          "absent_action": "WAIT",
+          "zoom": true,
+          "presence_gate": "full_frame_binary_v1",
+          "max_model_calls_per_decision": 2,
+          "privileged_inputs": false,
+          "encoder_graph": true,
+          "engine_experiment": "results/raw/gemma-encoder-conditional-v1"
+        },
+        "peak_device_bytes": 25185726464,
+        "privileged_controller": false,
+        "physics": "paused during inference",
+        "video": "every executed engine tick, 35 fps simulation time",
+        "timeout_ticks": 1050,
+        "complete": true,
+        "settings": {
+          "maps": "configs/ring-aim-validation",
+          "aim_turn": 6,
+          "fine_turn": 2,
+          "pulse": true
+        },
+        "false_target_decisions": 0,
+        "absent_observations": 29,
+        "model_calls": 86,
+        "checks": "hidden spawn; exactly one live target; stationary target; fixed player; no damage; unambiguous shot accounting"
+      }
+    ],
+    "conditional": [
+      {
+        "seed": 3401,
+        "controller": "conditional",
+        "kills": 6,
+        "targets_completed": 6,
+        "targets_required": 6,
+        "rounds": 6,
+        "hits": 6,
+        "misses": 0,
+        "decisions": 57,
+        "game_seconds": 9.4,
+        "wall_seconds": 19.210937289004505,
+        "rotation_degrees": 1073.7377929672898,
+        "turn_reversals": 0,
+        "targets": [
+          {
+            "wave": 1,
+            "spawn_tick": 0,
+            "first_visible_tick": 20,
+            "spawn_state": {
+              "angle": 0.0,
+              "position_x": 0.0,
+              "position_y": 0.0,
+              "health": 100.0,
+              "killcount": 0.0,
+              "hitcount": 0.0,
+              "selected_weapon_ammo": 1000000.0,
+              "wave": 1.0,
+              "relative": 170.0,
+              "complete": 0.0,
+              "target_x": -441.1640625,
+              "target_y": 77.6015625
+            },
+            "rounds_start": 0,
+            "hits_start": 0,
+            "rotation_start": 0.0,
+            "visible_at_spawn": false,
+            "end_tick": 49,
+            "killed": true,
+            "search_ticks": 20,
+            "aim_ticks": 29,
+            "rounds": 1,
+            "hits": 1,
+            "rotation_degrees": 189.953613241658,
+            "decisions": 12,
+            "missed_rounds": 0
+          },
+          {
+            "wave": 2,
+            "spawn_tick": 49,
+            "first_visible_tick": 72,
+            "spawn_state": {
+              "angle": 170.046386758342,
+              "position_x": 0.0,
+              "position_y": 0.0,
+              "health": 100.0,
+              "killcount": 1.0,
+              "hitcount": 1.0,
+              "selected_weapon_ammo": 999999.0,
+              "wave": 2.0,
+              "relative": -75.0,
+              "complete": 0.0,
+              "target_x": -39.115234375,
+              "target_y": 446.2568359375
+            },
+            "rounds_start": 1,
+            "hits_start": 1,
+            "rotation_start": 189.953613241658,
+            "visible_at_spawn": false,
+            "end_tick": 89,
+            "killed": true,
+            "search_ticks": 23,
+            "aim_ticks": 17,
+            "rounds": 1,
+            "hits": 1,
+            "rotation_degrees": 71.9824218917596,
+            "decisions": 5,
+            "missed_rounds": 0
+          },
+          {
+            "wave": 3,
+            "spawn_tick": 89,
+            "first_visible_tick": 140,
+            "spawn_state": {
+              "angle": 98.0639648665823,
+              "position_x": 0.0,
+              "position_y": 0.0,
+              "health": 100.0,
+              "killcount": 2.0,
+              "hitcount": 2.0,
+              "selected_weapon_ammo": 999998.0,
+              "wave": 3.0,
+              "relative": 75.0,
+              "complete": 0.0,
+              "target_x": -444.7119140625,
+              "target_y": 53.8125
+            },
+            "rounds_start": 2,
+            "hits_start": 2,
+            "rotation_start": 261.9360351334176,
+            "visible_at_spawn": false,
+            "end_tick": 161,
+            "killed": true,
+            "search_ticks": 51,
+            "aim_ticks": 21,
+            "rounds": 1,
+            "hits": 1,
+            "rotation_degrees": 283.93066404478793,
+            "decisions": 13,
+            "missed_rounds": 0
+          },
+          {
+            "wave": 4,
+            "spawn_tick": 161,
+            "first_visible_tick": 197,
+            "spawn_state": {
+              "angle": 174.13330082179357,
+              "position_x": 0.0,
+              "position_y": 0.0,
+              "health": 100.0,
+              "killcount": 3.0,
+              "hitcount": 3.0,
+              "selected_weapon_ammo": 999997.0,
+              "wave": 4.0,
+              "relative": -170.0,
+              "complete": 0.0,
+              "target_x": 446.810546875,
+              "target_y": 32.265625
+            },
+            "rounds_start": 3,
+            "hits_start": 3,
+            "rotation_start": 545.8666991782055,
+            "visible_at_spawn": false,
+            "end_tick": 233,
+            "killed": true,
+            "search_ticks": 36,
+            "aim_ticks": 36,
+            "rounds": 1,
+            "hits": 1,
+            "rotation_degrees": 167.958984414106,
+            "decisions": 13,
+            "missed_rounds": 0
+          },
+          {
+            "wave": 5,
+            "spawn_tick": 233,
+            "first_visible_tick": 262,
+            "spawn_state": {
+              "angle": 6.17431640768757,
+              "position_x": 0.0,
+              "position_y": 0.0,
+              "health": 100.0,
+              "killcount": 4.0,
+              "hitcount": 4.0,
+              "selected_weapon_ammo": 999996.0,
+              "wave": 5.0,
+              "relative": -120.0,
+              "complete": 0.0,
+              "target_x": -180.9130859375,
+              "target_y": -409.705078125
+            },
+            "rounds_start": 4,
+            "hits_start": 4,
+            "rotation_start": 713.8256835923115,
+            "visible_at_spawn": false,
+            "end_tick": 273,
+            "killed": true,
+            "search_ticks": 29,
+            "aim_ticks": 11,
+            "rounds": 1,
+            "hits": 1,
+            "rotation_degrees": 119.97070306911348,
+            "decisions": 5,
+            "missed_rounds": 0
+          },
+          {
+            "wave": 6,
+            "spawn_tick": 273,
+            "first_visible_tick": 318,
+            "spawn_state": {
+              "angle": 246.20361333857375,
+              "position_x": 0.0,
+              "position_y": 0.0,
+              "health": 100.0,
+              "killcount": 5.0,
+              "hitcount": 5.0,
+              "selected_weapon_ammo": 999995.0,
+              "wave": 6.0,
+              "relative": 120.0,
+              "complete": 0.0,
+              "target_x": 445.3408203125,
+              "target_y": 48.3505859375
+            },
+            "rounds_start": 5,
+            "hits_start": 5,
+            "rotation_start": 833.796386661425,
+            "visible_at_spawn": false,
+            "end_tick": 329,
+            "killed": true,
+            "search_ticks": 45,
+            "aim_ticks": 11,
+            "rounds": 1,
+            "hits": 1,
+            "rotation_degrees": 239.9414063058648,
+            "decisions": 9,
+            "missed_rounds": 0
+          }
+        ],
+        "latency_ms": {
+          "50": 209.06084799935343,
+          "90": 416.27515479631256,
+          "95": 416.7341555963503
+        },
+        "model": {
+          "model": "nvidia/diffusiongemma-26B-A4B-it-NVFP4",
+          "revision": "2ea837236295d617ac27f8c17d61228081932c40",
+          "precision": "NVFP4",
+          "enforce_eager": false,
+          "compilation_config": {
+            "mode": 0,
+            "cudagraph_mode": "FULL",
+            "cudagraph_capture_sizes": [
+              32,
+              657,
+              699
+            ],
+            "custom_ops": [
+              "all"
+            ]
+          },
+          "answer_parser": "leading",
+          "moe_backend_requested": "flashinfer_cutlass",
+          "deterministic_moe_finalize": true,
+          "kv_cache_dtype": "fp8_e4m3",
+          "kv_scale_source": "checkpoint auto fallback scale 1.0",
+          "kv_cache_memory_bytes": 1073741824,
+          "memory_policy": "explicit_KV_quota_overrides_utilization",
+          "attention_backend": "TRITON_ATTN",
+          "image_max_soft_tokens": 560,
+          "readout": "converged_canvas_option_logprobs",
+          "total_parameters_nominal": 26000000000,
+          "active_parameters_nominal": 4000000000,
+          "canvas_length": 32,
+          "forced_step_budget": true,
+          "worker_budget": {
+            "max_denoising_steps": 1,
+            "stability_threshold": 3,
+            "history_shape": [
+              1,
+              3,
+              32
+            ]
+          },
+          "requested_generation_stability_threshold": 2,
+          "max_num_seqs": 1,
+          "noise_control": {
+            "seed": 11,
+            "tokens": [
+              141209,
+              36543,
+              21584,
+              203867,
+              97617,
+              102327,
+              83213,
+              57676,
+              161441,
+              49735,
+              62290,
+              20248,
+              105069,
+              169564,
+              25264,
+              40701,
+              146848,
+              167725,
+              111852,
+              256637,
+              193412,
+              72226,
+              139404,
+              65409,
+              190282,
+              212005,
+              161269,
+              83175,
+              204244,
+              85073,
+              42075,
+              106904
+            ],
+            "mode": "fixed_seeded_canvas_one_step_v1"
+          },
+          "controller": "frame-v1-precision",
+          "history_used": false,
+          "state_used": false,
+          "absent_action": "WAIT",
+          "zoom": true,
+          "presence_gate": "full_frame_binary_v1",
+          "max_model_calls_per_decision": 2,
+          "privileged_inputs": false,
+          "presence_schedule": "acquisition, before every shot, after shot, and every 3 aiming turns",
+          "max_aim_only": 3,
+          "encoder_graph": true,
+          "engine_experiment": "results/raw/gemma-encoder-conditional-v1"
+        },
+        "peak_device_bytes": 25185398784,
+        "privileged_controller": false,
+        "physics": "paused during inference",
+        "video": "every executed engine tick, 35 fps simulation time",
+        "timeout_ticks": 1050,
+        "complete": true,
+        "settings": {
+          "maps": "configs/ring-aim-validation",
+          "aim_turn": 6,
+          "fine_turn": 2,
+          "pulse": true
+        },
+        "false_target_decisions": 0,
+        "absent_observations": 29,
+        "model_calls": 75,
+        "checks": "hidden spawn; exactly one live target; stationary target; fixed player; no damage; unambiguous shot accounting"
+      }
+    ]
+  },
+  "engine_selection": {
+    "encoder_graph": true,
+    "reason": "Must capture, repeat, match all labels, and improve both stage medians by >2%"
+  },
+  "caveat": "Three paired seeds on one combat scenario; descriptive pilot, not a generalisation claim. Physics paused during inference."
+}

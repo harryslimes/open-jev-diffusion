@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/eval/ring_benchmark.py", line 92, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/eval/ring_benchmark.py", line 87, in main
+    results.append(run(a.output,seed,kind,policy,a.timeout))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/eval/ring_benchmark.py", line 18, in run
+    env=RingEnv(Path('configs/ring')/str(seed)/'arena.wad',folder,seed,timeout)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/doom/ring.py", line 18, in __init__
+    self.initial=self.state();self.check()
+                              ^^^^^^^^^^^^
+  File "/workspace/doom/ring.py", line 42, in check
+    if abs(math.hypot(s['target_x'],s['target_y'])-320)>.1:raise RuntimeError('Bad spawn radius')
+                                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Bad spawn radius

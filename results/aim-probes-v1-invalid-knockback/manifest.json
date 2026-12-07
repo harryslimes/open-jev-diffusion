@@ -1,0 +1,22 @@
+{
+  "frames": 52,
+  "seconds": 62.58552865499951,
+  "shots_per_mode": 12,
+  "offsets": [
+    -10,
+    -6,
+    -4,
+    -3,
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    10
+  ],
+  "split": "development radii 256/320; heldout 384/448",
+  "note": "High-health stationary targets for repeated independent shot measurements; no training on heldout."
+}

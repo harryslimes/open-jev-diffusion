@@ -1,0 +1,26 @@
+#include "zcommon.acs"
+global int 1:wave;
+global int 2:relative;
+global int 3:complete;
+global int 4:targetx;
+global int 5:targety;
+int bearings[6] = {120,-170,-75,-120,170,75};
+script 1 ENTER {
+    Thing_ChangeTID(0, 1);
+    ClearInventory(); GiveInventory("Pistol",1); SetWeapon("Pistol");
+    SetAmmoCapacity("Clip",1000000); GiveInventory("Clip",1000000);
+    wave=0; complete=0;
+    for(int i=0;i<6;i++) {
+        int angle=GetActorAngle(1) + bearings[i]*65536/360;
+        targetx=FixedMul(cos(angle),448.0);
+        targety=FixedMul(sin(angle),448.0);
+        relative=bearings[i]*65536;
+        if(!Spawn("RingTarget",targetx,targety,0.0,100,((angle>>8)+128)&255)) {
+            complete=-1.0; terminate;
+        }
+        wave=(i+1)*65536;
+        while(GetActorProperty(100,APROP_Health)>0) { Delay(1); }
+        Thing_Remove(100);
+    }
+    complete=1.0;
+}

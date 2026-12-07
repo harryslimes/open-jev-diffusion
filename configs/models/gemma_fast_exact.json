@@ -1,0 +1,16 @@
+{
+  "name": "gemma-presence-exact-cuda-graphs-v1",
+  "omp_threads": 1,
+  "vision_attention": "default",
+  "llm": {
+    "enforce_eager": false,
+    "compilation_config": {
+      "mode": 0,
+      "cudagraph_mode": "FULL",
+      "cudagraph_capture_sizes": [32, 657, 699],
+      "custom_ops": ["all"]
+    }
+  },
+  "scope": "Frozen presence/precision prompts, 560 image tokens, 32-position canvas, serial requests. Revalidate if shapes or prompts change.",
+  "reference": "results/raw/gemma-speed-vision-v1/default"
+}

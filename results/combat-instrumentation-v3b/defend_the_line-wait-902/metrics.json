@@ -1,0 +1,23 @@
+{
+  "scenario": "defend_the_line",
+  "kind": "wait",
+  "seed": 902,
+  "kills": 2.0,
+  "damage_dealt": 0.0,
+  "damage_taken": 102.0,
+  "rounds_fired": 0,
+  "hit_rounds": 0,
+  "missed_rounds": 0,
+  "unmatched_hits": 0,
+  "ammo_gained": 121,
+  "survival_seconds": 8.057142857142857,
+  "score": 0.49,
+  "score_terms": {
+    "kills": 4.0,
+    "damage_dealt": 0.0,
+    "missed_rounds": -0.0,
+    "rounds_fired": -0.0,
+    "damage_taken": -0.51,
+    "no_combat_contribution": -3.0
+  }
+}

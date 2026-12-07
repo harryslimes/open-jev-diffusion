@@ -1,0 +1,19 @@
+{
+  "name": "gemma-text-joint-guarded-v2",
+  "seeds": [
+    3601,
+    3700,
+    3701
+  ],
+  "scenario": "defend_the_center",
+  "decision_period_ticks": 4,
+  "shot_cooldown_ticks": 24,
+  "memory_ttl_ticks": 70,
+  "max_visible_objects": 6,
+  "max_observation_age_ms": 750,
+  "noise_seed": 11,
+  "readout": "three batched first-slot legal-option distributions",
+  "privileged_inputs": true,
+  "prompt": "Control Doom in real time. Survive, kill enemies, conserve ammo. This is an engine-derived situation report, not an image. Negative bearing means LEFT, positive means RIGHT. Choose bounded controls for the next four game ticks. Turn toward the visible enemy nearest the crosshair, using a small turn near alignment and a large turn to search when no enemy is visible. Movement can happen while turning or firing: strafe to avoid enemies and damage; do not stand still indefinitely. Shoot only when a CURRENTLY VISIBLE enemy overlaps the horizontal crosshair and ammo is available. A remembered enemy is NOT a visible shooting target. Fire uses one trigger pulse, not continuous firing. Options on each question are mutually exclusive; the three question answers execute together. Return only the requested option letter.",
+  "fresh_fire_guard": true
+}

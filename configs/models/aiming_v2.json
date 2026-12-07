@@ -1,0 +1,8 @@
+{
+ "name":"precision-zoom-pulse", "kind":"precision", "zoom":true,
+ "aim_turn":6, "fine_turn":2, "pulse":true,
+ "image_tokens":560, "canvas":32, "denoising_steps":1, "noise_seed":11,
+ "frozen_before_validation":true,
+ "selection":"Development seed 3100: 6 kills, 1 miss, 54 decisions versus baseline 6 kills, 9 misses, 110 decisions. Static dev false-fire 0/8. No confidence threshold added.",
+ "limitations":"Fixed center crop narrows view. Atomic shot holds camera stationary for 24 ticks. Not validated on moving/attacking targets."
+}

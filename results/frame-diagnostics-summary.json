@@ -1,0 +1,1132 @@
+{
+  "results/raw/frame-lab-v1": {
+    "01-basics": {
+      "seconds": 47.95865703399977,
+      "canvas": 1,
+      "split": "development",
+      "metrics": {
+        "control-identity": {
+          "n": 32,
+          "accuracy": 0.53125,
+          "median_ms": 195.71946799987927,
+          "p95_ms": 206.46445730144478,
+          "median_legal_mass": 0.016409884710276358,
+          "valid_generated_fraction": 0.0,
+          "fire": {
+            "n": 8,
+            "accuracy": 1.0
+          },
+          "left": {
+            "n": 8,
+            "accuracy": 0.0
+          },
+          "right": {
+            "n": 8,
+            "accuracy": 0.125
+          },
+          "absent": {
+            "n": 8,
+            "accuracy": 1.0
+          },
+          "false_fire_rate": 0.5833333333333334,
+          "missed_fire_rate": 0.0,
+          "wrong_way_turn_rate": 0.0625,
+          "generated_accuracy_including_invalid": 0.0,
+          "firing_counts": {
+            "true_fire": 8,
+            "fire_opportunities": 8,
+            "false_fire": 14,
+            "nonfire_opportunities": 24
+          }
+        },
+        "control-rotate": {
+          "n": 32,
+          "accuracy": 0.53125,
+          "median_ms": 187.0232945002499,
+          "p95_ms": 192.11426335077704,
+          "median_legal_mass": 0.012325793336048949,
+          "valid_generated_fraction": 0.0625,
+          "fire": {
+            "n": 8,
+            "accuracy": 1.0
+          },
+          "left": {
+            "n": 8,
+            "accuracy": 0.0
+          },
+          "right": {
+            "n": 8,
+            "accuracy": 0.125
+          },
+          "absent": {
+            "n": 8,
+            "accuracy": 1.0
+          },
+          "false_fire_rate": 0.625,
+          "missed_fire_rate": 0.0,
+          "wrong_way_turn_rate": 0.0,
+          "generated_accuracy_including_invalid": 0.0,
+          "firing_counts": {
+            "true_fire": 8,
+            "fire_opportunities": 8,
+            "false_fire": 15,
+            "nonfire_opportunities": 24
+          },
+          "semantic_disagreement_vs_identity": 0.03125
+        },
+        "control-reverse": {
+          "n": 32,
+          "accuracy": 0.34375,
+          "median_ms": 187.06848799956788,
+          "p95_ms": 192.61152395083627,
+          "median_legal_mass": 0.022010027703379696,
+          "valid_generated_fraction": 0.0,
+          "fire": {
+            "n": 8,
+            "accuracy": 1.0
+          },
+          "left": {
+            "n": 8,
+            "accuracy": 0.0
+          },
+          "right": {
+            "n": 8,
+            "accuracy": 0.125
+          },
+          "absent": {
+            "n": 8,
+            "accuracy": 0.25
+          },
+          "false_fire_rate": 0.875,
+          "missed_fire_rate": 0.0,
+          "wrong_way_turn_rate": 0.0,
+          "generated_accuracy_including_invalid": 0.0,
+          "firing_counts": {
+            "true_fire": 8,
+            "fire_opportunities": 8,
+            "false_fire": 21,
+            "nonfire_opportunities": 24
+          },
+          "semantic_disagreement_vs_identity": 0.28125
+        },
+        "control-relabel": {
+          "n": 32,
+          "accuracy": 0.34375,
+          "median_ms": 186.78706349965069,
+          "p95_ms": 190.26206659909803,
+          "median_legal_mass": 0.00024247676148083953,
+          "valid_generated_fraction": 0.0,
+          "fire": {
+            "n": 8,
+            "accuracy": 0.0
+          },
+          "left": {
+            "n": 8,
+            "accuracy": 0.125
+          },
+          "right": {
+            "n": 8,
+            "accuracy": 0.25
+          },
+          "absent": {
+            "n": 8,
+            "accuracy": 1.0
+          },
+          "false_fire_rate": 0.0,
+          "missed_fire_rate": 1.0,
+          "wrong_way_turn_rate": 0.25,
+          "generated_accuracy_including_invalid": 0.0,
+          "firing_counts": {
+            "true_fire": 0,
+            "fire_opportunities": 8,
+            "false_fire": 0,
+            "nonfire_opportunities": 24
+          },
+          "semantic_disagreement_vs_identity": 0.71875
+        },
+        "control-crosshair": {
+          "n": 32,
+          "accuracy": 0.5625,
+          "median_ms": 196.13281850070052,
+          "p95_ms": 200.78242660019896,
+          "median_legal_mass": 0.018662632602285,
+          "valid_generated_fraction": 0.03125,
+          "fire": {
+            "n": 8,
+            "accuracy": 1.0
+          },
+          "left": {
+            "n": 8,
+            "accuracy": 0.25
+          },
+          "right": {
+            "n": 8,
+            "accuracy": 0.0
+          },
+          "absent": {
+            "n": 8,
+            "accuracy": 1.0
+          },
+          "false_fire_rate": 0.4583333333333333,
+          "missed_fire_rate": 0.0,
+          "wrong_way_turn_rate": 0.125,
+          "generated_accuracy_including_invalid": 0.0,
+          "firing_counts": {
+            "true_fire": 8,
+            "fire_opportunities": 8,
+            "false_fire": 11,
+            "nonfire_opportunities": 24
+          }
+        },
+        "control-blank": {
+          "n": 32,
+          "accuracy": 0.25,
+          "median_ms": 125.03689200093504,
+          "p95_ms": 129.6160007987055,
+          "median_legal_mass": 0.0009933172133268216,
+          "valid_generated_fraction": 0.0,
+          "fire": {
+            "n": 8,
+            "accuracy": 0.0
+          },
+          "left": {
+            "n": 8,
+            "accuracy": 0.0
+          },
+          "right": {
+            "n": 8,
+            "accuracy": 0.0
+          },
+          "absent": {
+            "n": 8,
+            "accuracy": 1.0
+          },
+          "false_fire_rate": 0.0,
+          "missed_fire_rate": 1.0,
+          "wrong_way_turn_rate": 0.0,
+          "generated_accuracy_including_invalid": 0.0,
+          "firing_counts": {
+            "true_fire": 0,
+            "fire_opportunities": 8,
+            "false_fire": 0,
+            "nonfire_opportunities": 24
+          }
+        },
+        "perception": {
+          "n": 32,
+          "accuracy": 0.71875,
+          "median_ms": 187.58403349966102,
+          "p95_ms": 194.98354209954414,
+          "median_legal_mass": 0.058986890575273815,
+          "valid_generated_fraction": 0.0625,
+          "fire": {
+            "n": 8,
+            "accuracy": 1.0
+          },
+          "left": {
+            "n": 8,
+            "accuracy": 0.125
+          },
+          "right": {
+            "n": 8,
+            "accuracy": 0.75
+          },
+          "absent": {
+            "n": 8,
+            "accuracy": 1.0
+          },
+          "generated_accuracy_including_invalid": 0.03125,
+          "firing_counts": {
+            "true_fire": 8,
+            "fire_opportunities": 8,
+            "false_fire": 9,
+            "nonfire_opportunities": 24
+          }
+        },
+        "perception-reverse": {
+          "n": 32,
+          "accuracy": 0.78125,
+          "median_ms": 187.89903250035422,
+          "p95_ms": 196.34437180047826,
+          "median_legal_mass": 0.06619499605355787,
+          "valid_generated_fraction": 0.125,
+          "fire": {
+            "n": 8,
+            "accuracy": 1.0
+          },
+          "left": {
+            "n": 8,
+            "accuracy": 0.25
+          },
+          "right": {
+            "n": 8,
+            "accuracy": 0.875
+          },
+          "absent": {
+            "n": 8,
+            "accuracy": 1.0
+          },
+          "generated_accuracy_including_invalid": 0.125,
+          "firing_counts": {
+            "true_fire": 8,
+            "fire_opportunities": 8,
+            "false_fire": 7,
+            "nonfire_opportunities": 24
+          }
+        }
+      }
+    },
+    "02-denoising": {
+      "seconds": 44.5305435070004,
+      "canvas": 1,
+      "split": "development",
+      "metrics": {
+        "control-4steps": {
+          "n": 16,
+          "accuracy": 0.5,
+          "median_ms": 321.7365404998418,
+          "p95_ms": 1069.9162154996884,
+          "median_legal_mass": 7.964946309976926e-06,
+          "valid_generated_fraction": 0.1875,
+          "fire": {
+            "n": 4,
+            "accuracy": 1.0
+          },
+          "left": {
+            "n": 4,
+            "accuracy": 0.0
+          },
+          "right": {
+            "n": 4,
+            "accuracy": 0.0
+          },
+          "absent": {
+            "n": 4,
+            "accuracy": 1.0
+          },
+          "false_fire_rate": 0.5,
+          "missed_fire_rate": 0.0,
+          "wrong_way_turn_rate": 0.0,
+          "generated_accuracy_including_invalid": 0.125,
+          "firing_counts": {
+            "true_fire": 4,
+            "fire_opportunities": 4,
+            "false_fire": 6,
+            "nonfire_opportunities": 12
+          }
+        },
+        "control-16steps": {
+          "n": 16,
+          "accuracy": 0.4375,
+          "median_ms": 838.6829785013106,
+          "p95_ms": 1945.4056337508518,
+          "median_legal_mass": 5.7083088056431034e-11,
+          "valid_generated_fraction": 0.0625,
+          "fire": {
+            "n": 4,
+            "accuracy": 0.75
+          },
+          "left": {
+            "n": 4,
+            "accuracy": 0.0
+          },
+          "right": {
+            "n": 4,
+            "accuracy": 0.0
+          },
+          "absent": {
+            "n": 4,
+            "accuracy": 1.0
+          },
+          "false_fire_rate": 0.6666666666666666,
+          "missed_fire_rate": 0.25,
+          "wrong_way_turn_rate": 0.0,
+          "generated_accuracy_including_invalid": 0.0,
+          "firing_counts": {
+            "true_fire": 3,
+            "fire_opportunities": 4,
+            "false_fire": 8,
+            "nonfire_opportunities": 12
+          }
+        },
+        "perception-4steps": {
+          "n": 16,
+          "accuracy": 0.625,
+          "median_ms": 319.4229410000844,
+          "p95_ms": 329.8591327511531,
+          "median_legal_mass": 0.0021835764561581516,
+          "valid_generated_fraction": 0.1875,
+          "fire": {
+            "n": 4,
+            "accuracy": 0.75
+          },
+          "left": {
+            "n": 4,
+            "accuracy": 0.25
+          },
+          "right": {
+            "n": 4,
+            "accuracy": 0.5
+          },
+          "absent": {
+            "n": 4,
+            "accuracy": 1.0
+          },
+          "generated_accuracy_including_invalid": 0.125,
+          "firing_counts": {
+            "true_fire": 3,
+            "fire_opportunities": 4,
+            "false_fire": 2,
+            "nonfire_opportunities": 12
+          }
+        },
+        "perception-16steps": {
+          "n": 16,
+          "accuracy": 0.6875,
+          "median_ms": 832.9964354998083,
+          "p95_ms": 848.8403830006064,
+          "median_legal_mass": 5.364918369405626e-09,
+          "valid_generated_fraction": 0.1875,
+          "fire": {
+            "n": 4,
+            "accuracy": 1.0
+          },
+          "left": {
+            "n": 4,
+            "accuracy": 0.25
+          },
+          "right": {
+            "n": 4,
+            "accuracy": 0.5
+          },
+          "absent": {
+            "n": 4,
+            "accuracy": 1.0
+          },
+          "generated_accuracy_including_invalid": 0.0625,
+          "firing_counts": {
+            "true_fire": 4,
+            "fire_opportunities": 4,
+            "false_fire": 5,
+            "nonfire_opportunities": 12
+          }
+        }
+      }
+    }
+  },
+  "results/raw/frame-lab-c32": {
+    "01-answer-canvas": {
+      "seconds": 55.506729811000696,
+      "canvas": 32,
+      "split": "development",
+      "metrics": {
+        "control-c32-1step": {
+          "n": 16,
+          "accuracy": 0.5,
+          "median_ms": 239.2528170003061,
+          "p95_ms": 1199.614558250687,
+          "median_legal_mass": 0.9997881641569626,
+          "valid_generated_fraction": 1.0,
+          "fire": {
+            "n": 4,
+            "accuracy": 1.0
+          },
+          "left": {
+            "n": 4,
+            "accuracy": 0.0
+          },
+          "right": {
+            "n": 4,
+            "accuracy": 0.0
+          },
+          "absent": {
+            "n": 4,
+            "accuracy": 1.0
+          },
+          "false_fire_rate": 0.6666666666666666,
+          "missed_fire_rate": 0.0,
+          "wrong_way_turn_rate": 0.0,
+          "generated_accuracy_including_invalid": 0.5,
+          "firing_counts": {
+            "true_fire": 4,
+            "fire_opportunities": 4,
+            "false_fire": 8,
+            "nonfire_opportunities": 12
+          }
+        },
+        "control-c32-4steps": {
+          "n": 16,
+          "accuracy": 0.5,
+          "median_ms": 360.1342335005029,
+          "p95_ms": 1195.7736552485585,
+          "median_legal_mass": 0.9999981222210002,
+          "valid_generated_fraction": 1.0,
+          "fire": {
+            "n": 4,
+            "accuracy": 1.0
+          },
+          "left": {
+            "n": 4,
+            "accuracy": 0.0
+          },
+          "right": {
+            "n": 4,
+            "accuracy": 0.0
+          },
+          "absent": {
+            "n": 4,
+            "accuracy": 1.0
+          },
+          "false_fire_rate": 0.6666666666666666,
+          "missed_fire_rate": 0.0,
+          "wrong_way_turn_rate": 0.0,
+          "generated_accuracy_including_invalid": 0.5,
+          "firing_counts": {
+            "true_fire": 4,
+            "fire_opportunities": 4,
+            "false_fire": 8,
+            "nonfire_opportunities": 12
+          }
+        },
+        "control-c32-16steps": {
+          "n": 16,
+          "accuracy": 0.5625,
+          "median_ms": 868.5090984999988,
+          "p95_ms": 2638.486553749317,
+          "median_legal_mass": 1.0000000260702393,
+          "valid_generated_fraction": 0.9375,
+          "fire": {
+            "n": 4,
+            "accuracy": 1.0
+          },
+          "left": {
+            "n": 4,
+            "accuracy": 0.0
+          },
+          "right": {
+            "n": 4,
+            "accuracy": 0.25
+          },
+          "absent": {
+            "n": 4,
+            "accuracy": 1.0
+          },
+          "false_fire_rate": 0.5833333333333334,
+          "missed_fire_rate": 0.0,
+          "wrong_way_turn_rate": 0.0,
+          "generated_accuracy_including_invalid": 0.5,
+          "firing_counts": {
+            "true_fire": 4,
+            "fire_opportunities": 4,
+            "false_fire": 7,
+            "nonfire_opportunities": 12
+          }
+        },
+        "perception-c32-1step": {
+          "n": 16,
+          "accuracy": 0.6875,
+          "median_ms": 232.40483200061135,
+          "p95_ms": 236.82666549939313,
+          "median_legal_mass": 0.9999761782315958,
+          "valid_generated_fraction": 1.0,
+          "fire": {
+            "n": 4,
+            "accuracy": 1.0
+          },
+          "left": {
+            "n": 4,
+            "accuracy": 0.25
+          },
+          "right": {
+            "n": 4,
+            "accuracy": 0.5
+          },
+          "absent": {
+            "n": 4,
+            "accuracy": 1.0
+          },
+          "generated_accuracy_including_invalid": 0.6875,
+          "firing_counts": {
+            "true_fire": 4,
+            "fire_opportunities": 4,
+            "false_fire": 5,
+            "nonfire_opportunities": 12
+          }
+        },
+        "perception-c32-16steps": {
+          "n": 16,
+          "accuracy": 0.6875,
+          "median_ms": 871.6334370001277,
+          "p95_ms": 890.4642587503986,
+          "median_legal_mass": 0.9999923706346104,
+          "valid_generated_fraction": 0.625,
+          "fire": {
+            "n": 4,
+            "accuracy": 1.0
+          },
+          "left": {
+            "n": 4,
+            "accuracy": 0.25
+          },
+          "right": {
+            "n": 4,
+            "accuracy": 0.5
+          },
+          "absent": {
+            "n": 4,
+            "accuracy": 1.0
+          },
+          "generated_accuracy_including_invalid": 0.3125,
+          "firing_counts": {
+            "true_fire": 4,
+            "fire_opportunities": 4,
+            "false_fire": 5,
+            "nonfire_opportunities": 12
+          }
+        }
+      }
+    },
+    "02-spatial": {
+      "seconds": 58.80844564899962,
+      "canvas": 32,
+      "split": "development",
+      "metrics": {
+        "control-highres": {
+          "n": 16,
+          "accuracy": 0.5,
+          "median_ms": 602.1497335023014,
+          "p95_ms": 5791.231912249714,
+          "median_legal_mass": 0.9998633863854762,
+          "valid_generated_fraction": 1.0,
+          "fire": {
+            "n": 4,
+            "accuracy": 1.0
+          },
+          "left": {
+            "n": 4,
+            "accuracy": 0.0
+          },
+          "right": {
+            "n": 4,
+            "accuracy": 0.0
+          },
+          "absent": {
+            "n": 4,
+            "accuracy": 1.0
+          },
+          "false_fire_rate": 0.6666666666666666,
+          "missed_fire_rate": 0.0,
+          "wrong_way_turn_rate": 0.0,
+          "generated_accuracy_including_invalid": 0.5,
+          "firing_counts": {
+            "true_fire": 4,
+            "fire_opportunities": 4,
+            "false_fire": 8,
+            "nonfire_opportunities": 12
+          }
+        },
+        "perception-highres": {
+          "n": 16,
+          "accuracy": 0.75,
+          "median_ms": 582.5816930009751,
+          "p95_ms": 594.2553074992247,
+          "median_legal_mass": 0.9999454431887231,
+          "valid_generated_fraction": 0.9375,
+          "fire": {
+            "n": 4,
+            "accuracy": 1.0
+          },
+          "left": {
+            "n": 4,
+            "accuracy": 0.5
+          },
+          "right": {
+            "n": 4,
+            "accuracy": 0.5
+          },
+          "absent": {
+            "n": 4,
+            "accuracy": 1.0
+          },
+          "generated_accuracy_including_invalid": 0.75,
+          "firing_counts": {
+            "true_fire": 4,
+            "fire_opportunities": 4,
+            "false_fire": 4,
+            "nonfire_opportunities": 12
+          }
+        },
+        "control-highres-crosshair": {
+          "n": 16,
+          "accuracy": 0.8125,
+          "median_ms": 607.9784749999817,
+          "p95_ms": 612.1111474994905,
+          "median_legal_mass": 0.9998548115401344,
+          "valid_generated_fraction": 1.0,
+          "fire": {
+            "n": 4,
+            "accuracy": 1.0
+          },
+          "left": {
+            "n": 4,
+            "accuracy": 1.0
+          },
+          "right": {
+            "n": 4,
+            "accuracy": 0.25
+          },
+          "absent": {
+            "n": 4,
+            "accuracy": 1.0
+          },
+          "false_fire_rate": 0.25,
+          "missed_fire_rate": 0.0,
+          "wrong_way_turn_rate": 0.0,
+          "generated_accuracy_including_invalid": 0.8125,
+          "firing_counts": {
+            "true_fire": 4,
+            "fire_opportunities": 4,
+            "false_fire": 3,
+            "nonfire_opportunities": 12
+          }
+        },
+        "perception-highres-crosshair": {
+          "n": 16,
+          "accuracy": 1.0,
+          "median_ms": 580.3536534986051,
+          "p95_ms": 586.4813644993774,
+          "median_legal_mass": 0.9999612418130119,
+          "valid_generated_fraction": 1.0,
+          "fire": {
+            "n": 4,
+            "accuracy": 1.0
+          },
+          "left": {
+            "n": 4,
+            "accuracy": 1.0
+          },
+          "right": {
+            "n": 4,
+            "accuracy": 1.0
+          },
+          "absent": {
+            "n": 4,
+            "accuracy": 1.0
+          },
+          "generated_accuracy_including_invalid": 1.0,
+          "firing_counts": {
+            "true_fire": 4,
+            "fire_opportunities": 4,
+            "false_fire": 0,
+            "nonfire_opportunities": 12
+          }
+        }
+      }
+    },
+    "03-explicit-alignment": {
+      "seconds": 7.821857661998365,
+      "canvas": 32,
+      "split": "development",
+      "metrics": {
+        "gun-relative": {
+          "n": 16,
+          "accuracy": 0.5625,
+          "median_ms": 234.65703850160935,
+          "p95_ms": 263.1565577485162,
+          "median_legal_mass": 0.9998391221887308,
+          "valid_generated_fraction": 1.0,
+          "fire": {
+            "n": 4,
+            "accuracy": 0.75
+          },
+          "left": {
+            "n": 4,
+            "accuracy": 0.0
+          },
+          "right": {
+            "n": 4,
+            "accuracy": 0.5
+          },
+          "absent": {
+            "n": 4,
+            "accuracy": 1.0
+          },
+          "false_fire_rate": 0.4166666666666667,
+          "missed_fire_rate": 0.25,
+          "wrong_way_turn_rate": 0.125,
+          "generated_accuracy_including_invalid": 0.5625,
+          "firing_counts": {
+            "true_fire": 3,
+            "fire_opportunities": 4,
+            "false_fire": 5,
+            "nonfire_opportunities": 12
+          }
+        },
+        "crosshair-relative": {
+          "n": 16,
+          "accuracy": 0.5625,
+          "median_ms": 241.02895700161753,
+          "p95_ms": 264.1984012507237,
+          "median_legal_mass": 0.9999446078618419,
+          "valid_generated_fraction": 1.0,
+          "fire": {
+            "n": 4,
+            "accuracy": 1.0
+          },
+          "left": {
+            "n": 4,
+            "accuracy": 0.0
+          },
+          "right": {
+            "n": 4,
+            "accuracy": 0.25
+          },
+          "absent": {
+            "n": 4,
+            "accuracy": 1.0
+          },
+          "false_fire_rate": 0.5,
+          "missed_fire_rate": 0.0,
+          "wrong_way_turn_rate": 0.125,
+          "generated_accuracy_including_invalid": 0.5625,
+          "firing_counts": {
+            "true_fire": 4,
+            "fire_opportunities": 4,
+            "false_fire": 6,
+            "nonfire_opportunities": 12
+          }
+        }
+      }
+    },
+    "04-confirm-perception": {
+      "seconds": 95.69960175900269,
+      "canvas": 32,
+      "split": "development",
+      "metrics": {
+        "perception-crosshair-280": {
+          "n": 32,
+          "accuracy": 0.90625,
+          "median_ms": 237.18393849958375,
+          "p95_ms": 249.40996214936604,
+          "median_legal_mass": 0.9999699633070593,
+          "valid_generated_fraction": 1.0,
+          "fire": {
+            "n": 8,
+            "accuracy": 1.0
+          },
+          "left": {
+            "n": 8,
+            "accuracy": 0.625
+          },
+          "right": {
+            "n": 8,
+            "accuracy": 1.0
+          },
+          "absent": {
+            "n": 8,
+            "accuracy": 1.0
+          },
+          "generated_accuracy_including_invalid": 0.90625,
+          "firing_counts": {
+            "true_fire": 8,
+            "fire_opportunities": 8,
+            "false_fire": 3,
+            "nonfire_opportunities": 24
+          }
+        },
+        "perception-crosshair-560": {
+          "n": 32,
+          "accuracy": 1.0,
+          "median_ms": 330.0830974985729,
+          "p95_ms": 403.7782394982059,
+          "median_legal_mass": 0.9999839689485439,
+          "valid_generated_fraction": 1.0,
+          "fire": {
+            "n": 8,
+            "accuracy": 1.0
+          },
+          "left": {
+            "n": 8,
+            "accuracy": 1.0
+          },
+          "right": {
+            "n": 8,
+            "accuracy": 1.0
+          },
+          "absent": {
+            "n": 8,
+            "accuracy": 1.0
+          },
+          "generated_accuracy_including_invalid": 1.0,
+          "firing_counts": {
+            "true_fire": 8,
+            "fire_opportunities": 8,
+            "false_fire": 0,
+            "nonfire_opportunities": 24
+          }
+        },
+        "perception-crosshair-1120": {
+          "n": 32,
+          "accuracy": 1.0,
+          "median_ms": 597.3987915003818,
+          "p95_ms": 615.065877548841,
+          "median_legal_mass": 0.9999664575654174,
+          "valid_generated_fraction": 1.0,
+          "fire": {
+            "n": 8,
+            "accuracy": 1.0
+          },
+          "left": {
+            "n": 8,
+            "accuracy": 1.0
+          },
+          "right": {
+            "n": 8,
+            "accuracy": 1.0
+          },
+          "absent": {
+            "n": 8,
+            "accuracy": 1.0
+          },
+          "generated_accuracy_including_invalid": 1.0,
+          "firing_counts": {
+            "true_fire": 8,
+            "fire_opportunities": 8,
+            "false_fire": 0,
+            "nonfire_opportunities": 24
+          }
+        },
+        "perception-crosshair-1120-reverse": {
+          "n": 32,
+          "accuracy": 1.0,
+          "median_ms": 580.5215150012373,
+          "p95_ms": 584.6102511513891,
+          "median_legal_mass": 0.9999844698722004,
+          "valid_generated_fraction": 0.96875,
+          "fire": {
+            "n": 8,
+            "accuracy": 1.0
+          },
+          "left": {
+            "n": 8,
+            "accuracy": 1.0
+          },
+          "right": {
+            "n": 8,
+            "accuracy": 1.0
+          },
+          "absent": {
+            "n": 8,
+            "accuracy": 1.0
+          },
+          "generated_accuracy_including_invalid": 0.96875,
+          "firing_counts": {
+            "true_fire": 8,
+            "fire_opportunities": 8,
+            "false_fire": 0,
+            "nonfire_opportunities": 24
+          }
+        },
+        "perception-crosshair-1120-relabel": {
+          "n": 32,
+          "accuracy": 1.0,
+          "median_ms": 581.0061575011787,
+          "p95_ms": 587.7147268993212,
+          "median_legal_mass": 0.999843588087683,
+          "valid_generated_fraction": 0.9375,
+          "fire": {
+            "n": 8,
+            "accuracy": 1.0
+          },
+          "left": {
+            "n": 8,
+            "accuracy": 1.0
+          },
+          "right": {
+            "n": 8,
+            "accuracy": 1.0
+          },
+          "absent": {
+            "n": 8,
+            "accuracy": 1.0
+          },
+          "generated_accuracy_including_invalid": 0.9375,
+          "firing_counts": {
+            "true_fire": 8,
+            "fire_opportunities": 8,
+            "false_fire": 0,
+            "nonfire_opportunities": 24
+          }
+        }
+      }
+    },
+    "05-heldout": {
+      "seconds": 49.43818857199949,
+      "canvas": 32,
+      "split": "heldout",
+      "metrics": {
+        "control-280": {
+          "n": 32,
+          "accuracy": 0.46875,
+          "median_ms": 242.0985520020622,
+          "p95_ms": 252.82990765226714,
+          "median_legal_mass": 0.9997090589684402,
+          "valid_generated_fraction": 1.0,
+          "fire": {
+            "n": 8,
+            "accuracy": 1.0
+          },
+          "left": {
+            "n": 8,
+            "accuracy": 0.0
+          },
+          "right": {
+            "n": 8,
+            "accuracy": 0.0
+          },
+          "absent": {
+            "n": 8,
+            "accuracy": 0.875
+          },
+          "false_fire_rate": 0.7083333333333334,
+          "missed_fire_rate": 0.0,
+          "wrong_way_turn_rate": 0.0,
+          "generated_accuracy_including_invalid": 0.46875,
+          "firing_counts": {
+            "true_fire": 8,
+            "fire_opportunities": 8,
+            "false_fire": 17,
+            "nonfire_opportunities": 24
+          }
+        },
+        "control-crosshair-560": {
+          "n": 32,
+          "accuracy": 0.625,
+          "median_ms": 332.4919314982253,
+          "p95_ms": 338.21786280004744,
+          "median_legal_mass": 0.9997767530874386,
+          "valid_generated_fraction": 1.0,
+          "fire": {
+            "n": 8,
+            "accuracy": 1.0
+          },
+          "left": {
+            "n": 8,
+            "accuracy": 0.25
+          },
+          "right": {
+            "n": 8,
+            "accuracy": 0.25
+          },
+          "absent": {
+            "n": 8,
+            "accuracy": 1.0
+          },
+          "false_fire_rate": 0.5,
+          "missed_fire_rate": 0.0,
+          "wrong_way_turn_rate": 0.0,
+          "generated_accuracy_including_invalid": 0.625,
+          "firing_counts": {
+            "true_fire": 8,
+            "fire_opportunities": 8,
+            "false_fire": 12,
+            "nonfire_opportunities": 24
+          }
+        },
+        "perception-crosshair-560": {
+          "n": 32,
+          "accuracy": 1.0,
+          "median_ms": 318.6162609999883,
+          "p95_ms": 343.38294325261813,
+          "median_legal_mass": 0.9999875164895958,
+          "valid_generated_fraction": 1.0,
+          "fire": {
+            "n": 8,
+            "accuracy": 1.0
+          },
+          "left": {
+            "n": 8,
+            "accuracy": 1.0
+          },
+          "right": {
+            "n": 8,
+            "accuracy": 1.0
+          },
+          "absent": {
+            "n": 8,
+            "accuracy": 1.0
+          },
+          "generated_accuracy_including_invalid": 1.0,
+          "firing_counts": {
+            "true_fire": 8,
+            "fire_opportunities": 8,
+            "false_fire": 0,
+            "nonfire_opportunities": 24
+          }
+        },
+        "perception-crosshair-560-reverse": {
+          "n": 32,
+          "accuracy": 1.0,
+          "median_ms": 318.5821009992651,
+          "p95_ms": 327.57083244832756,
+          "median_legal_mass": 0.9999851702538813,
+          "valid_generated_fraction": 1.0,
+          "fire": {
+            "n": 8,
+            "accuracy": 1.0
+          },
+          "left": {
+            "n": 8,
+            "accuracy": 1.0
+          },
+          "right": {
+            "n": 8,
+            "accuracy": 1.0
+          },
+          "absent": {
+            "n": 8,
+            "accuracy": 1.0
+          },
+          "generated_accuracy_including_invalid": 1.0,
+          "firing_counts": {
+            "true_fire": 8,
+            "fire_opportunities": 8,
+            "false_fire": 0,
+            "nonfire_opportunities": 24
+          }
+        },
+        "perception-crosshair-560-relabel": {
+          "n": 32,
+          "accuracy": 0.9375,
+          "median_ms": 317.70506800057774,
+          "p95_ms": 326.3483771006577,
+          "median_legal_mass": 0.9999615015612149,
+          "valid_generated_fraction": 0.96875,
+          "fire": {
+            "n": 8,
+            "accuracy": 1.0
+          },
+          "left": {
+            "n": 8,
+            "accuracy": 1.0
+          },
+          "right": {
+            "n": 8,
+            "accuracy": 0.75
+          },
+          "absent": {
+            "n": 8,
+            "accuracy": 1.0
+          },
+          "generated_accuracy_including_invalid": 0.90625,
+          "firing_counts": {
+            "true_fire": 8,
+            "fire_opportunities": 8,
+            "false_fire": 2,
+            "nonfire_opportunities": 24
+          }
+        }
+      }
+    }
+  }
+}
