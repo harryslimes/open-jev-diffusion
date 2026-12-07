@@ -429,7 +429,8 @@ visual-token budget and inference stack, so the cross-model numbers are not a
 ranking. Text-state controllers use privileged engine labels and are labelled
 as such.
 
-**Licenses.** Upstream code and weights keep their own licenses. Dream-VLA and
+**Licenses.** This project's own code and documentation are released under the
+[MIT License](LICENSE). Upstream code and weights keep their own licenses. Dream-VLA and
 DiffusionGemma cards specify Apache-2.0, and NVIDIA's NVFP4 card also lists
 Gemma terms. LLaDA-V's weight card states no license, so no weights are
 redistributed here. Alex OpenJEV and Theo OpenJEV are MIT. ViZDoom's bundled

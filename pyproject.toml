@@ -6,6 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "open-jev-diffusion-doom"
 version = "0.1.0"
 description = "Reproducible live Doom decision-policy research"
+license = { text = "MIT" }
 requires-python = ">=3.10"
 dependencies = ["vizdoom==1.3.0", "numpy", "pillow", "imageio==2.37.4", "imageio-ffmpeg==0.6.0", "psutil==7.2.2"]
 
